@@ -1,0 +1,103 @@
+== Pruebas unitarias (2026-12-11T07:36:30Z)
+test_script_idempotente_y_conciliado (test_componentes.TestCargador.test_script_idempotente_y_conciliado) ... ok
+test_demoras_y_contexto (test_componentes.TestEquivalenciaConDA.test_demoras_y_contexto) ... ok
+test_horas (test_componentes.TestEquivalenciaConDA.test_horas) ... ok
+test_huella_fila_compatible (test_componentes.TestEquivalenciaConDA.test_huella_fila_compatible) ... ok
+test_ddl_versionado_coincide_con_generador (test_componentes.TestEsquema.test_ddl_versionado_coincide_con_generador) ... ok
+test_nombres_sql_unicos_y_trazables (test_componentes.TestEsquema.test_nombres_sql_unicos_y_trazables) ... ok
+test_normalizacion_sin_perdida (test_componentes.TestEsquema.test_normalizacion_sin_perdida) ... ok
+test_comparacion_con_inventario_da (test_componentes.TestInventario.test_comparacion_con_inventario_da) ... ok
+test_huella_y_lineas (test_componentes.TestInventario.test_huella_y_lineas) ... ok
+test_periodo_de_nombre (test_componentes.TestInventario.test_periodo_de_nombre) ... ok
+test_colision_entre_archivos (test_correcciones_2a1.TestCruceEntreArchivos.test_colision_entre_archivos) ... ok
+test_destino_no_procesado_se_informa (test_correcciones_2a1.TestCruceEntreArchivos.test_destino_no_procesado_se_informa) ... ok
+test_registro_fuera_de_periodo_coincide_con_otro_archivo (test_correcciones_2a1.TestCruceEntreArchivos.test_registro_fuera_de_periodo_coincide_con_otro_archivo) ... ok
+test_A_A_B_B_B_y_grupo_independiente (test_correcciones_2a1.TestDuplicadosVariasHuellas.test_A_A_B_B_B_y_grupo_independiente) ... ok
+test_duplicado_con_clave_incompleta (test_correcciones_2a1.TestDuplicadosVariasHuellas.test_duplicado_con_clave_incompleta) ... ok
+test_secuencia_A_B_B (test_correcciones_2a1.TestDuplicadosVariasHuellas.test_secuencia_A_B_B) ... ok
+test_fila_con_fecha_inexistente_se_rechaza_sin_romper_conciliacion (test_correcciones_2a1.TestFechasReales.test_fila_con_fecha_inexistente_se_rechaza_sin_romper_conciliacion) ... ok
+test_normalizar_rechaza_fechas_inexistentes (test_correcciones_2a1.TestFechasReales.test_normalizar_rechaza_fechas_inexistentes) ... ok
+test_corrupcion_del_mismo_tamano_se_detecta (test_correcciones_2a1.TestIdempotenciaSHA.test_corrupcion_del_mismo_tamano_se_detecta) ... ok
+test_fallo_de_psql_se_propaga (test_correcciones_2a1.TestProteccionCargador.test_fallo_de_psql_se_propaga) ... ok
+test_manifiesto_con_sha_distinto_aborta (test_correcciones_2a1.TestProteccionCargador.test_manifiesto_con_sha_distinto_aborta) ... ok
+test_paquete_y_script_completos_sin_conectarse (test_correcciones_2a1.TestProteccionCargador.test_paquete_y_script_completos_sin_conectarse) ... ok
+test_puerto_nativo_y_host_remoto_rechazados (test_correcciones_2a1.TestProteccionCargador.test_puerto_nativo_y_host_remoto_rechazados) ... ok
+test_sql_de_verificacion_usa_aserciones (test_correcciones_2a1.TestProteccionCargador.test_sql_de_verificacion_usa_aserciones) ... ok
+test_variables_de_entorno_no_redirigen_la_conexion (test_correcciones_2a1.TestProteccionCargador.test_variables_de_entorno_no_redirigen_la_conexion) ... ok
+test_verificacion_recibe_criterios_desde_calidad (test_correcciones_2a1.TestProteccionCargador.test_verificacion_recibe_criterios_desde_calidad) ... ok
+test_fallo_en_publicacion_dentro_del_pipeline_no_pierde_datos (test_correcciones_2a1.TestRecuperacionPublicacion.test_fallo_en_publicacion_dentro_del_pipeline_no_pierde_datos) ... ok
+test_interrupcion_entre_renombrados_restaura_version_anterior (test_correcciones_2a1.TestRecuperacionPublicacion.test_interrupcion_entre_renombrados_restaura_version_anterior) ... ok
+test_old_sobrante_con_final_integro_se_elimina (test_correcciones_2a1.TestRecuperacionPublicacion.test_old_sobrante_con_final_integro_se_elimina) ... ok
+test_archivo_vacio (test_pipeline.TestArchivo.test_archivo_vacio) ... ok
+test_cabecera_invalida_falla_sin_publicar (test_pipeline.TestArchivo.test_cabecera_invalida_falla_sin_publicar) ... ok
+test_original_no_se_modifica (test_pipeline.TestArchivo.test_original_no_se_modifica) ... ok
+test_calendario_y_periodo (test_pipeline.TestCasos.test_calendario_y_periodo) ... ok
+test_cancelado (test_pipeline.TestCasos.test_cancelado) ... ok
+test_cancelado_sin_motivo_y_con_salida (test_pipeline.TestCasos.test_cancelado_sin_motivo_y_con_salida) ... ok
+test_cancelado_y_desviado (test_pipeline.TestCasos.test_cancelado_y_desviado) ... ok
+test_clave_incompleta (test_pipeline.TestCasos.test_clave_incompleta) ... ok
+test_colision_de_clave (test_pipeline.TestCasos.test_colision_de_clave) ... ok
+test_desviado (test_pipeline.TestCasos.test_desviado) ... ok
+test_duplicado_exacto (test_pipeline.TestCasos.test_duplicado_exacto) ... ok
+test_duracion_negativa (test_pipeline.TestCasos.test_duracion_negativa) ... ok
+test_fila_con_campos_incorrectos_se_rechaza_y_concilia (test_pipeline.TestCasos.test_fila_con_campos_incorrectos_se_rechaza_y_concilia) ... ok
+test_hora_2400 (test_pipeline.TestCasos.test_hora_2400) ... ok
+test_hora_invalida (test_pipeline.TestCasos.test_hora_invalida) ... ok
+test_numero_de_vuelo_texto_con_dominio_entero (test_pipeline.TestCasos.test_numero_de_vuelo_texto_con_dominio_entero) ... ok
+test_registro_valido (test_pipeline.TestCasos.test_registro_valido) ... ok
+test_retraso_mayor_24h (test_pipeline.TestCasos.test_retraso_mayor_24h) ... ok
+test_retraso_negativo_no_es_error (test_pipeline.TestCasos.test_retraso_negativo_no_es_error) ... ok
+test_valor_no_representable_se_rechaza (test_pipeline.TestCasos.test_valor_no_representable_se_rechaza) ... ok
+test_artefacto_danado_reprocesa (test_pipeline.TestIdempotencia.test_artefacto_danado_reprocesa) ... ok
+test_fuente_cambiada_reprocesa (test_pipeline.TestIdempotencia.test_fuente_cambiada_reprocesa) ... ok
+test_recuperacion_de_temporales (test_pipeline.TestIdempotencia.test_recuperacion_de_temporales) ... ok
+test_reprocesar_se_omite_y_forzar_reemplaza (test_pipeline.TestIdempotencia.test_reprocesar_se_omite_y_forzar_reemplaza) ... ok
+test_conteos_por_anio (test_v3_unitarias.TestCalendario.test_conteos_por_anio) ... ok
+test_festivos_moviles (test_v3_unitarias.TestCalendario.test_festivos_moviles) ... ok
+test_indicadores_por_fecha (test_v3_unitarias.TestCalendario.test_indicadores_por_fecha) ... ok
+test_iso_y_unicidad (test_v3_unitarias.TestCalendario.test_iso_y_unicidad) ... ok
+test_observancia_fin_de_semana_y_cambio_de_anio (test_v3_unitarias.TestCalendario.test_observancia_fin_de_semana_y_cambio_de_anio) ... ok
+test_fecha_y_codificacion (test_v3_unitarias.TestCatalogos.test_fecha_y_codificacion) ... ok
+test_manifiesto_catalogos_verificado (test_v3_unitarias.TestCatalogos.test_manifiesto_catalogos_verificado) ... ok
+test_tramo (test_v3_unitarias.TestCatalogos.test_tramo) ... ok
+test_mapeo_por_icao_y_distancia (test_v3_unitarias.TestClima.test_mapeo_por_icao_y_distancia) ... ok
+test_parseo_y_faltantes (test_v3_unitarias.TestClima.test_parseo_y_faltantes) ... ok
+test_chequeo_enteros_cubre_medidas (test_v3_unitarias.TestPlantillas.test_chequeo_enteros_cubre_medidas) ... ok
+test_sin_marcadores_pendientes (test_v3_unitarias.TestPlantillas.test_sin_marcadores_pendientes) ... ok
+test_entorno_sin_variables_implicitas (test_v3_unitarias.TestProteccion.test_entorno_sin_variables_implicitas) ... ok
+test_rechaza_nativo_y_remoto (test_v3_unitarias.TestProteccion.test_rechaza_nativo_y_remoto) ... ok
+test_ddl_publica_coincide_con_generador (test_v3_unitarias.TestPublicacion.test_ddl_publica_coincide_con_generador) ... ok
+test_formulas_kpi_cociente_de_sumas (test_v3_unitarias.TestPublicacion.test_formulas_kpi_cociente_de_sumas) ... ok
+test_vistas_contienen_especificaciones (test_v3_unitarias.TestPublicacion.test_vistas_contienen_especificaciones) ... ok
+test_reglas (test_v3_unitarias.TestZonas.test_reglas) ... ok
+Ran 71 tests in 8.774s
+OK
+
+== Pruebas de integración PostgreSQL (2026-12-11T07:36:41Z)
+test_agregados_y_kpis (test_pg_integracion.TestFlujoCompletoSintetico.test_agregados_y_kpis) ... ok
+test_calendario_juneteenth (test_pg_integracion.TestFlujoCompletoSintetico.test_calendario_juneteenth) ... ok
+test_causas_condiciones_exactas (test_pg_integracion.TestFlujoCompletoSintetico.test_causas_condiciones_exactas) ... ok
+test_codigo_9_rd10 (test_pg_integracion.TestFlujoCompletoSintetico.test_codigo_9_rd10) ... ok
+test_conservacion_e_identidad_tecnica (test_pg_integracion.TestFlujoCompletoSintetico.test_conservacion_e_identidad_tecnica) ... ok
+test_controles_globales_de_error_cumplen (test_pg_integracion.TestFlujoCompletoSintetico.test_controles_globales_de_error_cumplen) ... ok
+test_hechos_dimensiones_y_cardinalidad (test_pg_integracion.TestFlujoCompletoSintetico.test_hechos_dimensiones_y_cardinalidad) ... ok
+test_horas_utc_2400_dst (test_pg_integracion.TestFlujoCompletoSintetico.test_horas_utc_2400_dst) ... ok
+test_idempotencia_y_reanudacion (test_pg_integracion.TestFlujoCompletoSintetico.test_idempotencia_y_reanudacion) ... {"capa": "curado", "periodo": 201711, "estado": "exitoso", "segundos": 0.2}
+test_identidad_rd04_rd09 (test_pg_integracion.TestFlujoCompletoSintetico.test_identidad_rd04_rd09) ... ok
+test_poblaciones_por_caso (test_pg_integracion.TestFlujoCompletoSintetico.test_poblaciones_por_caso) ... ok
+test_proteccion_nativo_y_marcador (test_pg_integracion.TestFlujoCompletoSintetico.test_proteccion_nativo_y_marcador) ... ok
+test_rd06_duraciones_y_rd05_extremos (test_pg_integracion.TestFlujoCompletoSintetico.test_rd06_duraciones_y_rd05_extremos) ... ok
+test_s_propuesta_no_altera_b_r (test_pg_integracion.TestFlujoCompletoSintetico.test_s_propuesta_no_altera_b_r) ... ok
+Ran 14 tests in 25.012s
+OK
+== Pruebas de aceptación sobre datos reales (2026-12-11T10:27:31Z)
+test_causas_y_kpis (test_aceptacion_datos_reales.TestAceptacion.test_causas_y_kpis) ... ok
+test_cobertura_y_conservacion (test_aceptacion_datos_reales.TestAceptacion.test_cobertura_y_conservacion) ... ok
+test_controles_globales_ultima_ejecucion (test_aceptacion_datos_reales.TestAceptacion.test_controles_globales_ultima_ejecucion) ... ok
+test_dimensiones_sin_multiplicar (test_aceptacion_datos_reales.TestAceptacion.test_dimensiones_sin_multiplicar) ... ok
+test_identidad_contrastada_con_diagnostico (test_aceptacion_datos_reales.TestAceptacion.test_identidad_contrastada_con_diagnostico) ... ok
+test_medidas_negativas_rd06 (test_aceptacion_datos_reales.TestAceptacion.test_medidas_negativas_rd06) ... ok
+test_poblaciones_coherentes (test_aceptacion_datos_reales.TestAceptacion.test_poblaciones_coherentes) ... ok
+test_salidas_parquet (test_aceptacion_datos_reales.TestAceptacion.test_salidas_parquet) ... ok
+Ran 8 tests in 498.533s
+OK

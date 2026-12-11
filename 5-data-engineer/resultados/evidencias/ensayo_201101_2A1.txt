@@ -1,0 +1,7 @@
+{"periodo": 201101, "estado": "exitoso", "leidos": 494400, "staging": 494400, "rechazados": 0, "cuadra": true, "segundos": 79.38, "memoria_pico_python_bytes": null}
+id_ejecucion=20261211T032135Z-312fb4 memoria_pico_proceso_MB=382.7
+{"periodo": 201101, "estado": "omitido_idempotente"}
+id_ejecucion=20261211T032256Z-a6a299 memoria_pico_proceso_MB=39.7
+identificacion {'grupos_clave_repetida': 0, 'filas_en_grupos_clave_repetida': 0, 'grupos_con_duplicado_exacto': 0, 'duplicados_exactos_excedentes': 0, 'grupos_con_colision': 0, 'colisiones_contenido_distinto': 0, 'filas_clave_incompleta': 0, 'duplicados_exactos_excedentes_clave_incompleta': 0}
+fuera_de_periodo 0
+{'leidos': 494400, 'staging': 494400, 'rechazados': 0, 'cuadra': True}

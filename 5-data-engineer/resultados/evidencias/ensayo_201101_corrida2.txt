@@ -1,0 +1,2 @@
+{"periodo": 201101, "estado": "omitido_idempotente"}
+id_ejecucion=20261211T030036Z-b061ec memoria_pico_proceso_MB=38.9

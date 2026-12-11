@@ -1,0 +1,2 @@
+{"periodo": 201101, "estado": "exitoso", "leidos": 494400, "staging": 494400, "rechazados": 0, "cuadra": true, "segundos": 73.13, "memoria_pico_python_bytes": null}
+id_ejecucion=20261211T030116Z-00f747 memoria_pico_proceso_MB=378.8

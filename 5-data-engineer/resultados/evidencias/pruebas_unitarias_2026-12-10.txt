@@ -1,0 +1,39 @@
+test_script_idempotente_y_conciliado (test_componentes.TestCargador.test_script_idempotente_y_conciliado) ... ok
+test_demoras_y_contexto (test_componentes.TestEquivalenciaConDA.test_demoras_y_contexto) ... ok
+test_horas (test_componentes.TestEquivalenciaConDA.test_horas) ... ok
+test_huella_fila_compatible (test_componentes.TestEquivalenciaConDA.test_huella_fila_compatible) ... ok
+test_ddl_versionado_coincide_con_generador (test_componentes.TestEsquema.test_ddl_versionado_coincide_con_generador) ... ok
+test_nombres_sql_unicos_y_trazables (test_componentes.TestEsquema.test_nombres_sql_unicos_y_trazables) ... ok
+test_normalizacion_sin_perdida (test_componentes.TestEsquema.test_normalizacion_sin_perdida) ... ok
+test_comparacion_con_inventario_da (test_componentes.TestInventario.test_comparacion_con_inventario_da) ... ok
+test_huella_y_lineas (test_componentes.TestInventario.test_huella_y_lineas) ... ok
+test_periodo_de_nombre (test_componentes.TestInventario.test_periodo_de_nombre) ... ok
+test_archivo_vacio (test_pipeline.TestArchivo.test_archivo_vacio) ... ok
+test_cabecera_invalida_falla_sin_publicar (test_pipeline.TestArchivo.test_cabecera_invalida_falla_sin_publicar) ... ok
+test_original_no_se_modifica (test_pipeline.TestArchivo.test_original_no_se_modifica) ... ok
+test_calendario_y_periodo (test_pipeline.TestCasos.test_calendario_y_periodo) ... ok
+test_cancelado (test_pipeline.TestCasos.test_cancelado) ... ok
+test_cancelado_sin_motivo_y_con_salida (test_pipeline.TestCasos.test_cancelado_sin_motivo_y_con_salida) ... ok
+test_cancelado_y_desviado (test_pipeline.TestCasos.test_cancelado_y_desviado) ... ok
+test_clave_incompleta (test_pipeline.TestCasos.test_clave_incompleta) ... ok
+test_colision_de_clave (test_pipeline.TestCasos.test_colision_de_clave) ... ok
+test_desviado (test_pipeline.TestCasos.test_desviado) ... ok
+test_duplicado_exacto (test_pipeline.TestCasos.test_duplicado_exacto) ... ok
+test_duracion_negativa (test_pipeline.TestCasos.test_duracion_negativa) ... ok
+test_fila_con_campos_incorrectos_se_rechaza_y_concilia (test_pipeline.TestCasos.test_fila_con_campos_incorrectos_se_rechaza_y_concilia) ... ok
+test_hora_2400 (test_pipeline.TestCasos.test_hora_2400) ... ok
+test_hora_invalida (test_pipeline.TestCasos.test_hora_invalida) ... ok
+test_numero_de_vuelo_texto_con_dominio_entero (test_pipeline.TestCasos.test_numero_de_vuelo_texto_con_dominio_entero) ... ok
+test_registro_valido (test_pipeline.TestCasos.test_registro_valido) ... ok
+test_retraso_mayor_24h (test_pipeline.TestCasos.test_retraso_mayor_24h) ... ok
+test_retraso_negativo_no_es_error (test_pipeline.TestCasos.test_retraso_negativo_no_es_error) ... ok
+test_valor_no_representable_se_rechaza (test_pipeline.TestCasos.test_valor_no_representable_se_rechaza) ... ok
+test_artefacto_danado_reprocesa (test_pipeline.TestIdempotencia.test_artefacto_danado_reprocesa) ... ok
+test_fuente_cambiada_reprocesa (test_pipeline.TestIdempotencia.test_fuente_cambiada_reprocesa) ... ok
+test_recuperacion_de_temporales (test_pipeline.TestIdempotencia.test_recuperacion_de_temporales) ... ok
+test_reprocesar_se_omite_y_forzar_reemplaza (test_pipeline.TestIdempotencia.test_reprocesar_se_omite_y_forzar_reemplaza) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 1.965s
+
+OK

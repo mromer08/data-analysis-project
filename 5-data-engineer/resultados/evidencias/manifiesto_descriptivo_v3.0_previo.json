@@ -1,0 +1,1335 @@
+{
+ "archivos": {
+  "201101": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=01/parte_201101.parquet",
+   "filas": 494400,
+   "bytes": 24330757,
+   "sha256": "caa50a6536a4c64b934d1e1605d066dddbb533e221e09b2500d58dacbf35b0f7",
+   "segundos": 8.5
+  },
+  "201102": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=02/parte_201102.parquet",
+   "filas": 455516,
+   "bytes": 22731995,
+   "sha256": "06081c0d5fadfb12fa787cbc654ca615d7d1e30196e096722fe465ca19ccee89",
+   "segundos": 7.2
+  },
+  "201103": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=03/parte_201103.parquet",
+   "filas": 526687,
+   "bytes": 25508976,
+   "sha256": "b853f695cc5faee0b6fbb24901fc2c812b8deb121d06f818a8babf92d670bf38",
+   "segundos": 8.2
+  },
+  "201104": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=04/parte_201104.parquet",
+   "filas": 507024,
+   "bytes": 24809629,
+   "sha256": "92a5a3731d45a5dae696413fe162c01ef7bf0d4471587b7fa4a597fde2043bb6",
+   "segundos": 8.0
+  },
+  "201105": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=05/parte_201105.parquet",
+   "filas": 520612,
+   "bytes": 25741059,
+   "sha256": "f08772b430eacbfa4008ca7bebe12b322c69394aeb2e082cc0632c981b258269",
+   "segundos": 8.2
+  },
+  "201106": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=06/parte_201106.parquet",
+   "filas": 528588,
+   "bytes": 26379749,
+   "sha256": "9b8964b157e2e6af2a4de5e7a3208bd408a7912ff43aa97e5467743330dfaaaa",
+   "segundos": 8.6
+  },
+  "201107": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=07/parte_201107.parquet",
+   "filas": 547219,
+   "bytes": 26662590,
+   "sha256": "39563eeb87237a510d1c55bcc011a596f5b5450e96ce0969094c5f40306cbb79",
+   "segundos": 8.9
+  },
+  "201108": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=08/parte_201108.parquet",
+   "filas": 541442,
+   "bytes": 26924803,
+   "sha256": "c8adfe00711b412e4be9c33353b90dc908d9046196e9af016cab684226e0ee3c",
+   "segundos": 8.7
+  },
+  "201109": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=09/parte_201109.parquet",
+   "filas": 487468,
+   "bytes": 23996442,
+   "sha256": "73ef0835f8c85a5b9241ad293a49ca32fd8a45b246f044e61832f05eb1c94334",
+   "segundos": 8.1
+  },
+  "201110": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=10/parte_201110.parquet",
+   "filas": 504397,
+   "bytes": 24522805,
+   "sha256": "70ffef0d3bdc3d25ad29cfc3eea81b38e728ddd7da18197b5a60d0c00db48fa0",
+   "segundos": 8.1
+  },
+  "201111": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=11/parte_201111.parquet",
+   "filas": 478040,
+   "bytes": 23773256,
+   "sha256": "acf6ceddd8b9c32f5853dea938863bb3a923f1f292ac8ea9c1df2f6c95808a2c",
+   "segundos": 8.0
+  },
+  "201112": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2011/mes=12/parte_201112.parquet",
+   "filas": 493888,
+   "bytes": 24427557,
+   "sha256": "9e66a28d305c45d82a2251e60f3a369fa08a5fcaea1a0b20a6e6996fdbf044b2",
+   "segundos": 8.1
+  },
+  "201201": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=01/parte_201201.parquet",
+   "filas": 486133,
+   "bytes": 23766092,
+   "sha256": "8342fe2f8f84d1463ed94d727621995388fbb254e4393e15e92b073dac77757d",
+   "segundos": 8.0
+  },
+  "201202": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=02/parte_201202.parquet",
+   "filas": 464826,
+   "bytes": 22931765,
+   "sha256": "f4107c0f2e9adf540a5d584fe5318ff03d479b0164bfe65dfe22f95bcebca981",
+   "segundos": 7.8
+  },
+  "201203": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=03/parte_201203.parquet",
+   "filas": 521628,
+   "bytes": 25917479,
+   "sha256": "e6d971eac3590ba4442063ed3c0e167d487752a6d8b643d51cc58ce9420f8b63",
+   "segundos": 8.2
+  },
+  "201204": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=04/parte_201204.parquet",
+   "filas": 505218,
+   "bytes": 25352410,
+   "sha256": "b3dd65e2b3279b3eeccae41280aa5e39e90fdec8572ac8d708f70c674f7330bc",
+   "segundos": 8.2
+  },
+  "201205": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=05/parte_201205.parquet",
+   "filas": 518423,
+   "bytes": 26121566,
+   "sha256": "b76694f010b747d6565d629e0813de45b8cf4c168ca1bffdc67e6f36a6ea565e",
+   "segundos": 8.5
+  },
+  "201206": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=06/parte_201206.parquet",
+   "filas": 526933,
+   "bytes": 26846260,
+   "sha256": "4cf3abb0e89e903ed78b86d8c4f296bdce8b2c67bce47d56f159f11318820aad",
+   "segundos": 8.6
+  },
+  "201207": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=07/parte_201207.parquet",
+   "filas": 545131,
+   "bytes": 28015587,
+   "sha256": "a5323da1d783af0c4287bf4b23fa31213b504570fd9cafd582d325dacf5419e9",
+   "segundos": 8.7
+  },
+  "201208": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=08/parte_201208.parquet",
+   "filas": 540793,
+   "bytes": 27804445,
+   "sha256": "d61f635e7f100b01072cf813cfce943c333bcb4fffc69b2eb5bb08bb6b12bd23",
+   "segundos": 8.7
+  },
+  "201209": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=09/parte_201209.parquet",
+   "filas": 490199,
+   "bytes": 24764607,
+   "sha256": "e201db2087328153a4435c1a5e6e97621a73e8953c91bb9830d858db98369391",
+   "segundos": 8.0
+  },
+  "201210": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=10/parte_201210.parquet",
+   "filas": 515254,
+   "bytes": 25949510,
+   "sha256": "cbcaaa91acee2befdf21ce0082d0567b5c5bb0ce1b6d67e913e34be7ea028500",
+   "segundos": 8.1
+  },
+  "201211": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=11/parte_201211.parquet",
+   "filas": 488006,
+   "bytes": 25155022,
+   "sha256": "69729b8953a206b6c91a504c50ba9834673a244957d8cb83e4e807e683d5f577",
+   "segundos": 9.8
+  },
+  "201212": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2012/mes=12/parte_201212.parquet",
+   "filas": 494218,
+   "bytes": 25690248,
+   "sha256": "4e6753c7781a7f3a920c982c32de374e38477e2354bcc6e596744c54a541552c",
+   "segundos": 9.9
+  },
+  "201301": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=01/parte_201301.parquet",
+   "filas": 509519,
+   "bytes": 25940549,
+   "sha256": "9b9fb7e72a82cd2f68b6f8e7c4763aa7430ddeb127cf96fb88d8db7a7dd32a8c",
+   "segundos": 10.3
+  },
+  "201302": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=02/parte_201302.parquet",
+   "filas": 469746,
+   "bytes": 24245824,
+   "sha256": "b8aaa9ef4f9eb3ffbb0f0cb97a8cb472a2a37ec80d94e8206c7e40ccebe4a207",
+   "segundos": 9.4
+  },
+  "201303": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=03/parte_201303.parquet",
+   "filas": 552312,
+   "bytes": 28213835,
+   "sha256": "4e1e40e6688409f4ab9948ab875b6e82b35e9faa3f83be7dcb07eec1f7dba9cc",
+   "segundos": 10.9
+  },
+  "201304": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=04/parte_201304.parquet",
+   "filas": 536393,
+   "bytes": 27458401,
+   "sha256": "2114c8cff8961ba760b02347a74c846fa05d2151db7a85eea8c23cf79353e5d3",
+   "segundos": 10.7
+  },
+  "201305": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=05/parte_201305.parquet",
+   "filas": 548642,
+   "bytes": 28155678,
+   "sha256": "74120fe01d4a429a9e159a9934acf6f4050caa5dd547efebcc086b226a6bd0c5",
+   "segundos": 10.7
+  },
+  "201306": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=06/parte_201306.parquet",
+   "filas": 552141,
+   "bytes": 29076649,
+   "sha256": "88e078fa0d0083512d056467e53eb6bc8d444c098155011d0e72134ad1761cce",
+   "segundos": 11.0
+  },
+  "201307": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=07/parte_201307.parquet",
+   "filas": 571623,
+   "bytes": 29936693,
+   "sha256": "597944b4605cacc469510e27842272753d90fcc0d0966cfc06c2d14995bc1d65",
+   "segundos": 11.4
+  },
+  "201308": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=08/parte_201308.parquet",
+   "filas": 562921,
+   "bytes": 29250426,
+   "sha256": "7d08ea5823e2c6ac8999592f06222fb9311897c7b2603c7c6f9894417a7bb124",
+   "segundos": 11.1
+  },
+  "201309": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=09/parte_201309.parquet",
+   "filas": 510806,
+   "bytes": 25774047,
+   "sha256": "3fb4004295362f062764f73a1d2c879891d0070dcdfa6c2ad6a2d92f9c42ae3e",
+   "segundos": 10.2
+  },
+  "201310": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=10/parte_201310.parquet",
+   "filas": 535344,
+   "bytes": 26614869,
+   "sha256": "faeb874af76a4aa7f7d60fd665b8b829694482065f670e974f20117de8db5104",
+   "segundos": 10.6
+  },
+  "201311": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=11/parte_201311.parquet",
+   "filas": 503296,
+   "bytes": 25557475,
+   "sha256": "9f4fc5f29d9f88760d613f9288a776c5e16978597a12fd721cbe0bc2592b9bac",
+   "segundos": 9.9
+  },
+  "201312": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2013/mes=12/parte_201312.parquet",
+   "filas": 516739,
+   "bytes": 27466843,
+   "sha256": "2d7473fc314903baf5ba6e343c65d17b80eaf2e7fd5a8980af5b29ed848aa588",
+   "segundos": 10.3
+  },
+  "201401": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=01/parte_201401.parquet",
+   "filas": 471949,
+   "bytes": 24679055,
+   "sha256": "d7e7a3bcbc31b7d7e58c0ac52d399432cafd589987203361004184aa30beaa45",
+   "segundos": 9.4
+  },
+  "201402": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=02/parte_201402.parquet",
+   "filas": 430602,
+   "bytes": 22675916,
+   "sha256": "df577dfe02689d2e4eb9b2285630d8d69a41e6ebda1f4bb8313e3c5002eb0dc5",
+   "segundos": 8.7
+  },
+  "201403": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=03/parte_201403.parquet",
+   "filas": 503758,
+   "bytes": 25924418,
+   "sha256": "c96887eee700526a6c2e3b4fa460add83750a2865f93c0b83432d7a504e772f8",
+   "segundos": 10.0
+  },
+  "201404": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=04/parte_201404.parquet",
+   "filas": 483499,
+   "bytes": 24721424,
+   "sha256": "3374dc036b1535ae96b8bee1e589d9a36dd328c0cdfbc85101f4afe407ccecf8",
+   "segundos": 9.7
+  },
+  "201405": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=05/parte_201405.parquet",
+   "filas": 499278,
+   "bytes": 25942583,
+   "sha256": "35790f3dfd6082b1fff3b08cba455068fca434283156c1feaf6e528ca55e8bb8",
+   "segundos": 9.9
+  },
+  "201406": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=06/parte_201406.parquet",
+   "filas": 502617,
+   "bytes": 25984933,
+   "sha256": "bd67bc1ad40ef0396fd6582ac38d4984f107cdd265e86ae823eb1d88763e65e3",
+   "segundos": 10.2
+  },
+  "201407": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=07/parte_201407.parquet",
+   "filas": 520880,
+   "bytes": 26917874,
+   "sha256": "251500c82f291b586de45243d6a63bc1b8e4fcbb680094971c0bc03b868fbf26",
+   "segundos": 10.2
+  },
+  "201408": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=08/parte_201408.parquet",
+   "filas": 507491,
+   "bytes": 26123492,
+   "sha256": "67f68b001807e5f0a48f4bee772a74903bf79385981ed04585fc5a6084ab70b1",
+   "segundos": 10.0
+  },
+  "201409": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=09/parte_201409.parquet",
+   "filas": 469489,
+   "bytes": 23829974,
+   "sha256": "dccdbd2276d6685eedcfd9c9e2d5c2ce2ea49cdb61d16bda8c1def71c56e19ad",
+   "segundos": 9.3
+  },
+  "201410": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=10/parte_201410.parquet",
+   "filas": 491011,
+   "bytes": 24890913,
+   "sha256": "1a0c06ad1c38001715a111f206a3420a2933fdea49d92b195ea0b7e7ad05000e",
+   "segundos": 9.8
+  },
+  "201411": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=11/parte_201411.parquet",
+   "filas": 462054,
+   "bytes": 24189507,
+   "sha256": "b3ae2277b42946e989b4be6dee3a518a919e0e43b02140e31b6215e9afccf081",
+   "segundos": 9.4
+  },
+  "201412": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2014/mes=12/parte_201412.parquet",
+   "filas": 477183,
+   "bytes": 25284890,
+   "sha256": "6526efab667854d87ac09e01de228035ffd86271af5ca2b7eff2d464efbef113",
+   "segundos": 9.5
+  },
+  "201501": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=01/parte_201501.parquet",
+   "filas": 469968,
+   "bytes": 24552549,
+   "sha256": "7cc7894c6b9e3306574e671b584131efea5dfa7be96333b5dfc66cc9a97fe1b1",
+   "segundos": 9.4
+  },
+  "201502": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=02/parte_201502.parquet",
+   "filas": 429191,
+   "bytes": 22652806,
+   "sha256": "df1429f448f52a64f328816a1bf259d61e7e0a2055a2d4ed694001f21e45bb47",
+   "segundos": 8.6
+  },
+  "201503": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=03/parte_201503.parquet",
+   "filas": 504312,
+   "bytes": 26180904,
+   "sha256": "d8655a57beccf35cffa5390c2e12cb5a8a0a35f70518778b7d0a396923405c94",
+   "segundos": 10.1
+  },
+  "201504": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=04/parte_201504.parquet",
+   "filas": 485151,
+   "bytes": 24744261,
+   "sha256": "eb11009a7cfb04e1b43a2c3ab5152cc2f308736f65cbee7ffb0eecc1016f1b04",
+   "segundos": 9.6
+  },
+  "201505": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=05/parte_201505.parquet",
+   "filas": 496993,
+   "bytes": 25393091,
+   "sha256": "2a3ad1a316c9f3a21409587e0ff951d12019730c2da5c4a4ae30aa0c8d728310",
+   "segundos": 8.2
+  },
+  "201506": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=06/parte_201506.parquet",
+   "filas": 503897,
+   "bytes": 26615295,
+   "sha256": "5131b2d27525c281791f6401675b13406b2da1694ee6c3fb8209fce146efc039",
+   "segundos": 8.2
+  },
+  "201507": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=07/parte_201507.parquet",
+   "filas": 520718,
+   "bytes": 26953367,
+   "sha256": "7281693f46fe0797a3e8ffe24102c65b7de69cb1598b83d7969c994f6468a056",
+   "segundos": 8.3
+  },
+  "201508": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=08/parte_201508.parquet",
+   "filas": 510536,
+   "bytes": 26310488,
+   "sha256": "f72b467c517563a8a1cd47b24aba94e96a7004b2e8f6c206285a7d9c1110e426",
+   "segundos": 8.1
+  },
+  "201509": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=09/parte_201509.parquet",
+   "filas": 464946,
+   "bytes": 23687237,
+   "sha256": "dd1437149df052a364994c304381b222f05ab8bc9b85b64b0ef884d6d6c76e69",
+   "segundos": 7.6
+  },
+  "201510": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=10/parte_201510.parquet",
+   "filas": 486165,
+   "bytes": 24820294,
+   "sha256": "759ef1d3ffb91c7d7bf8698c637bf772c5b344d7a181f5292cf718c0fcd5585c",
+   "segundos": 7.9
+  },
+  "201511": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=11/parte_201511.parquet",
+   "filas": 467972,
+   "bytes": 24413452,
+   "sha256": "ae058cf4c944e2ee7ab6d9aebb04cf1d820377a69446063e3782f87d312b81ae",
+   "segundos": 9.4
+  },
+  "201512": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2015/mes=12/parte_201512.parquet",
+   "filas": 479230,
+   "bytes": 25272695,
+   "sha256": "31144c2026f26bc71052b805493cd34c70303c8e1307f32a35abd51632e93830",
+   "segundos": 7.7
+  },
+  "201601": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=01/parte_201601.parquet",
+   "filas": 445827,
+   "bytes": 23445356,
+   "sha256": "3dc51ffe82f1f1f459d83a570559b36121a2b5acf34b702cf2e30bf3c52da0ab",
+   "segundos": 8.9
+  },
+  "201602": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=02/parte_201602.parquet",
+   "filas": 423889,
+   "bytes": 22170890,
+   "sha256": "0b5399d3b1e5b76c64832c0a342b21acefa789c1fdfe2be5dcd8c230ab67c8a3",
+   "segundos": 8.4
+  },
+  "201603": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=03/parte_201603.parquet",
+   "filas": 479122,
+   "bytes": 24755920,
+   "sha256": "151901d327faf3a8ded3f9701873b0917f4ed3ba24f641d73fec74dc24a98da8",
+   "segundos": 9.6
+  },
+  "201604": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=04/parte_201604.parquet",
+   "filas": 461630,
+   "bytes": 24120064,
+   "sha256": "b19dd33d08cd35a5d45f78c502763afb47d183182931de2adff85787a10c694b",
+   "segundos": 9.2
+  },
+  "201605": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=05/parte_201605.parquet",
+   "filas": 479358,
+   "bytes": 24372024,
+   "sha256": "becbafb0f467a8ab5735d11698c25837487cd31a429151f7ff2b06f7dc65af89",
+   "segundos": 10.0
+  },
+  "201606": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=06/parte_201606.parquet",
+   "filas": 487637,
+   "bytes": 25500140,
+   "sha256": "a9ccf9f8a8d618735920513b649255bd92cbae8389f8421534cc3ee479d15d6f",
+   "segundos": 9.8
+  },
+  "201607": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=07/parte_201607.parquet",
+   "filas": 502457,
+   "bytes": 26823623,
+   "sha256": "f4458ba23e8511ac0e991bcee8ddd0da07b7e7d3ec93f5c7ca6227b2ce8b3ade",
+   "segundos": 10.0
+  },
+  "201608": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=08/parte_201608.parquet",
+   "filas": 498347,
+   "bytes": 26645253,
+   "sha256": "b5815291ca17959238704d042c55c2454328e0b1da235698cdca6977602204c5",
+   "segundos": 10.0
+  },
+  "201609": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=09/parte_201609.parquet",
+   "filas": 454878,
+   "bytes": 23663321,
+   "sha256": "72f58378617ba70dd0c0330f395bd0d78ded2ec9a76657fb805201991d84e28b",
+   "segundos": 9.1
+  },
+  "201610": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=10/parte_201610.parquet",
+   "filas": 472626,
+   "bytes": 24595703,
+   "sha256": "d773d69009feb0257861a727f5cccb625fd91cda696e66ca9864d9ea58061eef",
+   "segundos": 9.3
+  },
+  "201611": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=11/parte_201611.parquet",
+   "filas": 450938,
+   "bytes": 23883988,
+   "sha256": "5187fb69759de6a1ffe4f4e2b178915b5c6c0172ccf1b5fd377654710ae4fc53",
+   "segundos": 9.0
+  },
+  "201612": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2016/mes=12/parte_201612.parquet",
+   "filas": 460949,
+   "bytes": 24253146,
+   "sha256": "f654789ef3ad96c199e68d67247f11df07801e700d254a4a8e4f280f14dbeea8",
+   "segundos": 9.2
+  },
+  "201701": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=01/parte_201701.parquet",
+   "filas": 450017,
+   "bytes": 24613342,
+   "sha256": "1747baf9b430ba9367bd3a717427f9cd11d71ea1cd29617b7c9f8f2905891d4d",
+   "segundos": 9.1
+  },
+  "201702": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=02/parte_201702.parquet",
+   "filas": 410517,
+   "bytes": 21063253,
+   "sha256": "b8917bcbbb4bdddf9106c223df497db3fc6f2b528f0e4fa3976e469df61e578b",
+   "segundos": 8.1
+  },
+  "201703": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=03/parte_201703.parquet",
+   "filas": 488597,
+   "bytes": 25380055,
+   "sha256": "0df0951d7e2d73c9d0822defccd0b7e3d766566755a1e4f72268e0873bca475d",
+   "segundos": 9.8
+  },
+  "201704": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=04/parte_201704.parquet",
+   "filas": 468329,
+   "bytes": 24248690,
+   "sha256": "7b9c7021efa647af1941d40531d5e5f213aad233f2bcb4146e2c7c78d1af4af9",
+   "segundos": 9.2
+  },
+  "201705": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=05/parte_201705.parquet",
+   "filas": 486483,
+   "bytes": 24779368,
+   "sha256": "8c81eee099fd588a892f212b0615d16f26d5b936049dba9f9fa65593b904034b",
+   "segundos": 9.7
+  },
+  "201706": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=06/parte_201706.parquet",
+   "filas": 494266,
+   "bytes": 25967791,
+   "sha256": "374bb64ce24e1bc5af64e65dc70fe0ec6530873b8159ceb4f4954ea0f42c87b6",
+   "segundos": 10.0
+  },
+  "201707": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=07/parte_201707.parquet",
+   "filas": 509070,
+   "bytes": 25917814,
+   "sha256": "2ed75a6a1d395501a233facdf61e83ea98190b6fa757b75ecc06d408ead3ae5c",
+   "segundos": 10.1
+  },
+  "201708": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=08/parte_201708.parquet",
+   "filas": 510451,
+   "bytes": 26920503,
+   "sha256": "fa54b50e995c63c9bd7633e0df600fa3977ed2e95f96ab90f63d10581f69fb02",
+   "segundos": 10.0
+  },
+  "201709": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=09/parte_201709.parquet",
+   "filas": 458727,
+   "bytes": 23589980,
+   "sha256": "914ba1ba8685d2ab70b951c057cd4be1e7de5a0504d8a8440bc5a379aa4e9b1a",
+   "segundos": 9.1
+  },
+  "201710": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=10/parte_201710.parquet",
+   "filas": 479797,
+   "bytes": 24135221,
+   "sha256": "69bcdfb426dde157ddf58954797bcb86104d990555d252a3841d3895cdf515e7",
+   "segundos": 9.6
+  },
+  "201711": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=11/parte_201711.parquet",
+   "filas": 454162,
+   "bytes": 23255379,
+   "sha256": "9b4f693a7cb112f3e06215f9426abc9baa8a9427bb55b195ddafa5fd6574ab7d",
+   "segundos": 8.9
+  },
+  "201712": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2017/mes=12/parte_201712.parquet",
+   "filas": 464205,
+   "bytes": 24393928,
+   "sha256": "e588721373f6a05217cd3d746ec54d87d437560ed82f82d6d110cd92f4933998",
+   "segundos": 9.4
+  },
+  "201801": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=01/parte_201801.parquet",
+   "filas": 570138,
+   "bytes": 30770881,
+   "sha256": "16b8ec21d56c1444051c4f10a776ea4cb08bfd59862e3d1786d1dc90aef265ba",
+   "segundos": 9.1
+  },
+  "201802": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=02/parte_201802.parquet",
+   "filas": 520769,
+   "bytes": 27934313,
+   "sha256": "1137c4731bbb4713e1a4fc1f16e6a1949f98239a0bff079bda231a0640c17e10",
+   "segundos": 8.2
+  },
+  "201803": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=03/parte_201803.parquet",
+   "filas": 612034,
+   "bytes": 32287302,
+   "sha256": "45f11fcf8777ca944c8cba9b6d0cfebca378c71a494e59397de88eadc88fd949",
+   "segundos": 12.2
+  },
+  "201804": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=04/parte_201804.parquet",
+   "filas": 596078,
+   "bytes": 32382544,
+   "sha256": "7e6512f690620d9f8188d077719a7d5ea9cdadacd9d597322ab83b64b3b366e6",
+   "segundos": 11.7
+  },
+  "201805": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=05/parte_201805.parquet",
+   "filas": 616573,
+   "bytes": 33102259,
+   "sha256": "55b9e435e64c4a41076c4066a20c7df578fd7007e27f6fb21195726265358b36",
+   "segundos": 12.3
+  },
+  "201806": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=06/parte_201806.parquet",
+   "filas": 626217,
+   "bytes": 34312921,
+   "sha256": "262a33089ae925729c13e373fce321ace16428b6218595c93040eb7cf43d240c",
+   "segundos": 12.6
+  },
+  "201807": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=07/parte_201807.parquet",
+   "filas": 645317,
+   "bytes": 34809972,
+   "sha256": "1e62347aaf782e9f3e76fd5c930867951b76bb61d4f2deb796036f1b7faa22a9",
+   "segundos": 12.7
+  },
+  "201808": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=08/parte_201808.parquet",
+   "filas": 637103,
+   "bytes": 34708395,
+   "sha256": "083dced85e66a34611e110544da58b8dd2742e6edc250b97506c3ed4f073cd6c",
+   "segundos": 12.8
+  },
+  "201809": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=09/parte_201809.parquet",
+   "filas": 585765,
+   "bytes": 31417857,
+   "sha256": "bd6b4345596269d2854d5b5ca176a100083e1c68a6c742074ba61de9e1fbb1b8",
+   "segundos": 11.6
+  },
+  "201810": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=10/parte_201810.parquet",
+   "filas": 616128,
+   "bytes": 33147062,
+   "sha256": "b9bf8917b28056133ffc4560aefe121471bddbd296c95d9b0f6eacb792f5d27b",
+   "segundos": 13.1
+  },
+  "201811": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=11/parte_201811.parquet",
+   "filas": 586231,
+   "bytes": 31747367,
+   "sha256": "4e10a142467c4ee4e0c785dbc4006cbd2fc118976c6032411c29006999eee370",
+   "segundos": 12.0
+  },
+  "201812": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2018/mes=12/parte_201812.parquet",
+   "filas": 593842,
+   "bytes": 32215681,
+   "sha256": "0cdabbc513846a8b4049fa83533436c14ad499f8095d66b643500b4ffd4241c9",
+   "segundos": 12.6
+  },
+  "201901": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=01/parte_201901.parquet",
+   "filas": 583985,
+   "bytes": 30360973,
+   "sha256": "6839d97ccc5455dcd7bfa49c613aef712ec3b808fde49d1edea080deeda5ec39",
+   "segundos": 12.4
+  },
+  "201902": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=02/parte_201902.parquet",
+   "filas": 533175,
+   "bytes": 28116487,
+   "sha256": "c097cf0ad59be5fad1977dd9a3a468d800355c37155031c5a9ccf28a4f4670cc",
+   "segundos": 11.5
+  },
+  "201903": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=03/parte_201903.parquet",
+   "filas": 632074,
+   "bytes": 32825650,
+   "sha256": "609c0e5c02a3f40566d6a72b5f4f4699ace3b24f5fc780df66692d82b3121211",
+   "segundos": 13.4
+  },
+  "201904": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=04/parte_201904.parquet",
+   "filas": 612023,
+   "bytes": 31786810,
+   "sha256": "2594335c66f897e109ddd66fe43662f4a11b714fb0c8e2566a87060b9b1f8c24",
+   "segundos": 12.7
+  },
+  "201905": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=05/parte_201905.parquet",
+   "filas": 636390,
+   "bytes": 33324116,
+   "sha256": "e4396a9a799c31f0764330d0cf3849ec1eba6f796667dfe106d17a269585838d",
+   "segundos": 13.4
+  },
+  "201906": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=06/parte_201906.parquet",
+   "filas": 636691,
+   "bytes": 34130130,
+   "sha256": "4ca592e5f12d883375b2f6df4914fb602d13d4d0d7f1fc78adb3bf2c6c7c3d37",
+   "segundos": 12.7
+  },
+  "201907": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=07/parte_201907.parquet",
+   "filas": 659029,
+   "bytes": 34330520,
+   "sha256": "dc22bfd0edb44143f26774e5fb50c7d7f9beb1dea04a4057d0d269ec8b64ef25",
+   "segundos": 13.1
+  },
+  "201908": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=08/parte_201908.parquet",
+   "filas": 658461,
+   "bytes": 34758691,
+   "sha256": "95995cd632c21e2cdf4a2d966cf1cfb023e9a3c1f1f968f3bbb7e06e07f73dc4",
+   "segundos": 13.1
+  },
+  "201909": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=09/parte_201909.parquet",
+   "filas": 605979,
+   "bytes": 31522826,
+   "sha256": "4b2ba82b783e63b9e075478a3eb1f5a2a4f2c5f79891e0d7cd128d51bd3fc54e",
+   "segundos": 12.3
+  },
+  "201910": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=10/parte_201910.parquet",
+   "filas": 636014,
+   "bytes": 33496223,
+   "sha256": "ba66498c60c17f2fb9e3fe25638a625f821b38a0ebae8e823ed49b1499b77a2f",
+   "segundos": 10.4
+  },
+  "201911": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=11/parte_201911.parquet",
+   "filas": 602453,
+   "bytes": 31842736,
+   "sha256": "ce38f063c5b22bc0ec0c0267abdf2b9e545770087c8f19649d813b7ec51acb3f",
+   "segundos": 12.0
+  },
+  "201912": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2019/mes=12/parte_201912.parquet",
+   "filas": 625763,
+   "bytes": 35477767,
+   "sha256": "98d1c904f97a664afaa093fb5a0712cb68f745dbe75b9b292c08392d351672bf",
+   "segundos": 12.7
+  },
+  "202001": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=01/parte_202001.parquet",
+   "filas": 607346,
+   "bytes": 32400962,
+   "sha256": "0c08e6d4031d546bdbc513daec9f2b4cd394aa9afba0c19d04c9b3c88c0ba375",
+   "segundos": 12.2
+  },
+  "202002": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=02/parte_202002.parquet",
+   "filas": 574268,
+   "bytes": 30051518,
+   "sha256": "75b8b260b1a0802d7395339b0338a754edb74c259c50f18969947439a5681c36",
+   "segundos": 11.3
+  },
+  "202003": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=03/parte_202003.parquet",
+   "filas": 648229,
+   "bytes": 32309993,
+   "sha256": "ca964c99056b32ec6f1ee7ecb497a360ab0226f4859322d928f4bbab2229095f",
+   "segundos": 12.6
+  },
+  "202004": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=04/parte_202004.parquet",
+   "filas": 313382,
+   "bytes": 14262554,
+   "sha256": "daec3bfd106a75da098709ded8f6f294f9b4f4e14c4184f91bed319150191e18",
+   "segundos": 5.9
+  },
+  "202005": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=05/parte_202005.parquet",
+   "filas": 180617,
+   "bytes": 8748331,
+   "sha256": "01ea35bf1d4d95981bc8e222daae5552e396dcbd13cfc817c36839514486955c",
+   "segundos": 3.5
+  },
+  "202006": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=06/parte_202006.parquet",
+   "filas": 223732,
+   "bytes": 11108989,
+   "sha256": "c60d4353de85994824b2026d18889ba44993578fb47dfaf5cba1c6dbdc3d633c",
+   "segundos": 4.4
+  },
+  "202007": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=07/parte_202007.parquet",
+   "filas": 352888,
+   "bytes": 17431781,
+   "sha256": "35ffa3f1ba8affc4885ce6546529f9c8451bcc83fd514398462fa53275a6f911",
+   "segundos": 7.1
+  },
+  "202008": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=08/parte_202008.parquet",
+   "filas": 376715,
+   "bytes": 18506370,
+   "sha256": "579c3e4a32854b0c7cce84e293b3903d10d85db20789572895ce2acb74aa784b",
+   "segundos": 7.5
+  },
+  "202009": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=09/parte_202009.parquet",
+   "filas": 323347,
+   "bytes": 15939227,
+   "sha256": "313dd3ea13660baf07693abaffc60c4ab295e55f3526c7404db9b69318a08bf9",
+   "segundos": 6.5
+  },
+  "202010": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=10/parte_202010.parquet",
+   "filas": 352106,
+   "bytes": 17920229,
+   "sha256": "dbfcdae4caa6b6aa43d2d3533898c440ec3d7e57922f7c5d7ded085f0c2f1254",
+   "segundos": 8.8
+  },
+  "202011": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=11/parte_202011.parquet",
+   "filas": 364367,
+   "bytes": 19000183,
+   "sha256": "33a3c3d82ed334e8e7ce54ac1a73e35d764e93f551be4bb97d34f36ac75e6a98",
+   "segundos": 8.4
+  },
+  "202012": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2020/mes=12/parte_202012.parquet",
+   "filas": 371357,
+   "bytes": 19484302,
+   "sha256": "c49d6a1e6ac7a6af7042f0146c409214e2703b4fb2e1d55c8bd04c1382f6b663",
+   "segundos": 7.6
+  },
+  "202101": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=01/parte_202101.parquet",
+   "filas": 361428,
+   "bytes": 18973049,
+   "sha256": "1f2e1def0c55e9a3f8a1f6d8f5b4e2b3ed5f6715d29d141530a5e30e8e2bbe95",
+   "segundos": 7.6
+  },
+  "202102": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=02/parte_202102.parquet",
+   "filas": 332468,
+   "bytes": 17480600,
+   "sha256": "e18d0b02b5efa5c6808fcd4222848a8e310dd951da7dd29b0a2a2cdadeba9a1a",
+   "segundos": 6.9
+  },
+  "202103": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=03/parte_202103.parquet",
+   "filas": 444476,
+   "bytes": 23089222,
+   "sha256": "c6a4aab9d28dd411d53f4b63ced5843eb1b916e6c0c29c13d0d3f7c8da3d48df",
+   "segundos": 9.5
+  },
+  "202104": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=04/parte_202104.parquet",
+   "filas": 450637,
+   "bytes": 22935098,
+   "sha256": "f6512eb528f54f0e7311e9709b3c2b56ba609417512ae68583859708c1458c44",
+   "segundos": 8.9
+  },
+  "202105": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=05/parte_202105.parquet",
+   "filas": 495544,
+   "bytes": 24822632,
+   "sha256": "77918559e8ed04e8e965691f4ff81e63c35975ed0ab4c0d3d6d2e34effaa9389",
+   "segundos": 9.9
+  },
+  "202106": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=06/parte_202106.parquet",
+   "filas": 546124,
+   "bytes": 29034088,
+   "sha256": "a152cc1fa60841e430cc2039eef7c3010426ce97977e537273818aa11a404a9b",
+   "segundos": 10.8
+  },
+  "202107": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=07/parte_202107.parquet",
+   "filas": 583258,
+   "bytes": 31344148,
+   "sha256": "0ead95a1eb0f18889b2cff2cda7917d26329bb989c714b75032c349f0ec57019",
+   "segundos": 11.5
+  },
+  "202108": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=08/parte_202108.parquet",
+   "filas": 579179,
+   "bytes": 30732453,
+   "sha256": "7f9c41bd1df978c4ec115de5b5563738b8243303da41648e0fc729daf5b094d3",
+   "segundos": 11.5
+  },
+  "202109": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=09/parte_202109.parquet",
+   "filas": 538051,
+   "bytes": 28130975,
+   "sha256": "f3d2ee6675747dc90b8b6fc79f962f5dcb14d685c16c9947078accc8557a4db2",
+   "segundos": 10.6
+  },
+  "202110": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=10/parte_202110.parquet",
+   "filas": 564788,
+   "bytes": 30234859,
+   "sha256": "1e9afa6e44ee640e6391597b240a1992f12003dcadeb6a0ef4e70a519cb31781",
+   "segundos": 11.3
+  },
+  "202111": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=11/parte_202111.parquet",
+   "filas": 547559,
+   "bytes": 29432418,
+   "sha256": "234e26f47b6f26e0e64f7bfb06974e670e20520b4d30ee3e08589615c83f14e7",
+   "segundos": 10.9
+  },
+  "202112": {
+   "archivo": "D:/Downloads/BTS_Vuelos_2011_2021/data_engineer/data_engineering/salidas/parquet/descriptivo/anio=2021/mes=12/parte_202112.parquet",
+   "filas": 551885,
+   "bytes": 30138356,
+   "sha256": "fe050cefd2f554a63fb13cbf0958bd540d5f0a134625e9f9f8d1378aba9a5cce",
+   "segundos": 10.9
+  }
+ },
+ "esquema": [
+  {
+   "columna": "vuelo_id",
+   "tipo": "int64"
+  },
+  {
+   "columna": "periodo",
+   "tipo": "int32"
+  },
+  {
+   "columna": "registro_ordinal",
+   "tipo": "int32"
+  },
+  {
+   "columna": "fl_date",
+   "tipo": "date32[day]"
+  },
+  {
+   "columna": "year",
+   "tipo": "int16"
+  },
+  {
+   "columna": "quarter",
+   "tipo": "int16"
+  },
+  {
+   "columna": "month",
+   "tipo": "int16"
+  },
+  {
+   "columna": "day_of_month",
+   "tipo": "int16"
+  },
+  {
+   "columna": "day_of_week",
+   "tipo": "int16"
+  },
+  {
+   "columna": "carrier_code",
+   "tipo": "string"
+  },
+  {
+   "columna": "airline_id",
+   "tipo": "int32"
+  },
+  {
+   "columna": "tail_num",
+   "tipo": "string"
+  },
+  {
+   "columna": "flight_number",
+   "tipo": "string"
+  },
+  {
+   "columna": "origin_airport_id",
+   "tipo": "int32"
+  },
+  {
+   "columna": "origin",
+   "tipo": "string"
+  },
+  {
+   "columna": "origin_city_name",
+   "tipo": "string"
+  },
+  {
+   "columna": "origin_state",
+   "tipo": "string"
+  },
+  {
+   "columna": "origin_state_name",
+   "tipo": "string"
+  },
+  {
+   "columna": "dest_airport_id",
+   "tipo": "int32"
+  },
+  {
+   "columna": "dest",
+   "tipo": "string"
+  },
+  {
+   "columna": "dest_city_name",
+   "tipo": "string"
+  },
+  {
+   "columna": "dest_state",
+   "tipo": "string"
+  },
+  {
+   "columna": "dest_state_name",
+   "tipo": "string"
+  },
+  {
+   "columna": "crs_dep_time",
+   "tipo": "string"
+  },
+  {
+   "columna": "dep_time",
+   "tipo": "string"
+  },
+  {
+   "columna": "dep_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "dep_del15",
+   "tipo": "int16"
+  },
+  {
+   "columna": "dep_time_blk",
+   "tipo": "string"
+  },
+  {
+   "columna": "taxi_out",
+   "tipo": "int16"
+  },
+  {
+   "columna": "wheels_off",
+   "tipo": "string"
+  },
+  {
+   "columna": "wheels_on",
+   "tipo": "string"
+  },
+  {
+   "columna": "taxi_in",
+   "tipo": "int16"
+  },
+  {
+   "columna": "crs_arr_time",
+   "tipo": "string"
+  },
+  {
+   "columna": "arr_time",
+   "tipo": "string"
+  },
+  {
+   "columna": "arr_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "arr_del15",
+   "tipo": "int16"
+  },
+  {
+   "columna": "arr_time_blk",
+   "tipo": "string"
+  },
+  {
+   "columna": "cancelled",
+   "tipo": "int16"
+  },
+  {
+   "columna": "cancellation_code",
+   "tipo": "string"
+  },
+  {
+   "columna": "diverted",
+   "tipo": "int16"
+  },
+  {
+   "columna": "crs_elapsed_time",
+   "tipo": "int16"
+  },
+  {
+   "columna": "actual_elapsed_time",
+   "tipo": "int16"
+  },
+  {
+   "columna": "air_time",
+   "tipo": "int16"
+  },
+  {
+   "columna": "distance",
+   "tipo": "int16"
+  },
+  {
+   "columna": "distance_group",
+   "tipo": "int16"
+  },
+  {
+   "columna": "carrier_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "weather_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "nas_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "security_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "late_aircraft_delay",
+   "tipo": "int16"
+  },
+  {
+   "columna": "first_dep_time",
+   "tipo": "string"
+  },
+  {
+   "columna": "total_add_gtime",
+   "tipo": "int16"
+  },
+  {
+   "columna": "longest_add_gtime",
+   "tipo": "int16"
+  },
+  {
+   "columna": "arr_delay_minutes",
+   "tipo": "int16"
+  },
+  {
+   "columna": "estado_vuelo",
+   "tipo": "string"
+  },
+  {
+   "columna": "elegible_b",
+   "tipo": "bool"
+  },
+  {
+   "columna": "elegible_r",
+   "tipo": "bool"
+  },
+  {
+   "columna": "motivos_exclusion",
+   "tipo": "list<item: string>"
+  },
+  {
+   "columna": "clave_duplicada",
+   "tipo": "bool"
+  },
+  {
+   "columna": "clave_incompleta",
+   "tipo": "bool"
+  },
+  {
+   "columna": "copia_exacta",
+   "tipo": "bool"
+  },
+  {
+   "columna": "sin_dato_llegada",
+   "tipo": "bool"
+  },
+  {
+   "columna": "llegada_incoherente",
+   "tipo": "bool"
+  },
+  {
+   "columna": "demora_extrema",
+   "tipo": "bool"
+  },
+  {
+   "columna": "medidas_inhabilitadas",
+   "tipo": "list<item: string>"
+  },
+  {
+   "columna": "categoria_retraso",
+   "tipo": "string"
+  },
+  {
+   "columna": "severidad_retraso",
+   "tipo": "string"
+  },
+  {
+   "columna": "retraso_total",
+   "tipo": "int16"
+  },
+  {
+   "columna": "indicador_puntualidad",
+   "tipo": "int16"
+  },
+  {
+   "columna": "causas_evaluables",
+   "tipo": "bool"
+  },
+  {
+   "columna": "retraso_total_causas",
+   "tipo": "int16"
+  },
+  {
+   "columna": "diferencia_causas_llegada",
+   "tipo": "int16"
+  },
+  {
+   "columna": "causa_principal",
+   "tipo": "string"
+  },
+  {
+   "columna": "semana_iso",
+   "tipo": "int16"
+  },
+  {
+   "columna": "anio_iso",
+   "tipo": "int16"
+  },
+  {
+   "columna": "trimestre",
+   "tipo": "int16"
+  },
+  {
+   "columna": "es_fin_de_semana",
+   "tipo": "bool"
+  },
+  {
+   "columna": "es_festivo_nominal",
+   "tipo": "bool"
+  },
+  {
+   "columna": "es_festivo_observado",
+   "tipo": "bool"
+  },
+  {
+   "columna": "es_dia_festivo",
+   "tipo": "bool"
+  },
+  {
+   "columna": "ruta_dirigida",
+   "tipo": "string"
+  },
+  {
+   "columna": "velocidad_implicita",
+   "tipo": "decimal128(6, 1)"
+  },
+  {
+   "columna": "velocidad_elevada",
+   "tipo": "bool"
+  },
+  {
+   "columna": "indicador_retorno_aereo_cancelado",
+   "tipo": "bool"
+  },
+  {
+   "columna": "conteo_aterrizajes_desvio",
+   "tipo": "int16"
+  },
+  {
+   "columna": "hora_salida_programada",
+   "tipo": "int16"
+  },
+  {
+   "columna": "hora_llegada_programada",
+   "tipo": "int16"
+  },
+  {
+   "columna": "periodo_comparacion",
+   "tipo": "string"
+  },
+  {
+   "columna": "crs_elapsed_time_an",
+   "tipo": "int16"
+  },
+  {
+   "columna": "actual_elapsed_time_an",
+   "tipo": "int16"
+  },
+  {
+   "columna": "air_time_an",
+   "tipo": "int16"
+  },
+  {
+   "columna": "salida_programada_local",
+   "tipo": "timestamp[s]"
+  },
+  {
+   "columna": "salida_programada_utc",
+   "tipo": "timestamp[s, tz=UTC]"
+  },
+  {
+   "columna": "estado_hora_salida",
+   "tipo": "string"
+  },
+  {
+   "columna": "llegada_programada_local",
+   "tipo": "timestamp[s]"
+  },
+  {
+   "columna": "llegada_programada_utc",
+   "tipo": "timestamp[s, tz=UTC]"
+  },
+  {
+   "columna": "estado_hora_llegada",
+   "tipo": "string"
+  },
+  {
+   "columna": "salida_real_utc",
+   "tipo": "timestamp[s, tz=UTC]"
+  },
+  {
+   "columna": "llegada_real_utc",
+   "tipo": "timestamp[s, tz=UTC]"
+  },
+  {
+   "columna": "carrier_name",
+   "tipo": "string"
+  },
+  {
+   "columna": "elegible_s_propuesta_bi",
+   "tipo": "bool"
+  }
+ ],
+ "vista_origen": "publica.v_vuelos_descriptivo"
+}

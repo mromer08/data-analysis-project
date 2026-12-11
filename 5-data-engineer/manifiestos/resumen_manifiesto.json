@@ -1,0 +1,28 @@
+{
+ "archivos_csv": 132,
+ "archivos_no_csv": [
+  "readme.html"
+ ],
+ "bytes_total": 30096328380,
+ "registros_estimados_total": 66794677,
+ "cobertura": {
+  "periodos_esperados": 132,
+  "periodos_presentes": 132,
+  "faltantes": [],
+  "fuera_de_alcance": [],
+  "periodos_repetidos": [],
+  "nombres_no_reconocidos": [],
+  "sha256_repetidos": [],
+  "cabeceras_distintas": 1
+ },
+ "segundos": 265.4,
+ "comparacion_DA": {
+  "archivos_DA": 68,
+  "sha256_coinciden": 68,
+  "bytes_coinciden": 68,
+  "registros_coinciden": 68,
+  "cabecera_coincide": 68,
+  "registros_DA_total": 34128132,
+  "discrepancias": []
+ }
+}
