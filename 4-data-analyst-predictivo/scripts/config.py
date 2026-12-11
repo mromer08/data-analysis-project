@@ -11,8 +11,13 @@ Estructura esperada dentro de esa carpeta (la crean los scripts 00, 01 y 03):
 
     bts_on_time_2011_2021/   zips mensuales de BTS (00_download_bts.py)
     parquet/on_time/         Parquet por año (01_extract_to_parquet.py)
+    etl_mariano/consumo/     paquete de consumo de Data Engineering (Data_Engineering_Datos_Consumo.zip);
+                             03_build_features.py lee datos/predictivo/ con las banderas del contrato v1.1
     model/                   variables y particiones del modelo (03_build_features.py)
     Airline_Delay_Cause.csv  opcional: resumen BTS para la conciliación del script 02
+
+Para leer el paquete de Data Engineering desde otra ruta, definir PRED_ETL con la carpeta
+`datos/predictivo` del paquete.
 """
 from __future__ import annotations
 
@@ -28,6 +33,7 @@ MANIFEST = DATOS / "parquet" / "manifest_on_time.csv"
 VALIDATION = DATOS / "parquet" / "validation_by_year.csv"
 DELAY_CAUSE = DATOS / "Airline_Delay_Cause.csv"
 MODEL_DATA = DATOS / "model"
+ETL_PREDICTIVO = Path(os.environ.get("PRED_ETL", DATOS / "etl_mariano" / "consumo" / "datos" / "predictivo")).resolve()
 
 SMOKE = os.environ.get("SMOKE") == "1"  # prueba rápida con muestras pequeñas
 MODELOS = ROOT / ("modelos_smoke" if SMOKE else "modelos")

@@ -1,4 +1,20 @@
 {
+  "fuente": "Data Engineering, paquete de consumo, datos/predictivo (contrato DA v1.1)",
+  "poblacion": "elegible_R AND horario_programado_completo",
+  "poblacion_por_anio": {
+    "2011": 5954903,
+    "2012": 6005379,
+    "2013": 6259310,
+    "2014": 5678378,
+    "2015": 5714008,
+    "2016": 5538145,
+    "2017": 5579408,
+    "2018": 7071462,
+    "2019": 7268232,
+    "2020": 4399575,
+    "2021": 5878219
+  },
+  "poblacion_total": 65347019,
   "target": "ArrDel15",
   "features_num": [
     "Month",
@@ -38,7 +54,7 @@
         2018
       ],
       "rows": 3200000,
-      "positive_rate": 0.1892
+      "positive_rate": 0.1891
     },
     "valid": {
       "years": [
@@ -62,5 +78,5 @@
       "positive_rate": 0.1719
     }
   },
-  "built_seconds": 119
+  "built_seconds": 106
 }

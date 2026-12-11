@@ -54,7 +54,7 @@ El CSV ahora tiene la columna `clasificacion_checklist` con las cuatro categorí
 | `tail_leg`, `tail_legs_day` | Con la asignación de aviones del día, normalmente la víspera o la mañana del vuelo | Sí, con el supuesto de abajo |
 | `ArrDel15` (etiqueta) | Después de la llegada | No: solo se usa para entrenar y evaluar |
 
-**Supuesto y riesgo de `tail_leg`:** BTS publica la matrícula del avión que **efectivamente voló**. Si la aerolínea cambió el avión a último momento, el dato incluye información que no se conocía al predecir. Por eso medí el modelo sin las dos variables de rotación: ROC-AUC baja de 0,659 a 0,652 y la conclusión no cambia (`resultados/ablation_tail_features.csv`). Si el equipo prefiere predecir **la víspera** sin ese supuesto, se quitan las dos variables y se usa el modelo de la ablación.
+**Supuesto y riesgo de `tail_leg`:** BTS publica la matrícula del avión que **efectivamente voló**. Si la aerolínea cambió el avión a último momento, el dato incluye información que no se conocía al predecir. Por eso medí el modelo sin las dos variables de rotación: ROC-AUC baja de 0,656 a 0,651 y la conclusión no cambia (`resultados/ablation_tail_features.csv`). Si el equipo prefiere predecir **la víspera** sin ese supuesto, se quitan las dos variables y se usa el modelo de la ablación.
 
 Las tres variables de congestión se calculan con la programación final que publica BTS. Esa es una aproximación razonable de la programación conocida la mañana del vuelo.
 
@@ -62,16 +62,16 @@ Las tres variables de congestión se calculan con la programación final que pub
 
 | Caso | Tratamiento en el modelo | Por qué |
 |---|---|---|
-| Sin horario programado completo (186) | Se excluye antes de todo | No se pueden calcular las derivadas |
+| Sin horario programado completo (186; bandera `horario_programado_completo`) | Se excluye antes de todo | No se pueden calcular las derivadas |
 | Cancelado (1.291.661) | Cuenta en las variables de congestión y rotación; luego se excluye | Ocupaba un lugar en la programación, pero no tiene llegada ni etiqueta |
 | Desviado (155.467) | Igual que el cancelado | Su llegada no es comparable con la programada y no tiene etiqueta |
 | Cancelado y desviado a la vez (13, de 2017) | Se excluye | Fuera de B según el contrato (`estado_compuesto`) |
 | Operado con `ArrDel15` nulo (353) | Se excluye | Sin etiqueta no se puede entrenar ni evaluar |
-| Claves repetidas (4 claves, 8 filas) | En esta versión se incluyeron; en la próxima se excluyen | El contrato v1.1 las deja fuera de B y R (`identidad_no_conciliada`) |
+| Claves repetidas (4 claves, 8 filas) | Se excluyen (desde la versión 2 del modelo) | El contrato v1.1 las deja fuera de B y R (`identidad_no_conciliada`) |
 
-**Relación con las poblaciones del contrato v1.1** (`1-data-administrator/docs/08_poblaciones_kpis_variables.md`): la población correcta del modelo es **R con horario programado completo**, 65.347.019 registros. La usada en esta versión tiene 65.347.023: incluye 4 filas de claves repetidas y no incluye 2 registros de R sin horario. Solo una de esas filas cayó en la muestra de entrenamiento. Validación, prueba y robustez no tienen ninguna, así que sus métricas ya corresponden a la población del contrato. El detalle está en la especificación, §3.
+**Relación con las poblaciones del contrato v1.1** (`1-data-administrator/docs/08_poblaciones_kpis_variables.md`): desde la versión 2 (11/12/2026) la población del modelo es **`elegible_R` y `horario_programado_completo`** del paquete de Data Engineering: **65.347.019 registros**, igual a su conteo de control. La versión 1 tenía 65.347.023; la diferencia está explicada en la especificación, §3.
 
-Las variables de congestión y rotación se calculan sobre todos los registros programados, incluidos los cancelados y desviados. Eso es correcto aunque algunos queden fuera de B: un vuelo programado ocupaba su lugar en el horario aunque después tenga un problema de calidad.
+Las variables de congestión y rotación se calculan sobre la población B con horario completo, que incluye los cancelados y desviados: un vuelo programado ocupaba su lugar en el horario aunque después no operara.
 
 ## 5. Tratamiento de 2020
 
@@ -85,7 +85,7 @@ Las variables de congestión y rotación se calculan sobre todos los registros p
 
 **Por qué no se usa para entrenar ni para la prueba principal:** por el COVID, la demanda cayó, las cancelaciones se triplicaron y la tasa de retraso bajó a la mitad. Entrenar con 2020 le enseñaría al modelo un régimen de operación anómalo, y evaluar con 2020 no mostraría cómo rinde en una operación normal. Por eso la prueba principal es 2021, el año completo posterior.
 
-**Por qué se conserva como prueba de robustez:** muestra qué pasa cuando cambia el régimen. El mejor modelo baja de ROC-AUC 0,659 (2021) a 0,603 (2020). Ese resultado justifica monitorear la deriva y reentrenar.
+**Por qué se conserva como prueba de robustez:** muestra qué pasa cuando cambia el régimen. El mejor modelo baja de ROC-AUC 0,656 (2021) a 0,607 (2020). Ese resultado justifica monitorear la deriva y reentrenar.
 
 ## 6. Información meteorológica y otras fuentes
 

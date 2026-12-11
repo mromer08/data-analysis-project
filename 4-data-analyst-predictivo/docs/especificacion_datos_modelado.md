@@ -45,52 +45,49 @@ Formato de las horas: `CRSDepTime`, `CRSArrTime`, `DepTime`, `ArrTime` y `FirstD
 
 **Importante para el ETL:** las cinco variables de congestión y de rotación se calculan **antes** de quitar los cancelados y desviados. La programación se conoce de antemano, así que un vuelo cancelado también ocupaba un lugar en el horario del aeropuerto. Por eso el dataset limpio **debe conservar los vuelos cancelados y desviados**, marcados con su columna, no eliminados.
 
-Supuesto documentado: `tail_leg` asume que la matrícula asignada se conoce el día del vuelo. Sin las dos variables de rotación, el mejor modelo baja de ROC-AUC 0,659 a 0,652 (ver `resultados/ablation_tail_features.csv`).
+Supuesto documentado: `tail_leg` asume que la matrícula asignada se conoce el día del vuelo. Sin las dos variables de rotación, el mejor modelo baja de ROC-AUC 0,656 a 0,651 (ver `resultados/ablation_tail_features.csv`).
 
 ## 3. Filtros, en este orden
 
-| # | Filtro | Filas afectadas (2011–2021) |
+Desde la versión 2 (11/12/2026) el modelo lee el paquete de consumo de Data Engineering (`datos/predictivo/`) y filtra con las banderas del contrato v1.1, sin recalcular reglas.
+
+| # | Filtro | Registros (2011–2021) |
 |---|---|---|
-| 1 | Excluir vuelos con `CRSDepTime`, `CRSArrTime` o `CRSElapsedTime` nulos (sin horario programado completo) | 186 |
+| 1 | Base de la congestión y la rotación: `elegible_B` **y** `horario_programado_completo` (incluye cancelados y desviados) | B = 66.794.655 |
 | 2 | *(Calcular aquí las variables derivadas de la sección 2)* | — |
-| 3 | Población del modelo: `Cancelled = 0` y `Diverted = 0` | 1.447.115 excluidos: 1.291.661 cancelados más 155.467 desviados, menos 13 que tienen ambas marcas |
-| 4 | `ArrDel15` no nulo | 353 excluidos (350 son de 2018) |
-| 5 | Partición temporal y muestreo (ver abajo) | — |
+| 3 | Población del modelo: `elegible_R` (con el horario completo del filtro 1) | **65.347.019** |
+| 4 | Partición temporal y muestreo (ver abajo) | — |
 
-**Claves repetidas:** esta versión del modelo no aplicó ninguna regla sobre las 4 claves repetidas. El contrato del Data Administrator v1.1 las deja **fuera de B y R** (motivo `identidad_no_conciliada`), y la próxima corrida lo aplicará.
+R ya excluye los cancelados, los desviados, las llegadas sin `ArrDel15`, las 4 claves repetidas (`identidad_no_conciliada`), la clave incompleta y los 13 vuelos de 2017 con `Cancelled = 1` y `Diverted = 1` (`estado_compuesto`). Estos últimos son de VX o F9, por ejemplo VX 801 SFO→PSP del 2017-03-30.
 
-**Estados contradictorios:** 13 vuelos de 2017 tienen `Cancelled = 1` y `Diverted = 1` al mismo tiempo. El contrato los clasifica como `contradictorio` y los deja fuera de B (motivo `estado_compuesto`). Todos son de VX o F9, por ejemplo VX 801 SFO→PSP del 2017-03-30. Para el modelo no importan, porque el filtro 3 los excluye igual.
-
-**Relación con la población R del contrato v1.1** (`1-data-administrator/docs/08_poblaciones_kpis_variables.md`), verificada sobre los 132 meses:
+**Relación con la población R del contrato v1.1** (`1-data-administrator/docs/08_poblaciones_kpis_variables.md`), verificada sobre los 132 meses con las banderas del paquete:
 
 | Conjunto | Registros |
 |---|---|
 | R según el contrato v1.1 | 65.347.021 |
-| R con horario programado completo (población correcta para el modelo) | 65.347.019 |
-| Población usada en esta versión del modelo | 65.347.023 |
+| R con horario programado completo (**población del modelo**) | **65.347.019** |
+| Población de la versión 1 del modelo (10/12/2026, filtros propios sobre los datos crudos) | 65.347.023 |
 
-La diferencia es de 6 registros: la población usada incluye 4 filas de claves repetidas (2017 y 2018) que el contrato excluye, y no incluye 2 registros de R sin horario completo (2011 y 2012). **Efecto en los resultados:** solo 1 de esas 4 filas quedó en la muestra de entrenamiento, que tiene 3,2 millones de filas. Validación (2019), prueba (2021) y robustez (2020) no contienen ninguna, así que sus métricas ya corresponden exactamente a la población del contrato.
+La versión 1 tenía 6 registros de diferencia: incluía 4 filas de claves repetidas (2 de 2017 y 2 de 2018) y no incluía 2 registros de R sin horario completo (2011 y 2012). La versión 2 los resuelve. Validación (2019), prueba (2021) y robustez (2020) tienen exactamente los mismos vuelos en las dos versiones.
 
-**Regla para las próximas corridas:** población del modelo = `elegible_R` **y** horario programado completo. Los filtros 3 y 4 quedan contenidos en R.
+### Conteos de control por año (verificación desde los datos crudos de BTS)
 
-### Conteos de control por año (para cuadrar el ETL)
+| Año | Total BTS | Sin horario | Cancelados | Desviados | ArrDel15 nulo* | Claves repetidas | **Población modelo** | % retraso |
+|---|---|---|---|---|---|---|---|---|
+| 2011 | 6.085.281 | 3 | 115.976 | 14.399 | 0 | 0 | 5.954.903 | 18,64 |
+| 2012 | 6.096.762 | 2 | 78.862 | 12.519 | 0 | 0 | 6.005.379 | 16,90 |
+| 2013 | 6.369.482 | 5 | 96.009 | 14.158 | 0 | 0 | 6.259.310 | 20,28 |
+| 2014 | 5.819.811 | 6 | 126.980 | 14.447 | 0 | 0 | 5.678.378 | 21,85 |
+| 2015 | 5.819.079 | 6 | 89.879 | 15.186 | 0 | 0 | 5.714.008 | 18,61 |
+| 2016 | 5.617.658 | 6 | 65.855 | 13.652 | 0 | 0 | 5.538.145 | 17,41 |
+| 2017 | 5.674.621 | 7 | 82.686 | 12.530 | 1 | 2 | 5.579.408 | 18,45 |
+| 2018 | 7.206.195 | 10 | 116.536 | 17.835 | 350 | 2 | 7.071.462 | 19,12 |
+| 2019 | 7.422.037 | 135 | 134.790 | 18.880 | 0 | 0 | 7.268.232 | 19,11 |
+| 2020 | 4.688.354 | 5 | 281.029 | 7.744 | 1 | 0 | 4.399.575 | 9,82 |
+| 2021 | 5.995.397 | 1 | 103.059 | 14.117 | 1 | 0 | 5.878.219 | 17,19 |
+| **Total** | **66.794.677** | **186** | **1.291.661** | **155.467** | **353** | **4** | **65.347.019** | |
 
-| Año | Total BTS | Sin horario | Cancelados | Desviados | ArrDel15 nulo* | **Población modelo** | % retraso |
-|---|---|---|---|---|---|---|---|
-| 2011 | 6.085.281 | 3 | 115.976 | 14.399 | 0 | 5.954.903 | 18,64 |
-| 2012 | 6.096.762 | 2 | 78.862 | 12.519 | 0 | 6.005.379 | 16,90 |
-| 2013 | 6.369.482 | 5 | 96.009 | 14.158 | 0 | 6.259.310 | 20,28 |
-| 2014 | 5.819.811 | 6 | 126.980 | 14.447 | 0 | 5.678.378 | 21,85 |
-| 2015 | 5.819.079 | 6 | 89.879 | 15.186 | 0 | 5.714.008 | 18,61 |
-| 2016 | 5.617.658 | 6 | 65.855 | 13.652 | 0 | 5.538.145 | 17,41 |
-| 2017 | 5.674.621 | 7 | 82.686 | 12.530 | 1 | 5.579.410 | 18,45 |
-| 2018 | 7.206.195 | 10 | 116.536 | 17.835 | 350 | 7.071.464 | 19,12 |
-| 2019 | 7.422.037 | 135 | 134.790 | 18.880 | 0 | 7.268.232 | 19,11 |
-| 2020 | 4.688.354 | 5 | 281.029 | 7.744 | 1 | 4.399.575 | 9,82 |
-| 2021 | 5.995.397 | 1 | 103.059 | 14.117 | 1 | 5.878.219 | 17,19 |
-| **Total** | **66.794.677** | **186** | **1.291.661** | **155.467** | **353** | **65.347.023** | |
-
-\* Entre los vuelos operados, es decir, ni cancelados ni desviados. Las columnas de cancelados y desviados se cuentan después de quitar los vuelos sin horario, y se superponen en 13 vuelos de 2017. Por eso Total − Sin horario − Cancelados − Desviados − Nulos + 13 = Población.
+\* Entre los vuelos operados, es decir, ni cancelados ni desviados. Las columnas de cancelados y desviados se cuentan después de quitar los vuelos sin horario, y se superponen en 13 vuelos de 2017. "Claves repetidas" son las filas operadas y etiquetadas de claves repetidas, que R excluye. Por eso Total − Sin horario − Cancelados − Desviados − Nulos + 13 − Claves repetidas = Población. La población por año coincide con `features_meta.json` y con el conteo de control del paquete de Data Engineering.
 
 ### Particiones
 
@@ -101,7 +98,9 @@ La diferencia es de 6 registros: la población usada incluye 4 filas de claves r
 | Prueba | 2021 | 5.878.219 | año completo |
 | Robustez | 2020 | 4.399.575 | año completo |
 
-## 4. Lo que necesito del dataset limpio
+## 4. Lo que necesitaba del dataset limpio
+
+**Estado (11/12/2026): recibido y cubierto** por el paquete de consumo de Data Engineering (`datos/predictivo/`, 67 columnas). Los SHA-256 de los 132 archivos coinciden con su manifiesto, y los conteos de B y R coinciden con el contrato.
 
 1. **Granularidad vuelo a vuelo**, con al menos las 16 columnas que usa el modelo: `Year`, `Month`, `DayofMonth`, `DayOfWeek`, `FlightDate`, `Reporting_Airline`, `Tail_Number`, `Origin`, `Dest`, `CRSDepTime`, `CRSArrTime`, `CRSElapsedTime`, `Distance`, `Cancelled`, `Diverted`, `ArrDel15`.
 2. **Conservar los cancelados y desviados**, por lo explicado en la sección 2.

@@ -4,14 +4,19 @@
 Tarea: clasificar si un vuelo llegará con 15 minutos o más de retraso (ArrDel15 = 1),
 usando SOLO información disponible antes de la salida (programación del vuelo).
 
-Unidad de análisis: vuelo operado (se excluyen cancelados y desviados, cuyo ArrDel15 es nulo).
+Fuente: paquete de consumo de Data Engineering (`datos/predictivo/`, 132 Parquet con las
+banderas del contrato v1.1 del Data Administrator). Ruta en config.ETL_PREDICTIVO.
+
+Unidad de análisis: población R del contrato v1.1 con horario programado completo
+(elegible_R AND horario_programado_completo = 65.347.019 vuelos en 2011-2021).
+R ya excluye cancelados, desviados, claves repetidas, clave incompleta y llegadas sin dato.
 
 Variables (todas conocidas antes del vuelo):
   - Calendario: Month, DayofMonth, DayOfWeek, week, dias_a_feriado (feriados federales EE. UU.)
   - Horario programado: dep_hour, arr_hour, CRSElapsedTime
   - Ruta: Reporting_Airline, Origin, Dest, route, Distance
-  - Congestión programada (calculada sobre TODOS los vuelos programados del día, incluso
-    cancelados, porque la programación se conoce de antemano):
+  - Congestión programada (calculada sobre todos los vuelos programados de la población B
+    con horario completo, incluso cancelados, porque la programación se conoce de antemano):
       origin_dep_hour_n  vuelos programados saliendo de Origin en esa fecha y hora
       dest_arr_hour_n    vuelos programados llegando a Dest en esa fecha y hora
       origin_day_n       vuelos programados saliendo de Origin ese día
@@ -42,7 +47,7 @@ import pandas as pd
 import pyarrow.dataset as ds
 from pandas.tseries.holiday import USFederalHolidayCalendar
 
-from config import PARQUET
+from config import ETL_PREDICTIVO as SOURCE
 from config import MODEL_DATA as OUT
 SEED = 42
 TRAIN_YEARS = range(2011, 2019)
@@ -52,7 +57,8 @@ SPLITS = {"train": list(TRAIN_YEARS), "valid": [2019], "covid": [2020], "test": 
 
 READ_COLS = ["Year", "Month", "DayofMonth", "DayOfWeek", "FlightDate", "Reporting_Airline",
              "Tail_Number", "Origin", "Dest", "CRSDepTime", "CRSArrTime", "CRSElapsedTime",
-             "Distance", "Cancelled", "Diverted", "ArrDel15"]
+             "Distance", "Cancelled", "Diverted", "ArrDel15",
+             "elegible_B", "elegible_R", "horario_programado_completo"]
 
 FEATURES_NUM = ["Month", "DayofMonth", "DayOfWeek", "week", "dep_hour", "arr_hour",
                 "CRSElapsedTime", "Distance", "dias_a_feriado", "origin_dep_hour_n",
@@ -74,10 +80,10 @@ def days_to_holiday(dates: pd.Series) -> np.ndarray:
 
 
 def build_year(dset: ds.Dataset, year: int) -> pd.DataFrame:
-    df = dset.to_table(columns=READ_COLS, filter=ds.field("year") == year).to_pandas()
+    df = dset.to_table(columns=READ_COLS, filter=ds.field("anio") == year).to_pandas()
     df["FlightDate"] = pd.to_datetime(df["FlightDate"])
-    # 186 vuelos en 11 años sin horario programado completo (la mayoría cancelados): se excluyen
-    df = df.dropna(subset=["CRSDepTime", "CRSArrTime", "CRSElapsedTime"])
+    # Base de la congestión programada: población B con horario completo (incluye cancelados)
+    df = df[df.elegible_B & df.horario_programado_completo]
 
     df["dep_hour"] = (df.CRSDepTime // 100 % 24).astype(np.int8)
     df["arr_hour"] = (df.CRSArrTime // 100 % 24).astype(np.int8)
@@ -99,8 +105,8 @@ def build_year(dset: ds.Dataset, year: int) -> pd.DataFrame:
     df.loc[has_tail, "tail_leg"] = (grp.cumcount() + 1).clip(upper=20).astype(np.int8)
     df.loc[has_tail, "tail_legs_day"] = grp.Origin.transform("size").clip(upper=20).astype(np.int8)
 
-    # Población del modelo: vuelos operados con objetivo conocido
-    df = df[(df.Cancelled == 0) & (df.Diverted == 0) & df.ArrDel15.notna()]
+    # Población del modelo: R del contrato v1.1 (ya con horario completo por el filtro anterior)
+    df = df[df.elegible_R]
     df = df[["Year", "FlightDate"] + FEATURES_NUM + FEATURES_CAT + [TARGET]].copy()
     df[TARGET] = df[TARGET].astype(np.int8)
     for c in ["CRSElapsedTime", "Distance"]:
@@ -110,16 +116,18 @@ def build_year(dset: ds.Dataset, year: int) -> pd.DataFrame:
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    dset = ds.dataset(PARQUET, format="parquet", partitioning="hive")
+    dset = ds.dataset(SOURCE, format="parquet", partitioning="hive")
     rng = np.random.default_rng(SEED)
     summary = {}
     t0 = time.time()
+    poblacion = {}
     for split, years in SPLITS.items():
         parts = []
         for y in years:
             t = time.time()
             df = build_year(dset, y)
             n_full = len(df)
+            poblacion[y] = n_full
             if split == "train":
                 df = df.iloc[np.sort(rng.choice(n_full, TRAIN_PER_YEAR, replace=False))]
             elif split == "valid":
@@ -135,6 +143,10 @@ def main() -> None:
             "positive_rate": round(float(out[TARGET].mean()), 4),
         }
     meta = {
+        "fuente": "Data Engineering, paquete de consumo, datos/predictivo (contrato DA v1.1)",
+        "poblacion": "elegible_R AND horario_programado_completo",
+        "poblacion_por_anio": {str(k): v for k, v in sorted(poblacion.items())},
+        "poblacion_total": sum(poblacion.values()),
         "target": TARGET, "features_num": FEATURES_NUM, "features_cat": FEATURES_CAT,
         "seed": SEED, "train_per_year": TRAIN_PER_YEAR, "valid_n": VALID_N, "splits": summary,
         "built_seconds": round(time.time() - t0),
