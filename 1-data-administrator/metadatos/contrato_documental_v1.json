@@ -1,6 +1,6 @@
 {
-  "version_documental": "1.1",
-  "fecha_local": "2026-12-10",
+  "version_documental": "1.2",
+  "fecha_local": "2026-12-11",
   "zona_horaria_documental": "America/Guatemala",
   "grupo": 3,
   "rol": "Data Administrator",
@@ -39,8 +39,11 @@
     "CRSDepTime"
   ],
   "poblaciones": {
+    "version_base_B_R": "1.1",
     "B": "Un representante por copia exacta verificada; período/estructura/calendario/clave válidos; identidad conciliada; estados presentes 0/1 no 1/1",
     "R": "B y regular; terna ArrDelay/ArrDelayMinutes/ArrDel15 presente, finita y coherente",
+    "S": "B con Cancelled=0 y DepDelay, DepDelayMinutes y DepDel15 presentes, finitos y coherentes; incluye los desviados que cumplen esas condiciones",
+    "conteo_R_referencia_verificado_por_predictivo": 65347021,
     "materializadas_en_resultados_adjuntos": false,
     "claves_repetidas_distintas": "Ocho filas fuera de B/R hasta conciliar identidad",
     "clave_incompleta": "Una fila fuera de B/R hasta conciliar",
@@ -49,13 +52,26 @@
   "etiqueta_predictiva": {
     "campo": "ArrDel15",
     "evento": "ArrDelay >= 15",
-    "poblacion": "R",
-    "antelacion_exacta": null
+    "poblacion": "R con CRSDepTime, CRSArrTime y CRSElapsedTime presentes",
+    "antelacion_exacta": null,
+    "momento_prediccion": "Día del vuelo, antes de la salida programada, con programación del día cerrada"
+  },
+  "criterio_P14": {
+    "recall_minimo": 0.60,
+    "peso_falso_negativo": 3,
+    "peso_falso_positivo": 1,
+    "costo_por_vuelo_evaluado": "(3 * FN + FP) / N",
+    "seleccion_umbral": "Menor costo ponderado en validación entre umbrales con recall >= 0,60",
+    "anio_validacion": 2019,
+    "anio_prueba_principal": 2021,
+    "anio_robustez": 2020,
+    "estado": "criterio_definido_por_Data_Administrator_reevaluacion_pendiente"
   },
   "seleccion": {
     "staging_campos_con_nombre": 109,
     "mapeo_descriptivo_campos": 51,
-    "lista_predictiva_exacta": null,
+    "lista_predictiva_exacta": "../../4-data-analyst-predictivo/docs/columnas_seleccionadas.csv",
+    "diseno_dimensional_BI": "../../2-bi-analyst/docs/01_modelo_dimensional.md",
     "modelo_fisico_BI": null,
     "exclusiones_consumo": [
       "columna_fisica_sin_nombre",
@@ -79,7 +95,9 @@
     "poblaciones_y_kpis": "../docs/08_poblaciones_kpis_variables.md",
     "reglas": "../docs/07_calidad_depuracion.md",
     "dependencias": "../docs/15_pendientes_dependencias.md",
-    "registro_comun": "../docs/18_registro_definiciones_comunes.md"
+    "registro_comun": "../docs/18_registro_definiciones_comunes.md",
+    "criterio_predictivo": "../docs/09_contratos_analiticos.md#criterio-operativo-p14",
+    "registro_validacion": "../../2-bi-analyst/docs/06_registro_validacion.md"
   },
   "evidencia_completa": {
     "meses": 132,

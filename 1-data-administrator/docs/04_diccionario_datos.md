@@ -153,6 +153,6 @@ El [diccionario definitivo CSV](../metadatos/diccionario_datos_definitivo.csv) c
 | HHMM y CRSDepTime | Horas locales, 2400 contextual; sin reconstrucción de la hora ausente. |
 | Div4/Div5 | 16 campos vacíos excluidos de consumo versión 1.1, conservados en RAW/staging. Div3 se mantiene por contener información. |
 
-El [diccionario de variables derivadas](../metadatos/diccionario_variables_derivadas.csv) especifica tipos, fórmulas, nulos y estado de materialización. Las condiciones completas de B/R, KPIs, causas y festivos se fijan en [variables comunes](08_poblaciones_kpis_variables.md). La tabla de hechos y sus PK/FK requieren el DDL de BI/ingeniería; la lista exacta de 48 campos predictivos todavía no se encuentra disponible.
+El [diccionario de variables derivadas](../metadatos/diccionario_variables_derivadas.csv) especifica tipos, fórmulas, nulos y estado de materialización. Las condiciones de B/R/S, KPIs, causas y festivos se fijan en [variables comunes](08_poblaciones_kpis_variables.md). El [diccionario del modelo BI](../../2-bi-analyst/modelo/diccionario_modelo.csv) documenta las tablas y claves que debe implementar el DDL. La selección predictiva especifica sus [48 campos](../../4-data-analyst-predictivo/docs/columnas_seleccionadas.csv).
 
 Las etiquetas oficiales de los [códigos especiales](17_codigos_y_referencias.md) amplían el README sin cambiar sus bytes ni atribuir a este una descripción que no contiene.

@@ -1,11 +1,13 @@
 # Entrega del Data Administrator
 
 **Proyecto:** vuelos BTS — Grupo 3.  
-**Responsable documental:** Manuel. **Versión:** 1.1. **Fecha:** 10 de diciembre de 2026.
+**Responsable documental:** Manuel. **Revisión:** 1.2. **Fecha:** 11 de diciembre de 2026.
 
 La entrega reúne negocio, gobierno, diccionario, metadatos, calidad, depuración, contratos analíticos y documentación CRISP-DM del período enero de 2011–diciembre de 2021.
 
 La evidencia principal comprende **132 meses, 66.794.677 registros y 109 campos documentados**, evaluados mediante los programas del Data Administrator en una ejecución externa. Los 132 períodos esperados están presentes; no se modificaron originales ni se aplicó limpieza. Las evaluaciones previas de once y 68 meses se conservan como antecedentes.
+
+La revisión incorpora los checklists de los roles predictivo y BI, la definición de S y los KPIs K12–K22 para validación con SQL. Para P14 se exige detectar al menos el 60 % de los retrasos de llegada y se pondera un retraso omitido como tres falsas alertas. El ajuste del umbral está pendiente. [Criterio P14](docs/09_contratos_analiticos.md#criterio-operativo-p14) y [registro de validación](../2-bi-analyst/docs/06_registro_validacion.md).
 
 ## Documentos
 
@@ -19,7 +21,7 @@ La evidencia principal comprende **132 meses, 66.794.677 registros y 109 campos 
 | [Selección de columnas](docs/05_seleccion_columnas.md) | Conservación, exclusiones y usos. |
 | [Gobierno y versiones](docs/06_gobierno_datos.md) | Responsabilidades, metadatos, cambios y acceso. |
 | [RD01–RD14 y aceptación](docs/07_calidad_depuracion.md) | Tratamientos definitivos y clasificación de incidencias. |
-| [B/R, KPIs y variables](docs/08_poblaciones_kpis_variables.md) | Elegibilidad, causas, fórmulas y calendario de festivos. |
+| [B/R/S, KPIs y variables](docs/08_poblaciones_kpis_variables.md) | Elegibilidad, causas, fórmulas y calendario de festivos. |
 | [Contratos analíticos](docs/09_contratos_analiticos.md) | Consumo descriptivo, predictivo y BI. |
 | [Informe de calidad](docs/10_informe_calidad.md) | Mediciones de 132 meses y límites de verificación. |
 | [Linaje y conciliación](docs/11_linaje_conciliacion.md) | Recorrido, identidad, ingesta y balances. |
@@ -39,10 +41,10 @@ Los resultados inalterados de la ejecución completa se encuentran en resultados
 
 La [evidencia de verificación externa](metadatos/verificacion_132_meses/03_verificar_entrega.log) registra una primera verificación satisfactoria. La [verificación final externa](metadatos/verificacion_132_meses/04_verificar_entrega_final.log) falló por un enlace documental ausente, después de añadir la revisión de identidad; ese resultado se conserva y no se presenta como éxito final. El [contraste externo](metadatos/verificacion_132_meses/05_contraste_68_vs_132_y_validaciones.json) registra coincidencia de hashes, conteos y controles de los 68 archivos comunes.
 
-Los CSV originales de vuelos y los índices completos de linaje no se duplican. Las rutas y hashes de los manifiestos pertenecen a las ejecuciones originales, pueden referenciar artefactos omitidos y no certifican esta nueva redacción. La [descripción del paquete](metadatos/registro_entrega.json) identifica su alcance.
+Los CSV originales de vuelos y los índices completos de linaje no se duplican. Las rutas y hashes de los manifiestos pertenecen a las ejecuciones originales y pueden referenciar artefactos omitidos. La [descripción del paquete 1.1](metadatos/registro_entrega.json) conserva el alcance de esa entrega histórica.
 
 ## Estado de cierre
 
 Las reglas RD01–RD14, B/R, el tratamiento de incidencias, las condiciones de causas y la modalidad de festivos quedan definidos. Las ocho filas de claves repetidas permanecen fuera de B/R hasta conciliar identidad. Las 16 columnas Div4/Div5 y la columna física vacía se excluyen de las salidas analíticas de esta versión, conservadas en origen.
 
-La definición documental se distingue de su ejecución: el curado, los conteos B/R, C01–C12 globales, la carga real, el modelo físico, el dashboard y los modelos requieren sus artefactos. La actualización no ejecutó diagnósticos, pruebas, ETL ni entrenamientos; incorporó evidencia existente y formalizó los criterios del rol.
+El diseño de BI, los catálogos, la maqueta, la especificación predictiva y los resultados del experimento están disponibles en sus carpetas. La aceptación requiere la carga real, la conciliación de B/R/S y de los KPIs con SQL, las pruebas del dashboard y la evaluación del umbral P14. El [registro de dependencias](docs/15_pendientes_dependencias.md) detalla los entregables pendientes.

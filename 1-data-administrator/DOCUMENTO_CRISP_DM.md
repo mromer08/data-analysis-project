@@ -1,6 +1,6 @@
 # Administración de datos del proyecto de vuelos BTS
 
-**Grupo 3 · Manuel, Data Administrator · Versión 1.1 · 10 de diciembre de 2026.**
+**Grupo 3 · Manuel, Data Administrator · Revisión 1.2 · 11 de diciembre de 2026.**
 
 ## Alcance y responsabilidad
 
@@ -12,7 +12,7 @@ Los programas del rol cuentan con una ejecución externa sobre **132 meses y 66.
 
 El producto apoya la identificación de diferencias históricas de puntualidad, retrasos e interrupciones entre aerolíneas, aeropuertos, rutas y períodos. Los objetivos O1–O4 cubren puntualidad por aerolínea, concentración de retrasos por aeropuerto/ruta, variaciones temporales y cancelaciones/desvíos.
 
-El [Business Understanding](docs/01_business_understanding.md) y el [Canvas](docs/02_canvas_data_product.md) relacionan problema, usuarios funcionales, preguntas de negocio, requerimientos, medidas y criterios de éxito. Las metas se centran en cobertura, coherencia y trazabilidad del producto; no se atribuye una reducción operacional real a una intervención inexistente.
+El [Business Understanding](docs/01_business_understanding.md) y el [Canvas](docs/02_canvas_data_product.md) relacionan problema, usuarios funcionales, preguntas de negocio, requerimientos, medidas y criterios de éxito. El componente predictivo apoya la priorización de vuelos para revisión antes de la salida y se evalúa con el [criterio P14](docs/09_contratos_analiticos.md#criterio-operativo-p14).
 
 ## 2. Data Understanding
 
@@ -28,7 +28,7 @@ Las [reglas definitivas RD01–RD14](docs/07_calidad_depuracion.md) conservan RA
 
 La [selección](docs/05_seleccion_columnas.md) conserva 109 campos en staging y excluye de consumo la columna física sin nombre y 16 columnas Div4/Div5 vacías en todo el histórico. Los campos Div3 con información se conservan.
 
-El [contrato común](docs/08_poblaciones_kpis_variables.md) define B/R y K01–K11. Las ocho filas de claves coincidentes, la clave incompleta y los estados compuestos quedan fuera de B/R hasta resolver los motivos pertinentes. La población R exige además operación regular y terna de llegada presente y coherente. Los conteos finales requieren materializar las condiciones y sus solapamientos.
+El [contrato común](docs/08_poblaciones_kpis_variables.md) define B/R, las salidas evaluables S y los KPIs de BI. Las ocho filas de claves coincidentes, la clave incompleta y los estados compuestos quedan fuera de B/R. R exige operación regular y terna de llegada presente y coherente. El predictivo verificó 65.347.021 llegadas evaluables en R v1.1. El tablero debe conciliar los conteos y los motivos superpuestos contra SQL.
 
 retraso_total utiliza ArrDelayMinutes sobre R. retraso_total_causas solo se calcula en R retrasada con cinco causas válidas y diferencia máxima de 0,5 minutos respecto a la demora de llegada. El calendario conserva fechas nominales/observadas y utiliza observadas para el indicador común. Los códigos D y 9 tienen [significados oficiales documentados](docs/17_codigos_y_referencias.md), incluido el contexto de 2020.
 
@@ -36,15 +36,15 @@ Las definiciones quedan cerradas; las transformaciones efectivamente ejecutadas,
 
 ## 4. Modeling
 
-La administración aporta identidad, diccionario, reglas de cardinalidad y contratos. El modelo dimensional requiere diseño físico de BI, catálogos y ejecución SQL de ingeniería; su existencia no se deduce de una especificación.
+La administración aporta identidad, diccionario, reglas de cardinalidad y contratos. BI entregó el diseño dimensional, las claves y los catálogos documentados. Ingeniería debe implementar el DDL, la carga y las pruebas de cardinalidad. [Checklist de BI](../2-bi-analyst/docs/respuesta_checklist_bi.md).
 
-El [contrato analítico](docs/09_contratos_analiticos.md) separa predictores disponibles antes de salida, etiqueta ArrDel15, validación y procedencia. Las transformaciones aprendidas utilizan solo entrenamiento. La lista exacta de 48 campos, la antelación de predicción y los artefactos de tres modelos requieren al analista predictivo; no se inventan variables ni métricas verificadas.
+El [contrato analítico](docs/09_contratos_analiticos.md) incorpora la especificación de los 48 campos y los 18 predictores, la etiqueta ArrDel15 y el supuesto de predicción el día del vuelo antes de su salida programada. El [informe predictivo](../4-data-analyst-predictivo/resultados/README.md) presenta los tres modelos, las dos referencias y los resultados por partición.
 
 ## 5. Evaluation
 
 La cobertura y el diagnóstico completo están documentados. La aceptación de una salida exige conteos reconciliados, ausencia de multiplicaciones no explicadas y de errores conocidos sin tratamiento en el uso publicado, además de coherencia entre reglas y ejecución.
 
-El [informe de evaluación](docs/12_informe_evaluacion.md) distingue el cierre documental y diagnóstico de la aceptación del curado, SQL, dashboard y modelos. Las tasas se comparan con las mismas poblaciones, filtros y denominadores; los perfiles históricos no se reinterpretan como KPIs de B/R materializadas.
+El [informe de evaluación](docs/12_informe_evaluacion.md) registra el criterio P14 y el recall de 57,06 % publicado para M3 con el umbral elegido por F1. El cierre requiere aplicar el criterio de costo en 2019, informar el resultado con el umbral congelado en 2021 y reportar la robustez en 2020. BI valida el tablero contra SQL con las mismas poblaciones, filtros y denominadores. [Registro de validación](../2-bi-analyst/docs/06_registro_validacion.md).
 
 ## 6. Deployment
 

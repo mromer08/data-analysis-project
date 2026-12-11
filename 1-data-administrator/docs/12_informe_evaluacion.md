@@ -1,6 +1,6 @@
 # Evaluación de la administración de datos
 
-**Versión documental:** 1.1.
+**Revisión documental:** 1.2.
 
 ## Resultado del rol
 
@@ -14,7 +14,7 @@ Las reglas RD01–RD14, B/R, las variables comunes y sus condiciones quedan defi
 
 Los logs externos registran cinco pruebas originales satisfactorias y una primera verificación completa de integridad y linaje. La verificación final falló por un enlace documental ausente. Su resultado se conserva y no se presenta como verificación final exitosa ni como una nueva comprobación local de índices omitidos.
 
-El contraste recibido registra igualdad de hashes, conteos y controles en los 68 archivos comunes. El diagnóstico completo amplía la evidencia, pero no equivale a una limpieza ni a una aceptación del curado. Los conteos B/R, los motivos superpuestos y los efectos por medida requieren sus resultados materializados.
+El contraste recibido registra igualdad de hashes, conteos y controles en los 68 archivos comunes. La verificación predictiva referencia 65.347.021 llegadas evaluables en R. La aceptación del curado y la conciliación de B/R/S en el tablero requieren SQL y conteos de exclusiones que contemplen motivos superpuestos. [Contrato de poblaciones](08_poblaciones_kpis_variables.md).
 
 ## Correspondencia con objetivos
 
@@ -25,10 +25,14 @@ El contraste recibido registra igualdad de hashes, conteos y controles en los 68
 | O3 — evolución temporal | 132 meses, calendario ISO y conservación de 2020. | Series con población equivalente y contexto temporal. |
 | O4 — cancelaciones/desvíos | B, estados, códigos y faltantes contextuales. | Conteos y tasas conciliados; estado compuesto separado. |
 
+## Evaluación del criterio predictivo
+
+El [criterio P14](09_contratos_analiticos.md#criterio-operativo-p14) exige detectar al menos el 60 % de los retrasos en la prueba de 2021 y pondera cada retraso omitido como tres falsas alertas. M3 obtuvo un recall de 57,06 % en 2021 con el umbral elegido por F1. Luis debe ajustar el umbral con la validación de 2019 y documentar el cumplimiento con el umbral congelado. [Métricas publicadas para 2021](../../4-data-analyst-predictivo/resultados/metrics_test_2021.csv).
+
 ## Riesgos y cierre
 
 La identidad de las ocho filas coincidentes y de la clave incompleta no se presume resuelta: su exclusión de B/R sí está definida. El estado compuesto se conserva sin declararlo físicamente imposible. Los nulos de llegada no son puntualidad y las anticipaciones no son duraciones negativas.
 
-La normalización UTC y la meteorología necesitan fuentes y cruces verificables. La lista predictiva, su horizonte y la evaluación reproducible permanecen a cargo de sus productores. La calidad de datos no acredita por sí sola la exactitud de un modelo ni el cumplimiento del dashboard.
+La normalización UTC y la meteorología necesitan fuentes y cruces verificables. El diseño de BI y la especificación predictiva están disponibles. La aceptación integrada requiere resultados reproducibles del umbral operativo y pruebas del dashboard contra SQL, además de los controles de calidad.
 
 La administración entrega su documentación y diagnóstico completo. La aceptación integrada requiere controles complementarios globales, curado, persistencia y conciliación de consumidores. El [registro de dependencias](15_pendientes_dependencias.md) identifica únicamente esos componentes efectivos. Los cambios posteriores conservarán versión, responsable, evidencia e impacto.

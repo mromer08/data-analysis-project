@@ -16,7 +16,7 @@ Los resultados de consumo deben aportar conteos mensuales, numeradores, denomina
 
 ## Análisis predictivo
 
-La tarea es clasificación binaria de retraso de llegada entre registros de R. La etiqueta es `ArrDel15`, positiva cuando `ArrDelay >= 15`, contrastada con `ArrDelayMinutes`. Los faltantes y las operaciones no evaluables no se etiquetan como negativos.
+La tarea es anticipar, vuelo a vuelo, un retraso de llegada de al menos 15 minutos. La etiqueta positiva es `ArrDel15 = 1`, validada en R. La población de modelado requiere `elegible_R = TRUE` y `CRSDepTime`, `CRSArrTime` y `CRSElapsedTime` presentes. Los faltantes y las operaciones no evaluables quedan fuera de la evaluación.
 
 | Función | Contenido y condición |
 | --- | --- |
@@ -26,20 +26,26 @@ La tarea es clasificación binaria de retraso de llegada entre registros de R. L
 | Procedencia | Identificador técnico, período, ordinal, hashes y versiones para conciliar predicciones. |
 | Información posterior | Horas reales, demoras reales, rodaje, tiempos de vuelo, causas, resultados de desvíos y derivados de llegada quedan fuera de predictores anteriores a la salida. |
 
-La selección comunicada de 48 campos no se convierte en una lista deducida. Su identificación exacta, función y tipo permanece pendiente del analista predictivo. La matrícula solo se admite como predictor si existe evidencia de disponibilidad temporal suficiente.
+La entrega predictiva identifica los [48 campos seleccionados](../../4-data-analyst-predictivo/docs/columnas_seleccionadas.csv) y los [18 predictores](../../4-data-analyst-predictivo/docs/especificacion_datos_modelado.md#2-variables-del-modelo). El modelo predice el día del vuelo antes de la salida programada, con la programación del día ya cerrada. Los predictores de rotación requieren la matrícula asignada y conocida al emitir la alerta. Para un escenario sin esa información, el [checklist predictivo](../../4-data-analyst-predictivo/docs/respuesta_checklist_predictivo.md#3-momento-de-la-predicción-y-disponibilidad-de-los-predictores) documenta la evaluación sin esos predictores.
 
-El horizonte se sitúa antes de la salida programada; la antelación exacta requiere definición técnica. Un valor registrado al cierre de una operación no demuestra disponibilidad en ese horizonte. Las agregaciones históricas deben excluir información futura y cualquier resumen debe respetar el corte temporal de cada predicción.
+Las variables de congestión y rotación se calculan sobre la programación disponible en ese momento, incluidas las operaciones programadas que después se cancelen o desvíen. Las agregaciones históricas deben excluir información futura y respetar el corte temporal de cada predicción.
 
-La partición de referencia comunicada comprende entrenamiento en 2011–2018, validación en 2019 y prueba en 2021. Su materialización, conteos y justificación de la exclusión de 2020 del experimento permanecen pendientes. La base general conserva 2020; cualquier evaluación específica de estabilidad debe diferenciarse de la selección de hiperparámetros.
+El [informe predictivo](../../4-data-analyst-predictivo/resultados/README.md) documenta entrenamiento en 2011–2018, validación en 2019, prueba principal en 2021 y robustez en 2020 por el cambio de régimen de operación. La especificación registra una fila de identidad no conciliada en la muestra histórica de entrenamiento. En la siguiente corrida se aplica `elegible_R` según el contrato. Las particiones de 2019, 2020 y 2021 no contienen registros de esas claves.
 
 La imputación, codificación, escalamiento, selección y balanceo se ajustan exclusivamente con entrenamiento. Validación y prueba conservan su distribución, sin rebalanceo. Se registran semillas, categorías nuevas, filtros, versiones y parámetros aprendidos. Las operaciones relacionadas no pueden quedar repartidas de forma que introduzcan fuga de información.
 
-La comparación requiere al menos tres modelos, una referencia simple y métricas consistentes: matriz de confusión, precisión, recall, F1, ROC-AUC y PR-AUC cuando sean aplicables. El umbral de probabilidad se elige con validación y criterio operativo documentado; es distinto del umbral de 15 minutos. Los costos, la prioridad entre errores y la meta cuantitativa permanecen pendientes antes de certificar el modelo seleccionado.
+### Criterio operativo P14
 
-Los experimentos referidos incluyen regresión logística, Random Forest y Gradient Boosting. La documentación de experimentos, predicciones, matrices y métricas reproducibles se incorporará con sus artefactos; esta entrega no acredita haberlos entrenado ni evaluado.
+**Desempeño mínimo.** Detectar al menos el **60 %** de las llegadas realmente retrasadas en la población de modelado. Se mide con `recall = VP / (VP + FN)` para `ArrDel15 = 1` en la prueba principal de 2021, sobre el resultado sin redondear.
+
+**Costo relativo.** Omitir un retraso real (falso negativo, FN) tiene **tres veces el costo** de emitir una alerta que finalmente no se cumple (falso positivo, FP). El Data Administrator fija los pesos en 3 y 1 por vuelo como supuesto para evaluar la priorización de revisiones antes de la salida. Un retraso omitido puede quedar fuera de esa revisión anticipada, mientras que una falsa alerta genera una comprobación adicional.
+
+**Selección y prueba.** En la validación de 2019 se elige el umbral de alerta que minimice `(3 × FN + FP) / N` entre los que logren `recall ≥ 0,60`, donde `N` es el total evaluado en la partición. La alerta se emite cuando el puntaje del modelo alcanza el umbral seleccionado. Los 15 minutos definen la etiqueta. Se congela el umbral antes de aplicarlo a 2021 y a la prueba de robustez de 2020. Si el resultado de 2021 queda por debajo del mínimo, se registra como incumplimiento de P14.
+
+**Evidencia de cierre.** El analista predictivo documenta el umbral, el tamaño de cada partición, las matrices de confusión, el recall, la precisión, la proporción de vuelos alertados y el costo ponderado. La comparación conserva las referencias R0 y R1, los tres candidatos, las métricas F1, ROC-AUC y PR-AUC cuando apliquen, y los cortes por segmento. Las [métricas publicadas de 2021](../../4-data-analyst-predictivo/resultados/metrics_test_2021.csv) corresponden a los umbrales elegidos por F1. Con ese umbral M3 detectó el 57,06 % de los retrasos, por debajo del 60 % requerido.
 
 ## Consumo BI
 
 La tabla de hechos debe mantener una granularidad verificable, distinguir los dos roles de aeropuerto y evitar multiplicaciones por catálogos. Las vistas de indicadores deben exponer filtros, período, volumen, numerador, denominador y versión. El dashboard se acepta contra consultas SQL sobre la misma versión y población, incluidos casos de denominador cero, faltantes y estados no evaluables.
 
-El modelo físico, las claves y vigencias de catálogos oficiales, la herramienta de visualización y los mínimos de ranking requieren sus artefactos finales. Los agregados no sustituyen el detalle necesario para recalcular medianas o validar exclusiones.
+El [checklist de BI](../../2-bi-analyst/docs/respuesta_checklist_bi.md) documenta el modelo estrella, los catálogos, los requisitos de Looker Studio y los mínimos de ranking. Se aceptan las definiciones de [S](08_poblaciones_kpis_variables.md#definición-de-s) y [K12–K22](../../2-bi-analyst/docs/03_kpis_y_variables.md#2-kpis-adicionales) para preparar y probar los agregados, con los ajustes registrados en la [bitácora de validación](../../2-bi-analyst/docs/06_registro_validacion.md). La aceptación requiere DDL, carga, consultas de referencia y las pruebas del dashboard. Los agregados deben conservar el detalle necesario para recalcular medianas o validar exclusiones.

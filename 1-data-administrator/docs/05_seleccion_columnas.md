@@ -30,7 +30,7 @@ Los campos Div3 se mantienen aunque su porcentaje redondeado de ausencia parezca
 
 La salida descriptiva identifica 50 campos conocidos y añade ArrDelayMinutes para R: el [mapeo de 51 campos](../metadatos/mapeo_descriptivo.csv) queda documentado. DepDelayMinutes y otros campos necesarios para controles se mantienen en validación aunque no formen parte de esa vista.
 
-La selección predictiva exacta de 48 columnas sigue ausente. Quedan definidos los papeles de predictores, etiqueta, validación y procedencia, pero no se inventa la lista. Los candidatos programados no se aceptan por defecto sin disponibilidad temporal; Tail_Number requiere evidencia particular. Horas y resultados reales, causas y estados finales quedan fuera de predictores anteriores a la salida.
+La [selección predictiva de 48 campos](../../4-data-analyst-predictivo/docs/columnas_seleccionadas.csv) identifica predictores, etiqueta, validación y procedencia. El [contrato predictivo](09_contratos_analiticos.md#análisis-predictivo) recoge el horizonte y el supuesto de disponibilidad de `Tail_Number`. Horas y resultados reales, causas y estados finales quedan fuera de los predictores anteriores a la salida.
 
 La unión de necesidades de BI y análisis puede ampliar las vistas particulares sin modificar la conservación en staging. El diseño físico, las claves de catálogos y los atributos dimensionales requieren sus especificaciones. La selección se registra en el [diccionario definitivo](../metadatos/diccionario_datos_definitivo.csv) y el [registro por uso](../metadatos/seleccion_campos_por_uso.csv).
 

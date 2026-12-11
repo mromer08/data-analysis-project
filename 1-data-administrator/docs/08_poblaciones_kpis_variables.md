@@ -1,6 +1,6 @@
 # Poblaciones, indicadores y variables comunes
 
-**Versión:** 1.1. **Período:** enero de 2011–diciembre de 2021, sin exclusión de 2020.
+**Versión base B/R:** 1.1. **Revisión documental:** 1.2. **Período:** enero de 2011–diciembre de 2021, sin exclusión de 2020.
 
 ## Definición definitiva de B y R
 
@@ -21,7 +21,11 @@ La coherencia de la terna se compara en minutos mediante valores decimales, sin 
 
 Las banderas elegible_B/elegible_R son booleanas; motivos_exclusion conserva todos los motivos y su versión. La ausencia o incoherencia de una medida de salida afecta ese uso, no automáticamente R. La inclusión en B no implica que todas las medidas de esa fila puedan utilizarse.
 
-Los conteos finales B/R requieren materializar estas reglas y conciliar solapamientos. No se obtienen restando indiscriminadamente los conteos de incidencias: una fila puede acumular motivos. Los 65.347.379 regulares del diagnóstico no son el conteo de R.
+La conciliación de BI toma `N_B` del SQL sobre `elegible_b`, porque los motivos de exclusión pueden superponerse. Los 66.794.677 registros corresponden al histórico fuente. Para K02, la referencia del contrato v1.1 es **65.347.021** llegadas evaluables, verificada por el [analista predictivo](../../4-data-analyst-predictivo/docs/especificacion_datos_modelado.md#3-filtros-en-este-orden) y registrada en [OBS-01](../../2-bi-analyst/docs/06_registro_validacion.md#2-observaciones). El filtro adicional de horario programado completo da **65.347.019** vuelos para modelado. La aceptación de los conteos y tasas publicados se realiza contra SQL sobre la misma versión de datos y reglas.
+
+## Definición de S
+
+La población de salidas evaluables **S** es el subconjunto de B con `Cancelled = 0` y `DepDelay`, `DepDelayMinutes` y `DepDel15` presentes, numéricos y finitos. La terna debe cumplir `DepDelayMinutes = max(DepDelay, 0)` y `DepDel15 = 1` si y solo si `DepDelay >= 15`, con `DepDel15` en 0/1. Incluye vuelos desviados que cumplan estas condiciones. Data Engineering materializa `elegible_s`. BI usa `N_S = COUNT(S)` como denominador de K12 y K13. K17 usa el subconjunto con `TaxiOut > 0`.
 
 ## Fórmulas de indicadores
 
@@ -41,7 +45,7 @@ Se define N_B=COUNT(B), N_R=COUNT(R), N_P=COUNT(R con ArrDelay<15) y N_T=COUNT(R
 | K10 | Severidad media de retrasados | SUM(ArrDelay en R con ArrDelay>=15) / N_T | Minutos. |
 | K11 | Severidad mediana de retrasados | MEDIANA(ArrDelay en R con ArrDelay>=15) | Minutos. |
 
-Un denominador cero devuelve NULL. Las tasas se agregan sumando numeradores y denominadores; las medianas se recalculan sobre el detalle pertinente. El conteo de operaciones no multiplica origen y destino. Los rankings presentan denominador y mínimo visible; la configuración final por segmento sigue a cargo de BI.
+Un denominador cero devuelve NULL. Las tasas se agregan sumando numeradores y denominadores. K11 se muestra en los niveles donde se calcula la mediana sobre el detalle correspondiente. El conteo de operaciones no multiplica origen y destino. Los rankings presentan denominador y mínimo visible según los [requisitos de BI](../../2-bi-analyst/docs/04_requerimientos_dashboard.md#2-criterios-de-volumen-mínimo-para-rankings). Las definiciones complementarias [K12–K22](../../2-bi-analyst/docs/03_kpis_y_variables.md#2-kpis-adicionales) se incorporan al [registro común](18_registro_definiciones_comunes.md) para su validación con SQL.
 
 ## Definiciones de variables
 
@@ -74,13 +78,13 @@ Las variables de calidad y los indicadores derivados de resultados del vuelo no 
 
 ## Condiciones exactas de retraso_total_causas
 
-Se define S=CarrierDelay+WeatherDelay+NASDelay+SecurityDelay+LateAircraftDelay. La suma es evaluable únicamente si:
+La suma de causas es `CarrierDelay + WeatherDelay + NASDelay + SecurityDelay + LateAircraftDelay`. La suma es evaluable únicamente si:
 
 1. La fila pertenece a R y ArrDelay>=15, con ArrDel15=1.
 2. Las cinco causas están presentes, son numéricas finitas y no negativas.
-3. ABS(S-ArrDelayMinutes)<=0,5 minutos, tolerancia operativa coherente con el control complementario C09.
+3. La diferencia absoluta entre la suma y `ArrDelayMinutes` es de hasta 0,5 minutos, tolerancia operativa coherente con el control complementario C09.
 
-Cuando se cumplen todas las condiciones, causas_evaluables=TRUE y retraso_total_causas=S, conservando la diferencia observada; no se fuerza S a igualar ArrDelayMinutes. Cuando alguna falla, causas_evaluables=FALSE y retraso_total_causas=NULL. Un cero explícito es válido; una causa ausente nunca se completa con cero. No se calcula una suma parcial con COALESCE ni se presenta cero fuera de la población aplicable.
+Cuando se cumplen todas las condiciones, `causas_evaluables = TRUE` y `retraso_total_causas` toma el valor de la suma, conservando la diferencia observada. Cuando alguna falla, causas_evaluables=FALSE y retraso_total_causas=NULL. Un cero explícito es válido; una causa ausente nunca se completa con cero. No se calcula una suma parcial con COALESCE ni se presenta cero fuera de la población aplicable.
 
 La tolerancia no autoriza una corrección de los originales ni sustituye la coherencia exacta de la terna de R. Una discrepancia de causas restringe el análisis de causas, sin excluir por sí sola la llegada de R. Las cuotas de causa se calculan sobre SUM(retraso_total_causas) de la misma población causas_evaluables; un denominador cero devuelve NULL.
 

@@ -24,8 +24,8 @@
 | Riesgos | Identidad no resuelta, estados contradictorios, faltantes, extremos, cambios históricos de catálogos, fuga de información y diferencias entre poblaciones analíticas. |
 | Fuentes complementarias | Catálogos BTS, coordenadas, zonas IANA, festivos y eventual meteorología externa. Su integración queda pendiente de fuente, cobertura y resultados verificados. |
 | Gobierno | Data Administrator mantiene definiciones, calidad, versiones y linaje; cada productor responde por la evidencia técnica de su componente. |
-| Entrega y actualización | Publicación por versión del histórico; acceso de consumidores con permisos de lectura. La herramienta final del dashboard y su aceptación corresponden a BI. |
-| Dependencias de cierre | Base curada y B/R materializadas, controles complementarios globales, diseño físico y catálogos, conciliación de indicadores, EDA homologado y resultados predictivos reproducibles. |
+| Entrega y actualización | Publicación por versión del histórico, con acceso de lectura para consumidores. BI especifica Looker Studio y valida el dashboard contra SQL. |
+| Dependencias de cierre | Base curada y B/R/S materializadas, controles complementarios globales, implementación dimensional, conciliación de indicadores, EDA homologado y evaluación del [criterio P14](09_contratos_analiticos.md#criterio-operativo-p14). |
 
 El producto conserva 2020 y 2021 en su base general. La comparación 2011–2019 frente a 2020–2021 constituye una segmentación descriptiva; no establece fechas epidemiológicas exactas ni una explicación causal automática.
 

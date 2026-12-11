@@ -2,6 +2,7 @@ variable,tipo,nullable,definicion,version_documental,estado
 estado_vuelo,texto,no,0/0 regular; 1/0 cancelado; 0/1 desviado; 1/1 contradictorio; inválido/ausente no_determinado,1.1,definida_no_materializada_en_diagnostico
 elegible_B,booleano,no,Condiciones completas de B en documento 08; claves repetidas no conciliadas e incompletas fuera,1.1,definida_no_materializada_en_diagnostico
 elegible_R,booleano,no,B y regular y terna llegada presente/finita/coherente,1.1,definida_no_materializada_en_diagnostico
+elegible_s,booleano,no,"En B con Cancelled=0; DepDelay, DepDelayMinutes y DepDel15 presentes, finitos y coherentes según documento 08",1.2,definida_pendiente_validacion_SQL
 motivos_exclusion,lista_texto,no,Todos los códigos de exclusión aplicables; lista vacía si no hay motivos,1.1,definida_no_materializada_en_diagnostico
 categoria_retraso,texto,no,"En R: <0 anticipado; [0,15) puntual_sin_anticipacion; >=15 retrasado; fuera no_evaluable",1.1,definida_no_materializada_en_diagnostico
 severidad_retraso,texto,si,"En R retrasada: [15,60) leve_15_59; [60,180) moderado_60_179; >=180 severo_180_mas; otro NULL",1.1,definida_no_materializada_en_diagnostico
