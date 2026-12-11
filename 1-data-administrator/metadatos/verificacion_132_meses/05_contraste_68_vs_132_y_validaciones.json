@@ -1,0 +1,340 @@
+{
+ "validaciones": {
+  "archivos_evaluados": 132,
+  "periodos_observados": 132,
+  "periodos_esperados": 132,
+  "registros": 66794677,
+  "registros_manifiesto_DE": 66794677,
+  "registros_coinciden_con_DE": true,
+  "sha256_coinciden_con_manifiesto_DE": 132,
+  "filas_estructura_invalida": 0,
+  "originales_modificados": false,
+  "limpieza_aplicada": false
+ },
+ "claves_repetidas": {
+  "resumen_DA": {
+   "grupos_duplicados_exactos": 0,
+   "duplicados_exactos_excedentes": 0,
+   "registros_en_huellas_repetidas": 0,
+   "colisiones_sha256": 0,
+   "grupos_clave_repetida": 4,
+   "registros_en_clave_repetida": 8,
+   "excedentes_clave_repetida": 4,
+   "registros_clave_completa": 66794676,
+   "claves_distintas_completas": 66794672
+  },
+  "grupos": {
+   "[\"2017-05-21\",\"F9\",\"170\",\"11292\",\"14100\",\"1855\"]": [
+    "201705:57164 (F080)",
+    "201705:57178 (F080)"
+   ],
+   "[\"2017-07-05\",\"AS\",\"608\",\"14747\",\"12889\",\"2150\"]": [
+    "201707:2513 (F082)",
+    "201707:2514 (F082)"
+   ],
+   "[\"2017-11-16\",\"OO\",\"4529\",\"13487\",\"11337\",\"1945\"]": [
+    "201711:277107 (F075)",
+    "201711:277108 (F075)"
+   ],
+   "[\"2018-06-21\",\"YX\",\"3624\",\"11292\",\"15919\",\"2007\"]": [
+    "201806:310191 (F093)",
+    "201806:310192 (F093)"
+   ]
+  },
+  "coinciden_con_4_grupos_fase1_y_analista": true,
+  "grupos_esperados_no_encontrados": [],
+  "grupos_adicionales": []
+ },
+ "controles": {
+  "Q01": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 0,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 0
+  },
+  "Q02": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 0,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 0
+  },
+  "Q03": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 0,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 0
+  },
+  "Q04": {
+   "evaluados_68": 135396529,
+   "incumplimientos_68": 0,
+   "evaluados_132": 264630844,
+   "incumplimientos_132": 0
+  },
+  "Q05": {
+   "evaluados_68": 202844905,
+   "incumplimientos_68": 0,
+   "evaluados_132": 396300575,
+   "incumplimientos_132": 0
+  },
+  "Q06": {
+   "evaluados_68": 33580853,
+   "incumplimientos_68": 0,
+   "evaluados_132": 65538985,
+   "incumplimientos_132": 0
+  },
+  "Q07": {
+   "evaluados_68": 33479969,
+   "incumplimientos_68": 0,
+   "evaluados_132": 65347026,
+   "incumplimientos_132": 0
+  },
+  "Q08": {
+   "evaluados_68": 79443,
+   "incumplimientos_68": 0,
+   "evaluados_132": 155479,
+   "incumplimientos_132": 0
+  },
+  "Q09": {
+   "evaluados_68": 568720,
+   "incumplimientos_68": 0,
+   "evaluados_132": 1291832,
+   "incumplimientos_132": 0
+  },
+  "Q10": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 1,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 1
+  },
+  "Q11": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 0,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 0
+  },
+  "Q12": {
+   "evaluados_68": 33479969,
+   "incumplimientos_68": 0,
+   "evaluados_132": 65347379,
+   "incumplimientos_132": 353
+  },
+  "Q13": {
+   "evaluados_68": 1050858770,
+   "incumplimientos_68": 0,
+   "evaluados_132": 2051501335,
+   "incumplimientos_132": 0
+  },
+  "Q14": {
+   "evaluados_68": 302193409,
+   "incumplimientos_68": 2,
+   "evaluados_132": 586961584,
+   "incumplimientos_132": 17
+  },
+  "Q15": {
+   "evaluados_68": 34128132,
+   "incumplimientos_68": 0,
+   "evaluados_132": 66794677,
+   "incumplimientos_132": 0
+  }
+ },
+ "archivos_comunes": {
+  "cantidad": 68,
+  "mismo_sha256": 68,
+  "mismo_conteo": 68,
+  "controles_identicos_por_archivo": 68,
+  "ejemplos_reasignacion_alias": [
+   "F001->F001",
+   "F002->F002",
+   "F003->F003",
+   "F004->F004",
+   "F005->F005"
+  ]
+ },
+ "estados_vuelo": {
+  "132": {
+   "regular": 65347379,
+   "cancelado": 1291819,
+   "desviado": 155466,
+   "cancelado_y_desviado": 13,
+   "estado_indeterminado": 0
+  },
+  "68": {
+   "regular": 33479969,
+   "cancelado": 568720,
+   "desviado": 79443
+  }
+ },
+ "medidas": {
+  "DepDelay": {
+   "minimo": [
+    "-251.0",
+    "-251.0"
+   ],
+   "maximo": [
+    "3072.0",
+    "3890.0"
+   ],
+   "mediana": [
+    "-1.0",
+    "-2.0"
+   ],
+   "negativos": [
+    "18897115",
+    "38975040"
+   ],
+   "extremos_iqr_1_5": [
+    "4070007",
+    "8922507"
+   ]
+  },
+  "ArrDelay": {
+   "minimo": [
+    "-411.0",
+    "-411.0"
+   ],
+   "maximo": [
+    "3069.0",
+    "3864.0"
+   ],
+   "mediana": [
+    "-4.0",
+    "-5.0"
+   ],
+   "negativos": [
+    "19945806",
+    "40836296"
+   ],
+   "extremos_iqr_1_5": [
+    "3027792",
+    "5924148"
+   ]
+  },
+  "CRSElapsedTime": {
+   "minimo": [
+    "-56.0",
+    "-292.0"
+   ],
+   "maximo": [
+    "1865.0",
+    "1865.0"
+   ],
+   "mediana": [
+    "118.0",
+    "120.0"
+   ],
+   "negativos": [
+    "1",
+    "8"
+   ],
+   "extremos_iqr_1_5": [
+    "1825591",
+    "3456252"
+   ]
+  },
+  "ActualElapsedTime": {
+   "minimo": [
+    "11.0",
+    "11.0"
+   ],
+   "maximo": [
+    "778.0",
+    "1604.0"
+   ],
+   "mediana": [
+    "114.0",
+    "117.0"
+   ],
+   "negativos": [
+    "0",
+    "0"
+   ],
+   "extremos_iqr_1_5": [
+    "1757006",
+    "3258806"
+   ]
+  },
+  "AirTime": {
+   "minimo": [
+    "4.0",
+    "4.0"
+   ],
+   "maximo": [
+    "723.0",
+    "1557.0"
+   ],
+   "mediana": [
+    "91.0",
+    "93.0"
+   ],
+   "negativos": [
+    "0",
+    "0"
+   ],
+   "extremos_iqr_1_5": [
+    "1769372",
+    "3488792"
+   ]
+  },
+  "Distance": {
+   "minimo": [
+    "17.0",
+    "17.0"
+   ],
+   "maximo": [
+    "5095.0",
+    "5812.0"
+   ],
+   "mediana": [
+    "622.0",
+    "636.0"
+   ],
+   "negativos": [
+    "0",
+    "0"
+   ],
+   "extremos_iqr_1_5": [
+    "1963782",
+    "3908959"
+   ]
+  },
+  "DivActualElapsedTime": {
+   "minimo": [
+    "-95.0",
+    "-978.0"
+   ],
+   "maximo": [
+    "2802.0",
+    "2802.0"
+   ],
+   "mediana": [
+    "308.0",
+    "319.0"
+   ],
+   "negativos": [
+    "1",
+    "9"
+   ],
+   "extremos_iqr_1_5": [
+    "2878",
+    "7680"
+   ]
+  }
+ },
+ "frecuencias_relevantes": {
+  "CancellationCode": {
+   "": 65502845,
+   "A": 335437,
+   "B": 529007,
+   "C": 188683,
+   "D": 238705
+  },
+  "DivAirportLandings": {
+   "": 92,
+   "0": 66630345,
+   "1": 154200,
+   "2": 1264,
+   "3": 15,
+   "9": 8761
+  }
+ }
+}

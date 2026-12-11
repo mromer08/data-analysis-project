@@ -1,0 +1,14 @@
+{
+  "version_documental": "1.1",
+  "fecha_local": "2026-12-10",
+  "alcance": "redacción Markdown, enlaces locales y estructura de metadatos contractuales",
+  "documentos_markdown_revisados": 20,
+  "campos_unicos_diccionario_definitivo": 109,
+  "enlaces_locales_ausentes": 0,
+  "incidencias_documentales_detectadas": [],
+  "procesamiento_csv_originales_de_vuelos": false,
+  "ejecucion_diagnostico_ETL_modelos": false,
+  "ejecucion_pruebas_originales": false,
+  "verificacion_hashes_fuentes_o_linaje": false,
+  "limite": "Revisión documental; no sustituye la aceptación del curado ni las verificaciones externas históricas."
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Downloads\BTS_Vuelos_2011_2021\data_engineer\coordinacion\extraido\data-analysis-project-main\data-analysis-project-main\data_administrator\scripts\verificar_entrega.py", line 110, in <module>
+    main()
+    ~~~~^^
+  File "D:\Downloads\BTS_Vuelos_2011_2021\data_engineer\coordinacion\extraido\data-analysis-project-main\data-analysis-project-main\data_administrator\scripts\verificar_entrega.py", line 106, in main
+    print(json.dumps(verify(args.results_dir,args.docs_dir),ensure_ascii=False,indent=2))
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Downloads\BTS_Vuelos_2011_2021\data_engineer\coordinacion\extraido\data-analysis-project-main\data-analysis-project-main\data_administrator\scripts\verificar_entrega.py", line 95, in verify
+    raise ValueError('\n'.join(issues))
+ValueError: Enlace ausente en 09_revision_identificacion.md: 08_comparacion_evaluaciones.md
+codigo_salida=1

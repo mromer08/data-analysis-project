@@ -1,0 +1,164 @@
+{
+ "descripcion": "Paquete de resultados de los scripts originales del Data Administrator (132 meses), ejecutados por Data Engineering.",
+ "excluidos": {
+  "resultados/linaje_registros.csv.gz": {
+   "motivo": "tamaño (2,8 GB); entregado en linaje_data_administrator_132_meses.zip",
+   "bytes": 2798457775,
+   "sha256": "c0863990fde5da6a46994f3efc75b56535d937951542f07072f7df7d83fbde45"
+  }
+ },
+ "archivos": {
+  "docs/01_alcance_objetivos.md": {
+   "bytes": 4364,
+   "sha256": "5cbb8989368049f21f3a3619d88c42bec62a0833d5e4bb40e5b4e85bdfa136df"
+  },
+  "docs/02_inventario_fuentes.md": {
+   "bytes": 12261,
+   "sha256": "3a4b5a09f3c3786a2f8352a06f8d3a37b9503f454eafc0b98df9a8ef289ecaea"
+  },
+  "docs/03_diccionario_datos.md": {
+   "bytes": 17724,
+   "sha256": "eebc76354c273dfccf3d7049b0aeb9b19099eebcc2f6e4182d1da17f1559143d"
+  },
+  "docs/04_informe_calidad.md": {
+   "bytes": 10255,
+   "sha256": "4e2d24c9f40f08f2ef4fb5d569d0d25a39bd340145081e720f8fd5a15b9dbcd3"
+  },
+  "docs/05_metodologia_reproduccion.md": {
+   "bytes": 5447,
+   "sha256": "dbe48f04d3f45c3c048a238bbc51bd982b668ba4e33a7394ca3a2c110421d21c"
+  },
+  "docs/06_acuerdos_entrega.md": {
+   "bytes": 2913,
+   "sha256": "b6222d50e707000bac4d60f01850356c49adf44022468123402228082cf53fcb"
+  },
+  "docs/07_hallazgos_especificos.md": {
+   "bytes": 3558,
+   "sha256": "f734e0d75bc86b54161e27e49b8e158dab8b36b0bd495e5965d0ba5b8e64934d"
+  },
+  "docs/09_revision_identificacion.md": {
+   "bytes": 1586,
+   "sha256": "0b54ecd225a6cd7d6cff7b293c1bbe7f2c4415954cd19936cebb26ce1c0e9ffb"
+  },
+  "docs/manifiesto_documental.json": {
+   "bytes": 1237,
+   "sha256": "4153722536bbc2c098c6fbe444e09461592af530556ca12ee228cb345387bf96"
+  },
+  "README_ENTREGA.md": {
+   "bytes": 9151,
+   "sha256": "80aaef0bfb82bb257eaa5ab405544f9feaf4be5257fda8ae7fad5ff52d25843e"
+  },
+  "resultados/ausencias_por_contexto.csv": {
+   "bytes": 2108543,
+   "sha256": "f0d087fc38969e0ae663831a5c6b804dea240bedc8aa220810a206a4603d68e9"
+  },
+  "resultados/cobertura_mensual.csv": {
+   "bytes": 4735,
+   "sha256": "c1f73645bc92b1bab3854f5333d4204fcfec718c8921cd9f02121c1b363e077e"
+  },
+  "resultados/colisiones_clave.csv": {
+   "bytes": 672,
+   "sha256": "7b9928b20ed273458de8124fdbf3880b1dd0ed01ddf57cd8eca9e6bd35769a65"
+  },
+  "resultados/controles_calidad.csv": {
+   "bytes": 2051814,
+   "sha256": "d4b176056b1ed95ac434e361a6698f0a83886a4de168ee6af4fa837a6d643c46"
+  },
+  "resultados/diccionario_datos.csv": {
+   "bytes": 52586,
+   "sha256": "77d6eb1944371cf9f7edaa6dbec6afb5f17693177b4cdd0630f586aa7c903465"
+  },
+  "resultados/duplicados_exactos.csv": {
+   "bytes": 72,
+   "sha256": "7449dbb5602814172b77b5a09112048c94a784d27a9befa5025189aea934a184"
+  },
+  "resultados/esquemas.json": {
+   "bytes": 350729,
+   "sha256": "e82cce565566dbf0f27af6277269adb7f78842ab1b4e5b3cfc1ae542d17d3cbd"
+  },
+  "resultados/estado_ejecucion.json": {
+   "bytes": 135,
+   "sha256": "b8aa2dbc9252e59936f343c69cd326b53a0aeb5a9b2d0153236df38c1b26cfe1"
+  },
+  "resultados/estados_vuelo.csv": {
+   "bytes": 174,
+   "sha256": "aeb847deaaa75fe3d1adffaa19371313939d2afaad8d9754d55a3f61dff0bb15"
+  },
+  "resultados/frecuencias_columnas.csv.gz": {
+   "bytes": 431085,
+   "sha256": "e59fb2d912ef59cb7aafc2386a2d9b9146448b5df57cf443f60fb3277008e5b3"
+  },
+  "resultados/incidencias_clave_incompleta.csv": {
+   "bytes": 449,
+   "sha256": "65595b0e1f833349d566359db22d6e15288e5e0b77447e526d5793ebaa5802f2"
+  },
+  "resultados/incidencias_medidas_negativas.csv": {
+   "bytes": 4088,
+   "sha256": "a09c59bbc4db0d616d9277b2799cc923cc5a87fef7ff8ea6d4efdabe7820066a"
+  },
+  "resultados/inventario_archivos.csv": {
+   "bytes": 66195,
+   "sha256": "39ae0a775c3fc16ef3a04847e51f5d0a81b1616b04b146b8dbef639393c2b943"
+  },
+  "resultados/manifiesto_ejecucion.json": {
+   "bytes": 32899,
+   "sha256": "7e3e0c68a2f9a1c5a3d57bf346a77f176312c62ae2b95b019cf188c9b9792e22"
+  },
+  "resultados/manifiesto_hallazgos.json": {
+   "bytes": 395,
+   "sha256": "5ca9051be040a1c7dca1c64db42ea207c7607a7f34ed8b165c9bcfa179154b86"
+  },
+  "resultados/manifiesto_identificacion.json": {
+   "bytes": 483,
+   "sha256": "d5e1df437def9e42873f0904e1bf7f5b7e0fc2fd858cfb031b9cb6e20bac7c57"
+  },
+  "resultados/perfil_columnas.csv": {
+   "bytes": 16630,
+   "sha256": "ea6ce77565bcf9a77473c3e22d34599a3122c558e33e32f4a6cbd14bf8f69ba9"
+  },
+  "resultados/perfil_por_archivo.csv": {
+   "bytes": 2032370,
+   "sha256": "d372a75fdc32403fb0ec5feb266be841c3825729b29a685281f16b5fd4c23718"
+  },
+  "resultados/resumen.json": {
+   "bytes": 2436,
+   "sha256": "90b3e7e80574e2c92b6d79f06d3afa10afcb70fabddb2a9ae38a7e365fe1db3e"
+  },
+  "verificacion/01_pruebas_originales.txt": {
+   "bytes": 772,
+   "sha256": "aa25e1cb1dbf2f9bc1eb02a7a5d2f9487c91af005a7f7d85fe7f48a1a4ef5a66"
+  },
+  "verificacion/02_diagnostico_paralelo.log": {
+   "bytes": 19575,
+   "sha256": "14837ac926bdc94b5a88ca57f4baf829aff620bf85ce01eec2b326e801f79296"
+  },
+  "verificacion/02_monitor_recursos.csv": {
+   "bytes": 101,
+   "sha256": "313bddb1e37b6a888da83d3b2df8c9a680cf7db49994c01777cc56c821fd7932"
+  },
+  "verificacion/03_generar_documentacion.log": {
+   "bytes": 153,
+   "sha256": "2a994604c086ce985c8b4bb74136da3cd9a0138bb0efe5ccf712f374cc0b014c"
+  },
+  "verificacion/03_localizar_incidencias.log": {
+   "bytes": 357,
+   "sha256": "156b5a3f4961e4d27226fcf930c44f35d5f1c4c6963aec8027c4e47bba187cb5"
+  },
+  "verificacion/03_verificar_entrega.log": {
+   "bytes": 240,
+   "sha256": "efc273a1915c2f7a09eb5d96fe3d25c9aadebcb3a10bbabc83951d6f5d68f8b7"
+  },
+  "verificacion/04_detallar_claves_incompletas.log": {
+   "bytes": 478,
+   "sha256": "984f4a190741a8e03687fd1ef8cfd0854a5913964b6bf10c03c0948d421cddb1"
+  },
+  "verificacion/04_verificar_entrega_final.log": {
+   "bytes": 970,
+   "sha256": "ad7046be35a764be6fa8827eaaa40358afdde53df726be9a1eac011cfd3baffd"
+  },
+  "verificacion/05_contraste_68_vs_132_y_validaciones.json": {
+   "bytes": 6369,
+   "sha256": "8422a13ddac0ffb7111bea20f3086c15a6150798a18bb3c0e4197ab705f1c4b0"
+  }
+ }
+}

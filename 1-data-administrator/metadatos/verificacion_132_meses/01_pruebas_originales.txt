@@ -1,0 +1,10 @@
+test_complete_run_preserves_sources_and_distinguishes_duplicates (test_diagnostico.DiagnosticTests.test_complete_run_preserves_sources_and_distinguishes_duplicates) ... ok
+test_context_and_midnight (test_diagnostico.DiagnosticTests.test_context_and_midnight) ... ok
+test_delay_signs_and_threshold (test_diagnostico.DiagnosticTests.test_delay_signs_and_threshold) ... ok
+test_exact_weighted_statistics_and_missing (test_diagnostico.DiagnosticTests.test_exact_weighted_statistics_and_missing) ... ok
+test_negative_duration_is_flagged_but_negative_delay_is_valid (test_diagnostico.DiagnosticTests.test_negative_duration_is_flagged_but_negative_delay_is_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.804s
+
+OK

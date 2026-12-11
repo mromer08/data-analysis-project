@@ -1,46 +1,48 @@
 # Entrega del Data Administrator
 
-**Proyecto:** análisis de vuelos BTS — Grupo 3.  
-**Responsable documental:** Manuel, Data Administrator.  
-**Versión:** 1.0.  
-**Fecha:** 10 de diciembre de 2026.
+**Proyecto:** vuelos BTS — Grupo 3.  
+**Responsable documental:** Manuel. **Versión:** 1.1. **Fecha:** 10 de diciembre de 2026.
 
-La entrega reúne la documentación de negocio, el gobierno de datos, las definiciones analíticas, los criterios de calidad, los programas y la evidencia del trabajo de administración de datos. El ámbito del proyecto comprende enero de 2011 a diciembre de 2021, incluidos 2020 y 2021.
+La entrega reúne negocio, gobierno, diccionario, metadatos, calidad, depuración, contratos analíticos y documentación CRISP-DM del período enero de 2011–diciembre de 2021.
 
-La evidencia ejecutada por el Data Administrator corresponde a **68 meses y 34.128.132 registros**. Se conserva también la evaluación inicial de once diciembres. El inventario general de **132 meses y 66.794.677 registros** constituye información técnica del conjunto completo; sus controles globales y la conciliación de la capa curada permanecen pendientes de incorporación. Las definiciones de esta versión constituyen el contrato documental de la entrega; su implementación y aceptación en los productos consumidores se registrarán con sus resultados correspondientes.
+La evidencia principal comprende **132 meses, 66.794.677 registros y 109 campos documentados**, evaluados mediante los programas del Data Administrator en una ejecución externa. Los 132 períodos esperados están presentes; no se modificaron originales ni se aplicó limpieza. Las evaluaciones previas de once y 68 meses se conservan como antecedentes.
 
-## Documentos principales
+## Documentos
 
 | Documento | Contenido |
 | --- | --- |
-| [Documento CRISP-DM](DOCUMENTO_CRISP_DM.md) | Integración de las seis fases desde la responsabilidad del Data Administrator. |
-| [Business Understanding](docs/01_business_understanding.md) | Problema, usuarios, cuatro objetivos, indicadores, criterios de éxito y organización del trabajo. |
-| [Canvas Data Product](docs/02_canvas_data_product.md) | Valor, usuarios, entradas, salidas, métricas, riesgos y operación del producto. |
-| [Inventario y procedencia](docs/03_inventario_procedencia.md) | Fuentes, cobertura y límites de la procedencia conocida. |
-| [Diccionario de datos](docs/04_diccionario_datos.md) | Los 109 campos con nombre y sus características observadas. |
-| [Selección y justificación de columnas](docs/05_seleccion_columnas.md) | Necesidades comunes, mapeo descriptivo y selección pendiente de consumidores. |
-| [Gobierno y versionado](docs/06_gobierno_datos.md) | Responsabilidades, acceso, cambios, conservación y mantenimiento. |
-| [Calidad y depuración](docs/07_calidad_depuracion.md) | Q01–Q15, reglas documentales, incidencias y criterios de aceptación. |
-| [Poblaciones, KPIs y variables](docs/08_poblaciones_kpis_variables.md) | Definiciones comunes de B/R, medidas y variables derivadas. |
-| [Contratos analíticos](docs/09_contratos_analiticos.md) | Datos descriptivos y predictivos, etiqueta y prevención de fuga. |
-| [Informe de calidad](docs/10_informe_calidad.md) | Resultados verificados sobre los 68 meses y hallazgos del histórico de referencia. |
-| [Linaje y transformaciones](docs/11_linaje_conciliacion.md) | Recorrido de datos, diferencias entre diagnóstico y ETL, y reconciliaciones. |
-| [Informe de evaluación](docs/12_informe_evaluacion.md) | Cumplimiento del rol, límites de aceptación y mejoras. |
-| [Manual técnico](docs/13_manual_tecnico.md) | Programas, reproducción y operación de nuevas versiones. |
-| [Matriz de entregables](docs/14_matriz_entregables.md) | Correspondencia entre responsabilidades, documentos y evidencia. |
-| [Dependencias pendientes](docs/15_pendientes_dependencias.md) | Componentes que requieren entregables de BI, análisis o ingeniería. |
-| [Síntesis de presentación](docs/16_sintesis_presentacion.md) | Contenido para comunicar y defender el trabajo del rol. |
+| [CRISP-DM integrado](DOCUMENTO_CRISP_DM.md) | Las seis fases desde la responsabilidad del rol. |
+| [Business Understanding](docs/01_business_understanding.md) | Problema, O1–O4, requerimientos, criterios de éxito e hitos. |
+| [Canvas](docs/02_canvas_data_product.md) | Usuarios, valor, datos y producto. |
+| [Inventario y procedencia](docs/03_inventario_procedencia.md) | Fuente, 132 meses, versiones y límites de adquisición. |
+| [Diccionario MD](docs/04_diccionario_datos.md) | Cobertura completa y políticas definitivas por campo. |
+| [Selección de columnas](docs/05_seleccion_columnas.md) | Conservación, exclusiones y usos. |
+| [Gobierno y versiones](docs/06_gobierno_datos.md) | Responsabilidades, metadatos, cambios y acceso. |
+| [RD01–RD14 y aceptación](docs/07_calidad_depuracion.md) | Tratamientos definitivos y clasificación de incidencias. |
+| [B/R, KPIs y variables](docs/08_poblaciones_kpis_variables.md) | Elegibilidad, causas, fórmulas y calendario de festivos. |
+| [Contratos analíticos](docs/09_contratos_analiticos.md) | Consumo descriptivo, predictivo y BI. |
+| [Informe de calidad](docs/10_informe_calidad.md) | Mediciones de 132 meses y límites de verificación. |
+| [Linaje y conciliación](docs/11_linaje_conciliacion.md) | Recorrido, identidad, ingesta y balances. |
+| [Evaluación](docs/12_informe_evaluacion.md) | Cumplimiento y aceptación por etapa. |
+| [Manual técnico](docs/13_manual_tecnico.md) | Programas y reproducción posterior. |
+| [Matriz de entregables](docs/14_matriz_entregables.md) | Responsabilidades, documentos y evidencia. |
+| [Dependencias pendientes](docs/15_pendientes_dependencias.md) | Solo artefactos, implementaciones y decisiones aún no disponibles. |
+| [Síntesis de presentación](docs/16_sintesis_presentacion.md) | Contenido del rol para exposición. |
+| [Códigos y referencias oficiales](docs/17_codigos_y_referencias.md) | D, 9 y contexto histórico. |
+| [Registro consolidado](docs/18_registro_definiciones_comunes.md) | Definiciones cerradas y estado de aplicación. |
 
-## Evidencia y programas
+## Datos documentales y evidencia
 
-Los directorios `resultados/diagnostico_11_meses/` y `resultados/diagnostico_68_meses/` contienen copias de resultados existentes: diccionario CSV, inventarios, perfiles, controles, incidencias, cobertura, frecuencias y manifiestos. Los programas originales se conservan en `scripts/` y las pruebas en `pruebas/`. El [README de BTS](data/readme.html) mantiene la definición de la fuente.
+El [diccionario definitivo CSV](metadatos/diccionario_datos_definitivo.csv) amplía las definiciones de los 109 campos con políticas y usos. El [diccionario de derivados](metadatos/diccionario_variables_derivadas.csv) fija fórmulas y nulabilidad. Se incluyen [mapeo descriptivo](metadatos/mapeo_descriptivo.csv), [selección por uso](metadatos/seleccion_campos_por_uso.csv), [clasificación de incidencias](metadatos/clasificacion_incidencias.csv), [registro de incidencias localizadas](metadatos/registro_incidencias.csv), [definiciones tabulares](metadatos/registro_definiciones_comunes.csv), [contrato documental](metadatos/contrato_documental_v1.json) e [historial](metadatos/historial_documental.csv).
 
-Las [validaciones históricas](metadatos/validacion_historica_68_meses.json) corresponden a ejecuciones anteriores. Esta entrega no añade ejecuciones de diagnóstico, pruebas, ETL o modelos. Los documentos nuevos organizan y formalizan la evidencia y los criterios del rol.
+Los resultados inalterados de la ejecución completa se encuentran en resultados/diagnostico_132_meses; los antecedentes permanecen en resultados/diagnostico_11_meses y resultados/diagnostico_68_meses. El [resumen global](resultados/diagnostico_132_meses/resumen.json) acredita cuatro grupos de claves coincidentes, una clave incompleta, 353 regulares sin ArrDelay y 17 medidas negativas. Los programas y pruebas originales permanecen en scripts/ y pruebas/. El [README de BTS](data/readme.html) conserva las definiciones de origen.
 
-Los metadatos incluyen el [contrato documental](metadatos/contrato_documental_v1.json), el [mapeo descriptivo](metadatos/mapeo_descriptivo.csv), la [selección por uso](metadatos/seleccion_campos_por_uso.csv), el [registro de incidencias](metadatos/registro_incidencias.csv), el [historial documental](metadatos/historial_documental.csv) y la [descripción del paquete](metadatos/registro_entrega.json).
+La [evidencia de verificación externa](metadatos/verificacion_132_meses/03_verificar_entrega.log) registra una primera verificación satisfactoria. La [verificación final externa](metadatos/verificacion_132_meses/04_verificar_entrega_final.log) falló por un enlace documental ausente, después de añadir la revisión de identidad; ese resultado se conserva y no se presenta como éxito final. El [contraste externo](metadatos/verificacion_132_meses/05_contraste_68_vs_132_y_validaciones.json) registra coincidencia de hashes, conteos y controles de los 68 archivos comunes.
 
-Los CSV originales de vuelos y los índices completos de linaje por registro no se duplican en esta carpeta. Los manifiestos históricos conservan sus huellas y los programas permiten regenerar esos índices. Las rutas absolutas registradas en los inventarios pertenecen al entorno de ejecución original. Las nuevas ejecuciones deben utilizar sus propias entradas y salidas, según el manual técnico.
+Los CSV originales de vuelos y los índices completos de linaje no se duplican. Las rutas y hashes de los manifiestos pertenecen a las ejecuciones originales, pueden referenciar artefactos omitidos y no certifican esta nueva redacción. La [descripción del paquete](metadatos/registro_entrega.json) identifica su alcance.
 
 ## Estado de cierre
 
-Se entregan los componentes documentales y el diagnóstico respaldado por artefactos disponibles. La aceptación de los 132 meses, la ejecución del curado, el diagrama físico de BI, la conciliación del dashboard y la evaluación reproducible de modelos dependen de resultados técnicos que se detallan en el registro de pendientes. No se atribuye a esos componentes un estado de ejecución que todavía no está acreditado.
+Las reglas RD01–RD14, B/R, el tratamiento de incidencias, las condiciones de causas y la modalidad de festivos quedan definidos. Las ocho filas de claves repetidas permanecen fuera de B/R hasta conciliar identidad. Las 16 columnas Div4/Div5 y la columna física vacía se excluyen de las salidas analíticas de esta versión, conservadas en origen.
+
+La definición documental se distingue de su ejecución: el curado, los conteos B/R, C01–C12 globales, la carga real, el modelo físico, el dashboard y los modelos requieren sus artefactos. La actualización no ejecutó diagnósticos, pruebas, ETL ni entrenamientos; incorporó evidencia existente y formalizó los criterios del rol.

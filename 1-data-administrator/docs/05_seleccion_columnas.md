@@ -1,44 +1,37 @@
-# Selección y justificación de columnas
+# Selección y exclusión de columnas
 
-## Criterio de conservación y consumo
+**Versión documental:** 1.1. **Evidencia:** esquema y perfiles de 132 meses.
 
-La fuente conserva sus 109 campos con nombre y la columna física adicional. El diagnóstico evalúa todos los campos, aunque algunos no sean utilizados en cada análisis. La selección de consumo se define por objetivo, granularidad y disponibilidad temporal; no modifica el archivo original.
+## Conservación y selección por capa
 
-Se distinguen cuatro conjuntos: fuente completa, validación de calidad, consumo descriptivo y consumo predictivo. El modelo dimensional requiere además sus atributos y catálogos. La unión definitiva de campos curados depende de la lista física de BI y de la selección exacta de 48 columnas del análisis predictivo, que todavía no se encuentra adjunta.
+RAW conserva los 109 campos con nombre y la columna física adicional. Staging mantiene los 109 campos tipificados y la procedencia. La selección analítica utiliza pertinencia respecto a O1–O4, granularidad, significado, nulabilidad contextual y disponibilidad temporal. No se elimina un campo solo por un porcentaje alto de ausencias.
+
+La versión analítica excluye la columna sin nombre y las **16 columnas de Div4/Div5**, sin valores presentes en los 66.794.677 registros. La exclusión queda definida y no depende de una futura confirmación del vacío. Las columnas se conservan en origen/staging con nombre cuando corresponda; la columna física sin nombre solo pertenece al origen y su control.
+
+Los campos retirados son Div4Airport, Div4AirportID, Div4AirportSeqID, Div4WheelsOn, Div4TotalGTime, Div4LongestGTime, Div4WheelsOff, Div4TailNum y sus ocho equivalentes Div5. La salida base conserva 93 campos BTS con información y metadatos técnicos; cada consumidor puede usar una selección menor. El valor 93 resulta de 109 menos 16, no de una transformación ya ejecutada.
+
+Los campos Div3 se mantienen aunque su porcentaje redondeado de ausencia parezca 100 %: sí contienen valores. La decisión utiliza presentes=0, no el porcentaje presentado. Una nueva versión que incorpore información en campos retirados revisará la exclusión.
 
 ## Justificación por grupo
 
-| Grupo | Campos principales | Justificación y uso |
+| Grupo | Campos principales | Uso |
 | --- | --- | --- |
-| Calendario | FlightDate, Year, Quarter, Month, DayofMonth, DayOfWeek | O1–O4, cobertura, coherencia de fechas y segmentación temporal. |
-| Aerolínea e identidad | Reporting_Airline, DOT_ID_Reporting_Airline, Flight_Number_Reporting_Airline | O1 y O4; comparación multianual y clave candidata. IATA se conserva como referencia, sin presumir unicidad histórica. |
-| Aeropuertos y ruta | OriginAirportID, DestAirportID, Origin, Dest, atributos de ciudad/estado | O2 y O4; origen/destino diferenciados y ruta dirigida. Sequence ID y CityMarketID permanecen disponibles para necesidades históricas o territoriales. |
-| Programación | CRSDepTime, CRSArrTime, CRSElapsedTime, bloques programados | Comparación programado/real, segmentación y candidatos predictivos sujetos a disponibilidad temporal. |
-| Desempeño real | DepTime, ArrTime, DepDelay, DepDelayMinutes, DepDel15, ArrDelay, ArrDelayMinutes, ArrDel15 | Puntualidad, coherencia y severidad. Las medidas de llegada construyen o validan la etiqueta; no son predictores de esa llegada. |
-| Estado | Cancelled, CancellationCode, Diverted | Poblaciones, continuidad operacional y O4; tratamiento contextual de ausencias. |
-| Duración y distancia | ActualElapsedTime, AirTime, Distance, DistanceGroup, Flights | Distribuciones, consistencia, unidades y control de granularidad. Los tiempos reales no se utilizan como predictores anteriores a la salida. |
-| Causas | CarrierDelay, WeatherDelay, NASDelay, SecurityDelay, LateAircraftDelay | Análisis complementario de minutos atribuidos. Requieren población con información suficiente y no sustituyen clima observado. |
-| Retorno a puerta | FirstDepTime, TotalAddGTime, LongestAddGTime | Contexto de operaciones excepcionales y análisis descriptivo; nulabilidad condicionada. |
-| Desvíos | DivAirportLandings, DivReachedDest, medidas Div* y escalas Div1–Div5 | O4 y análisis específico. Los códigos especiales requieren interpretación histórica respaldada. |
+| Calendario | FlightDate, Year, Quarter, Month, DayofMonth, DayOfWeek | Cobertura, segmentación O1–O4, semana/año ISO. |
+| Aerolínea e identidad | Reporting_Airline, DOT_ID_Reporting_Airline, Flight_Number_Reporting_Airline | Comparación y clave candidata; IATA no se impone como identidad histórica única. |
+| Origen y destino | AirportID, AirportSeqID, códigos, ciudad/estado y mercado | Ruta dirigida, roles de aeropuerto, dimensiones y vigencias. |
+| Programación | CRSDepTime, CRSArrTime, CRSElapsedTime, DepTimeBlk, ArrTimeBlk | Planificación y candidatos predictivos sujetos a disponibilidad. |
+| Desempeño real | DepTime, ArrTime, DepDelay/Minutes/Del15, ArrDelay/Minutes/Del15 | Descripción, calidad y etiqueta; llegada y datos posteriores fuera de predictores pre-salida. |
+| Estado | Cancelled, CancellationCode, Diverted | B/R, cancelación y desvío; códigos originales y etiquetas documentadas. |
+| Duración y distancia | ActualElapsedTime, AirTime, Distance, DistanceGroup, Flights | Estadísticas, unidades, consistencia y granularidad. |
+| Causas | CarrierDelay, WeatherDelay, NASDelay, SecurityDelay, LateAircraftDelay | Suma evaluable y atribución; no sustituyen meteorología externa. |
+| Retorno y desvíos con información | FirstDepTime, TotalAddGTime, LongestAddGTime, DivAirportLandings, DivReachedDest, Div1–Div3 y medidas Div* | Operaciones excepcionales; el código 9 no representa nueve aterrizajes. |
 
-## Consumo descriptivo
+## Contratos de consumo
 
-El contrato conocido contiene 50 campos originales y añade `ArrDelayMinutes` para conciliar las medidas de llegada y R. El [mapeo de 51 campos](../metadatos/mapeo_descriptivo.csv) relaciona los nombres BTS con sus nombres de consumo descriptivo. El mapeo no cambia los nombres de RAW ni acredita un DDL ya desplegado.
+La salida descriptiva identifica 50 campos conocidos y añade ArrDelayMinutes para R: el [mapeo de 51 campos](../metadatos/mapeo_descriptivo.csv) queda documentado. DepDelayMinutes y otros campos necesarios para controles se mantienen en validación aunque no formen parte de esa vista.
 
-Los campos adicionales necesarios para controles —por ejemplo `DepDelayMinutes`— siguen disponibles en la fuente y en la validación, aunque no formen parte de la selección descriptiva conocida. Las causas, estado, semana y festivos derivados deben ajustarse al contrato común; `retraso_total_causas` no se utilizará como equivalente de la demora final de llegada.
+La selección predictiva exacta de 48 columnas sigue ausente. Quedan definidos los papeles de predictores, etiqueta, validación y procedencia, pero no se inventa la lista. Los candidatos programados no se aceptan por defecto sin disponibilidad temporal; Tail_Number requiere evidencia particular. Horas y resultados reales, causas y estados finales quedan fuera de predictores anteriores a la salida.
 
-## Consumo predictivo
+La unión de necesidades de BI y análisis puede ampliar las vistas particulares sin modificar la conservación en staging. El diseño físico, las claves de catálogos y los atributos dimensionales requieren sus especificaciones. La selección se registra en el [diccionario definitivo](../metadatos/diccionario_datos_definitivo.csv) y el [registro por uso](../metadatos/seleccion_campos_por_uso.csv).
 
-Los candidatos previos a la salida son calendario, aerolínea, aeropuertos, número de vuelo, distancia, programación y duración programada. Su presencia en una tabla histórica no prueba que estuvieran disponibles en el instante de predicción. La matrícula requiere evidencia específica antes de utilizarse.
-
-`ArrDel15` se reserva como etiqueta; `ArrDelay`, `ArrDelayMinutes`, `Cancelled` y `Diverted` permiten validar la población. Las referencias técnicas se conservan para conciliar predicciones y no se convierten en predictores por defecto. La lista exacta de 48 campos y el papel de cada uno constituyen un pendiente del contrato predictivo, sin sustitución por una lista inventada.
-
-## Campos vacíos y atributos externos
-
-La columna sin nombre está vacía en los 68 meses evaluados. La referencia del histórico completo también identifica las 16 columnas de Div4/Div5 como vacías. Su exclusión de una salida de consumo requiere preservar el origen, documentar el cambio de esquema y verificar que ningún consumidor las necesita. Los resultados de 68 meses no certifican por sí solos la ausencia de información en los 132 meses.
-
-Los catálogos, coordenadas, zonas IANA y festivos se incorporarán con su propia procedencia. Sus nombres, claves, atributos y vigencias deben contrastarse con el diseño físico antes de dar por cerrada la selección del modelo dimensional.
-
-## Trazabilidad de la selección
-
-El [diccionario CSV](../resultados/diagnostico_68_meses/diccionario_datos.csv) relaciona cada campo con categoría, definición, unidad, disponibilidad temporal y objetivos. El [registro de selección](../metadatos/seleccion_campos_por_uso.csv) distingue los usos documentados de las definiciones pendientes. Ninguna exclusión documental de consumo representa una eliminación de datos ya ejecutada.
+Los catálogos de festivos conservan fechas nominales/observadas con indicador común observado. Su definición queda cerrada; su tabla materializada y su unión se documentarán con versión, cobertura y cardinalidad.

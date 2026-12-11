@@ -9,7 +9,7 @@ El recorrido de preparación definido para el producto comprende RAW inmutable, 
 | Etapa | Identificación y controles | Evidencia necesaria |
 | --- | --- | --- |
 | RAW | Archivo, período, tamaño, SHA-256 y cabecera. | Inventario y manifiesto de adquisición/versionado. |
-| Diagnóstico | Identificador de archivo y ordinal CSV; huella de fila y controles. | Perfiles, cobertura, Q01–Q15, duplicados y casos localizados. Disponible para 68 meses. |
+| Diagnóstico | Identificador de archivo y ordinal CSV; huella de fila y controles. | Perfiles, cobertura, Q01–Q15, duplicados y casos localizados. Disponible para 132 meses. |
 | Staging | Referencia estable de fuente y valores tipificados; separación de rechazos. | Conteos de entrada/salida, tipos, fallos y bitácora por ejecución. |
 | Curado | Identidad conciliada, reglas aplicadas, elegibilidad B/R y motivos. | Versiones de reglas, cambios por campo, conteos y reconciliación. |
 | Modelo dimensional | Claves técnicas, claves de negocio y vigencias. | DDL, integridad referencial, cobertura de cruces y granularidad. |
@@ -23,11 +23,11 @@ Los 109 campos con nombre se mantienen en staging con metadatos técnicos; la ta
 
 La capacidad debe contemplar originales, staging, índices, salidas curadas, resultados y temporales. Los 30.096.328.380 bytes referidos para el histórico completo representan únicamente las fuentes, no una estimación del espacio total de operación. El diagnóstico utiliza lectura por registros y SQLite auxiliar para frecuencias e identificación, evitando suponer que todas las filas caben en memoria. La concurrencia incrementa las necesidades de almacenamiento temporal y debe ajustarse a los recursos disponibles.
 
-La referencia técnica de ingeniería aporta una prueba de staging de enero de 2011 con 494.400 entradas/salidas, cero rechazos e idempotencia informada. No acredita carga de los 132 meses ni carga real en PostgreSQL. La aceptación de capacidad e infraestructura requiere la bitácora efectiva del procesamiento completo.
+La referencia técnica de ingeniería aporta una prueba de staging de enero de 2011 con 494.400 entradas/salidas, cero rechazos e idempotencia informada. El diagnóstico de 132 meses ya está incorporado; no acredita la carga de staging completo ni una carga real en PostgreSQL. La aceptación de capacidad e infraestructura requiere la bitácora efectiva del procesamiento completo.
 
 ## Identidad técnica y de negocio
 
-La referencia estable incluye hash SHA-256 del archivo, período y ordinal CSV dentro de esa versión, acompañada de la huella de fila. Los identificadores F001–F068 pertenecen al inventario del diagnóstico; no sustituyen un identificador histórico independiente de cada inventario. Un ordinal conserva sentido dentro del archivo y versión que lo originó.
+La referencia estable incluye hash SHA-256 del archivo, período y ordinal CSV dentro de esa versión, acompañada de la huella de fila. Los identificadores Fxxx pertenecen al inventario de cada diagnóstico; no sustituyen un identificador histórico independiente de cada inventario. Un ordinal conserva sentido dentro del archivo y versión que lo originó.
 
 Una modificación del archivo produce una versión nueva. No se presupone que una fila en la misma posición represente la misma operación. La huella de fila identifica contenido interpretado, mientras el hash de archivo identifica los bytes completos de la fuente.
 
@@ -53,7 +53,7 @@ La administración de datos entrega estas condiciones de auditoría; los registr
 
 ## Evidencia conservada y límites del paquete
 
-Los manifiestos de once y 68 meses conservan hashes, parámetros y rutas históricas. Las validaciones adjuntas registran integridad y linaje completos en el entorno original. Los índices `linaje_registros.csv.gz` no se duplican en esta entrega por su volumen; los casos seleccionados sí conservan sus referencias en los CSV de incidencias.
+Los manifiestos de once, 68 y 132 meses conservan hashes, parámetros y rutas históricas. Las validaciones iniciales y la primera verificación externa registran integridad y linaje completos en su entorno. La verificación final externa falló por un enlace documental ausente; ese resultado se conserva. Los índices `linaje_registros.csv.gz` no se duplican en esta entrega por su volumen; los casos seleccionados sí conservan sus referencias en los CSV de incidencias.
 
 Los manifiestos históricos pueden mencionar esos índices y documentos generados previamente, cuyas huellas no corresponden a la nueva redacción de esta entrega. Se preservan como evidencia histórica, sin alterar su significado ni presentarlos como un manifiesto de integridad de toda la carpeta GENERAL. La [descripción del paquete](../metadatos/registro_entrega.json) identifica esta diferencia.
 

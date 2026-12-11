@@ -1,32 +1,34 @@
 # Evaluación de la administración de datos
 
+**Versión documental:** 1.1.
+
 ## Resultado del rol
 
-La entrega establece el significado, las unidades, la procedencia y las condiciones de consumo de los datos de vuelos. El diagnóstico propio acredita una evaluación sobre 68 meses y 34.128.132 registros. El inventario de fuentes, el diccionario MD/CSV, Q01–Q15, los perfiles y los manifiestos permiten relacionar hallazgos con archivos y casos concretos.
+La entrega documenta significado, procedencia, unidades, calidad y condiciones de consumo del histórico BTS 2011–2021. La ejecución externa de los programas del rol abarca 132 meses y 66.794.677 registros, con todos los períodos esperados y cero filas de estructura inválida.
 
-La verificación histórica registra conservación de fuentes, integridad de artefactos y linaje completo, además de cinco pruebas controladas sin fallos. Esos registros corresponden a ejecuciones anteriores; no constituyen una nueva certificación de la carpeta consolidada ni de los 132 meses.
+Se dispone de inventario, diccionario MD/CSV, perfiles, Q01–Q15, cobertura, frecuencias, duplicados, claves e incidencias. Los resultados localizan una clave incompleta, 353 regulares sin ArrDelay y 17 medidas negativas; existen cuatro grupos de claves coincidentes y 13 estados compuestos.
 
-## Correspondencia con los objetivos
+Las reglas RD01–RD14, B/R, las variables comunes y sus condiciones quedan definidas. La selección excluye campos completamente vacíos de consumo y conserva las fuentes. Los códigos D/9 cuentan con interpretación oficial; el calendario conserva ambas fechas y utiliza la observada como indicador común.
 
-| Objetivo | Aporte de la administración | Condición para aceptación del resultado analítico |
+## Verificación y límites
+
+Los logs externos registran cinco pruebas originales satisfactorias y una primera verificación completa de integridad y linaje. La verificación final falló por un enlace documental ausente. Su resultado se conserva y no se presenta como verificación final exitosa ni como una nueva comprobación local de índices omitidos.
+
+El contraste recibido registra igualdad de hashes, conteos y controles en los 68 archivos comunes. El diagnóstico completo amplía la evidencia, pero no equivale a una limpieza ni a una aceptación del curado. Los conteos B/R, los motivos superpuestos y los efectos por medida requieren sus resultados materializados.
+
+## Correspondencia con objetivos
+
+| Objetivo | Aporte de la administración | Aceptación del resultado consumidor |
 | --- | --- | --- |
-| O1 — puntualidad por aerolínea | Identificadores, medidas de llegada, R y fórmulas. | Tasas conciliadas por aerolínea/período, cobertura y volumen visibles. |
-| O2 — aeropuertos y rutas | Roles de origen/destino, ruta dirigida y reglas de cardinalidad. | Ranking con mínimo documentado y ausencia de doble conteo. |
-| O3 — variación temporal | Cobertura mensual, calendario ISO y conservación de 2020. | Serie completa y comparaciones sobre definiciones equivalentes. |
-| O4 — cancelaciones y desvíos | Estados, población B, motivo y nulabilidad contextual. | Conteos y tasas conciliados, códigos especiales sin traducciones inferidas. |
+| O1 — puntualidad por aerolínea | Identidad, medidas de llegada, R y fórmulas. | Tasas conciliadas por aerolínea/período, con volumen visible. |
+| O2 — aeropuertos y rutas | Roles diferenciados, ruta dirigida y cardinalidad. | Ranking con mínimo documentado y sin doble conteo. |
+| O3 — evolución temporal | 132 meses, calendario ISO y conservación de 2020. | Series con población equivalente y contexto temporal. |
+| O4 — cancelaciones/desvíos | B, estados, códigos y faltantes contextuales. | Conteos y tasas conciliados; estado compuesto separado. |
 
-Los objetivos cuentan con una especificación documental y soporte de variables. Su respuesta estadística definitiva requiere el análisis sobre la versión común y su publicación; el diagnóstico de calidad no sustituye esas conclusiones.
+## Riesgos y cierre
 
-## Límites y riesgos materiales
+La identidad de las ocho filas coincidentes y de la clave incompleta no se presume resuelta: su exclusión de B/R sí está definida. El estado compuesto se conserva sin declararlo físicamente imposible. Los nulos de llegada no son puntualidad y las anticipaciones no son duraciones negativas.
 
-El diagnóstico propio no cubre 64 meses del histórico. La cobertura desigual modifica la composición temporal y limita las extrapolaciones. La identidad incompleta y las claves coincidentes requieren resolución antes de certificar sus poblaciones. Los faltantes operacionales no pueden convertirse en puntualidad ni las anticipaciones en errores.
+La normalización UTC y la meteorología necesitan fuentes y cruces verificables. La lista predictiva, su horizonte y la evaluación reproducible permanecen a cargo de sus productores. La calidad de datos no acredita por sí sola la exactitud de un modelo ni el cumplimiento del dashboard.
 
-Los horarios locales no son instantes UTC y las causas atribuidas al clima no equivalen a observaciones meteorológicas. Los códigos D y 9 requieren interpretación histórica respaldada. Los cruces con catálogos pueden introducir pérdida o multiplicación de filas si no se verifica su vigencia.
-
-La evaluación predictiva depende de una lista exacta de variables, horizonte, particiones, preprocesamiento y resultados reproducibles. No se certifica la selección de un modelo con métricas comunicadas sin sus artefactos. La evaluación del dashboard requiere consultas y casos de prueba sobre la misma versión.
-
-## Criterio de cierre
-
-La documentación del rol y su evidencia local quedan entregadas. La aceptación integral permanece condicionada a la auditoría global, las conciliaciones del curado, el diseño e implementación dimensional, la homologación del EDA y las evaluaciones de BI y modelos. El [registro de dependencias](15_pendientes_dependencias.md) identifica responsables y evidencia de cierre.
-
-Las siguientes versiones incorporarán resultados acreditados y sus efectos sobre las definiciones. Cada cambio conservará fecha, motivo, responsable, alcance y versión. No se atribuye al producto una mejora operacional medida ni una aceptación técnica de componentes cuya ejecución todavía no está documentada.
+La administración entrega su documentación y diagnóstico completo. La aceptación integrada requiere controles complementarios globales, curado, persistencia y conciliación de consumidores. El [registro de dependencias](15_pendientes_dependencias.md) identifica únicamente esos componentes efectivos. Los cambios posteriores conservarán versión, responsable, evidencia e impacto.

@@ -1,6 +1,6 @@
 # Business Understanding
 
-**Grupo:** 3. **Período:** enero de 2011–diciembre de 2021. **Versión documental:** 1.0.
+**Grupo:** 3. **Período:** enero de 2011–diciembre de 2021. **Versión documental:** 1.1.
 
 ## Problema y decisión que se apoya
 
@@ -36,7 +36,7 @@ La referencia de comparación es la misma población, definición y período, de
 | Calidad | No hay pérdidas o multiplicaciones de filas sin explicación y cada incumplimiento tiene tratamiento o limitación documentada. |
 | Comunicación | Las tasas muestran población, volumen y período; las cifras desconocidas no se representan como cero. |
 
-El diagnóstico propio respalda 68 meses y 34.128.132 registros. La aceptación del conjunto completo y de los indicadores publicados requiere la evidencia final de integración y consumo. Los modelos predictivos necesitan una referencia simple y criterios de evaluación establecidos antes de seleccionar el resultado definitivo; no se fija una meta para acomodarla a una métrica ya conocida.
+Los programas del Data Administrator cuentan con una ejecución externa sobre 132 meses y 66.794.677 registros. La cobertura y Q01–Q15 globales quedan documentados; la aceptación del curado y de los indicadores publicados requiere la evidencia de integración y consumo. Los modelos predictivos necesitan una referencia simple y criterios de evaluación establecidos antes de seleccionar el resultado definitivo; no se fija una meta para acomodarla a una métrica ya conocida.
 
 ## Situación, recursos y restricciones
 
@@ -50,9 +50,9 @@ Las restricciones principales son el volumen de datos, la heterogeneidad de apli
 
 | Hito | Responsable principal | Estado y evidencia |
 | --- | --- | --- |
-| Inventario, diccionario y diagnóstico propio | Data Administrator | Ejecutado sobre 68 meses; resultados y validaciones históricas adjuntos. |
+| Inventario, diccionario y diagnóstico propio | Data Administrator | Ejecutado sobre 132 meses en entorno externo; resultados y logs adjuntos. |
 | Contrato documental y gobierno | Data Administrator | Entregado en esta versión; las modificaciones posteriores conservarán historial. |
-| Integración, curado y controles de los 132 meses | Data Engineering, con revisión del Data Administrator | Pendiente de ejecución completa, reconciliación y artefactos finales. |
+| Integración, curado y controles de los 132 meses | Data Engineering, con revisión del Data Administrator | Q01–Q15 completos incorporados; curado, controles complementarios, reconciliación y artefactos finales pendientes. |
 | Modelo dimensional y dashboard | BI Analyst y Data Engineering | Pendiente del diseño, catálogos y resultados de aceptación. |
 | EDA y análisis predictivo sobre la base común | Data Analysts | Pendiente de homologación de poblaciones, variables y evidencia reproducible. |
 | Informe CRISP-DM integrado y presentación | Equipo; integración documental del Data Administrator | Estructura disponible; cierre condicionado a los resultados anteriores. |

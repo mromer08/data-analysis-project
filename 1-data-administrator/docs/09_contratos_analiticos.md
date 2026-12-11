@@ -12,7 +12,7 @@ El [mapeo](../metadatos/mapeo_descriptivo.csv) contiene los 50 campos de consumo
 
 El análisis de volumen, cancelaciones y desvíos utiliza B; el de puntualidad de llegada utiliza R. Las distribuciones declaran su población y tratamiento de faltantes. La comparación temporal conserva todo 2011–2021, separa 2011–2019 de 2020–2021 cuando sea pertinente y muestra la cobertura y el tamaño de cada grupo. Las causas atribuidas no se interpretan como evidencia causal de observaciones meteorológicas.
 
-Los resultados de consumo deben aportar conteos mensuales, numeradores, denominadores y excluidos, además de ejemplos verificables. Medias con signo, medias no negativas y severidad entre retrasados se identifican por separado. La sensibilidad a extremos puede presentarse como análisis complementario sin modificar por defecto la población principal. La homologación de las conclusiones del EDA requiere el notebook y sus resultados sobre la misma versión común; no se considera realizada en este paquete.
+Los resultados de consumo deben aportar conteos mensuales, numeradores, denominadores y excluidos, además de ejemplos verificables. Medias con signo, medias no negativas y severidad entre retrasados se identifican por separado. La sensibilidad a extremos puede presentarse como análisis complementario sin modificar por defecto la población principal. La suma de causas exige las cinco medidas válidas, pertenencia a R retrasada y diferencia máxima de 0,5 minutos respecto a ArrDelayMinutes; las condiciones completas se fijan en el contrato común. La homologación de las conclusiones del EDA requiere el notebook y sus resultados sobre la misma versión común; no se considera realizada en este paquete.
 
 ## Análisis predictivo
 

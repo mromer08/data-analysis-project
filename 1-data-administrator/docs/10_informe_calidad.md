@@ -1,71 +1,81 @@
 # Informe de calidad de datos
 
-## Cobertura y evidencia
+**Versión documental:** 1.1. **Diagnóstico:** 1.0.0. **Fecha de evaluación:** 10 de diciembre de 2026, America/Guatemala.
 
-La evaluación ampliada comprende **68 archivos, 34.128.132 registros y 15.381.006.985 bytes de fuente**, con 109 campos documentados y una columna física adicional sin nombre. Todos los registros tienen estructura válida. Se encuentran cubiertos 2011–2015 completos, enero, febrero y diciembre de 2016, y diciembre de 2017–2021. Los 64 meses restantes no pertenecen al diagnóstico propio adjunto.
+## Alcance acreditado
 
-El [resumen](../resultados/diagnostico_68_meses/resumen.json), la [cobertura mensual](../resultados/diagnostico_68_meses/cobertura_mensual.csv), los [esquemas](../resultados/diagnostico_68_meses/esquemas.json) y los [perfiles por archivo](../resultados/diagnostico_68_meses/perfil_por_archivo.csv) delimitan el alcance. No se aplicaron correcciones ni exclusiones sobre los originales.
+La ejecución externa de los programas del Data Administrator comprende **132 archivos, 66.794.677 registros, 30.096.328.380 bytes y 109 campos documentados**. Todos los registros tienen estructura válida. Los 132 meses de enero de 2011 a diciembre de 2021 están presentes; no hay períodos ausentes ni fuera del alcance.
 
-La fecha observada utiliza `AAAA-MM-DD`, frente a la descripción `yyyymmdd` del README. El diccionario distingue representación observada y definición de fuente; las horas y los códigos conservan ceros iniciales. La columna física adicional permanece vacía en los 68 archivos.
+La evaluación no modificó fuentes ni aplicó limpieza. El [resumen](../resultados/diagnostico_132_meses/resumen.json), el [inventario](../resultados/diagnostico_132_meses/inventario_archivos.csv), los [esquemas](../resultados/diagnostico_132_meses/esquemas.json) y la [cobertura](../resultados/diagnostico_132_meses/cobertura_mensual.csv) delimitan los datos medidos. La presencia de todos los meses acredita cobertura del extracto recibido, sin afirmar exhaustividad respecto a todas las operaciones del país.
 
-## Resultados de Q01–Q15
+## Q01–Q15
 
 | Control | Evaluaciones | Incumplimientos |
 | --- | ---: | ---: |
-| Q01 — estructura | 34.128.132 | 0 |
-| Q02 — calendario | 34.128.132 | 0 |
-| Q03 — período del archivo | 34.128.132 | 0 |
-| Q04 — dominios de indicadores | 135.396.529 | 0 |
-| Q05 — horarios | 202.844.905 | 0 |
-| Q06 — coherencia de salida | 33.580.853 | 0 |
-| Q07 — coherencia de llegada | 33.479.969 | 0 |
-| Q08 — contexto de desvíos | 79.443 | 0 |
-| Q09 — motivo de cancelación | 568.720 | 0 |
-| Q10 — completitud de clave | 34.128.132 | 1 |
-| Q11 — columna sin nombre | 34.128.132 | 0 |
-| Q12 — llegada de regulares | 33.479.969 | 0 |
-| Q13 — dominios numéricos | 1.050.858.770 | 0 |
-| Q14 — medidas no negativas | 302.193.409 | 2 |
-| Q15 — presencia de estados | 34.128.132 | 0 |
+| Q01 | 66.794.677 | 0 |
+| Q02 | 66.794.677 | 0 |
+| Q03 | 66.794.677 | 0 |
+| Q04 | 264.630.844 | 0 |
+| Q05 | 396.300.575 | 0 |
+| Q06 | 65.538.985 | 0 |
+| Q07 | 65.347.026 | 0 |
+| Q08 | 155.479 | 0 |
+| Q09 | 1.291.832 | 0 |
+| Q10 | 66.794.677 | 1 |
+| Q11 | 66.794.677 | 0 |
+| Q12 | 65.347.379 | 353 |
+| Q13 | 2.051.501.335 | 0 |
+| Q14 | 586.961.584 | 17 |
+| Q15 | 66.794.677 | 0 |
 
-Las evaluaciones pueden corresponder a celdas, ternas o filas según el control; no representan un denominador común sumable. El [detalle de controles](../resultados/diagnostico_68_meses/controles_calidad.csv) conserva aplicabilidad, severidad y ejemplos. Q14 detecta negativos; los ceros requieren una comprobación complementaria según la medida.
+Las evaluaciones corresponden a filas, celdas o ternas según el control; no se suman como un denominador común. El [detalle](../resultados/diagnostico_132_meses/controles_calidad.csv) conserva las severidades históricas. La clasificación funcional y su acción se establecen en [RD01–RD14](07_calidad_depuracion.md).
 
-## Estados, ausencias e identificación
+## Estados y ausencias
 
-| Contexto registrado | Filas |
+| Contexto | Registros |
 | --- | ---: |
-| Regular | 33.479.969 |
-| Cancelado | 568.720 |
-| Desviado | 79.443 |
+| Regular 0/0 | 65.347.379 |
+| Cancelado 1/0 | 1.291.819 |
+| Desviado 0/1 | 155.466 |
+| Cancelado y desviado 1/1 | 13 |
 
-No se observaron estados contradictorios ni indeterminados en esta cobertura. Las [ausencias por contexto](../resultados/diagnostico_68_meses/ausencias_por_contexto.csv) separan falta estructural de información y ausencia susceptible de revisión. El contexto regular no constituye automáticamente la población R del contrato de consumo.
+No se registraron estados indeterminados. Q08 y Q09 incluyen respectivamente a todos los indicadores Diverted=1 y Cancelled=1, por lo que incluyen también los 13 registros compuestos. No se interpreta esa diferencia como doble conteo del inventario.
 
-La clave candidata utiliza fecha, aerolínea reportante, número de vuelo, aeropuertos de origen/destino y hora programada de salida. Se registraron 34.128.131 filas con clave completa y el mismo número de claves completas distintas. No se detectaron grupos de [duplicados exactos](../resultados/diagnostico_68_meses/duplicados_exactos.csv) ni [colisiones de clave completa](../resultados/diagnostico_68_meses/colisiones_clave.csv).
+Q12 localizó 353 regulares sin ArrDelay. Estos registros no se clasifican como puntuales ni pertenecen a R sin las tres medidas coherentes. Las [ausencias por contexto](../resultados/diagnostico_132_meses/ausencias_por_contexto.csv) permiten distinguir aplicación y completitud. La pertenencia final a B/R requiere las banderas del curado y conciliación de motivos.
 
-## Incidencias localizadas
+## Duplicados e identificación
 
-| Referencia histórica | Hallazgo | Impacto y tratamiento documental |
-| --- | --- | --- |
-| F022, ordinal 326398; 2012-07-12; WN 935 | CRSDepTime ausente; ArrDelay 612 y DepDelay 548. | Identidad de negocio incompleta. Se preserva la fila y su referencia; la conciliación de identidad y pertenencia a B/R permanecen pendientes. |
-| F068, ordinal 401216; 2021-12-27; YX 4865 | CRSElapsedTime = -56; operación desviada. | Duración programada no utilizable sin resolución; no justifica borrar todos los atributos de la operación. |
-| F068, ordinal 415569; 2021-12-07; YX 5729 | DivActualElapsedTime = -95; operación desviada. | Revisión de la medida de desvío; se preserva el original y se registra su efecto por uso. |
+No se detectaron duplicados exactos en el diagnóstico global. Se registraron 66.794.676 claves completas y 66.794.672 combinaciones completas distintas: cuatro grupos, ocho filas de contenido diferente.
 
-Las referencias se interpretan con el [inventario](../resultados/diagnostico_68_meses/inventario_archivos.csv) de la misma ejecución. El [detalle de identidad](../resultados/diagnostico_68_meses/incidencias_clave_incompleta.csv) y las [medidas negativas](../resultados/diagnostico_68_meses/incidencias_medidas_negativas.csv) conservan los casos. La exclusión de una medida confirmada inválida no equivale a un rechazo técnico de toda la fila.
+| Clave coincidente | Referencias en inventario completo |
+| --- | --- |
+| 2017-05-21, F9 170, 11292–14100, 1855 | F080:57164 y F080:57178 |
+| 2017-07-05, AS 608, 14747–12889, 2150 | F082:2513 y F082:2514 |
+| 2017-11-16, OO 4529, 13487–11337, 1945 | F075:277107 y F075:277108 |
+| 2018-06-21, YX 3624, 11292–15919, 2007 | F093:310191 y F093:310192 |
 
-## Comparación con la evaluación inicial
+Los grupos se conservan y sus ocho filas quedan fuera de B/R hasta conciliar identidad. No se elimina una fila por orden de aparición ni se considera que una huella distinta pruebe un vuelo distinto. El [CSV de claves](../resultados/diagnostico_132_meses/colisiones_clave.csv) y el [contraste externo](../metadatos/verificacion_132_meses/05_contraste_68_vs_132_y_validaciones.json) respaldan los grupos.
 
-El diagnóstico inicial contiene once diciembres y 5.529.259 filas. La ampliación mantiene sin cambios los once archivos comunes según su [comparación](../resultados/diagnostico_68_meses/comparacion_archivos_comunes.csv). La media de ArrDelay con signo pasó de 5,539523 a 4,972337 minutos y la de DepDelay de 10,763318 a 9,272103; son estadísticas de perfilado con su propia disponibilidad, no KPIs calculados sobre B/R. Los máximos observados de llegada y salida permanecieron en 3.069 y 3.072 minutos.
+La única clave incompleta corresponde a F022:326398, 2012-07-12, WN 935, CRSDepTime ausente. Se conserva y queda fuera de B/R con motivo específico, sin reconstruir la hora. Su [evidencia](../resultados/diagnostico_132_meses/incidencias_clave_incompleta.csv) contiene referencia estable y huella.
 
-La estabilidad de algunos extremos no implica estabilidad de tasas ni representatividad del período completo. La nueva cobertura modifica el peso de años y meses. Los [perfiles comparados](../resultados/diagnostico_68_meses/comparacion_perfil_columnas.csv) y la [comparación de cobertura](../resultados/diagnostico_68_meses/comparacion_cobertura_anual.csv) permiten revisar esas diferencias sin reinterpretar los perfiles como resultados poblacionales finales.
+## Duraciones, extremos y campos especiales
 
-## Referencia técnica del histórico completo
+Q14 localizó **8 CRSElapsedTime negativos y 9 DivActualElapsedTime negativos**. Los mínimos son -292 y -978 minutos respectivamente. Los [17 casos](../resultados/diagnostico_132_meses/incidencias_medidas_negativas.csv) tienen tratamiento definitivo: original preservado, medida analítica NULL y exclusión de cálculos que la requieren. No se excluye toda la operación por un único campo.
 
-La información técnica de ingeniería refiere 132 archivos y 66.794.677 filas, con cuatro grupos de claves coincidentes que contienen ocho filas distintas: mayo de 2017, ordinales 57164/57178; julio de 2017, 2513/2514; noviembre de 2017, 277107/277108; junio de 2018, 310191/310192. Estas filas se conservan; su identidad y elegibilidad no se resuelven mediante eliminación automática por clave.
+Los máximos de DepDelay y ArrDelay aumentaron de 3.072/3.069 en la evaluación de 68 meses a **3.890/3.864 minutos**. Los mínimos permanecieron en -251/-411. Las medianas pasaron de -1/-4 a -2/-5. Los extremos se conservan con advertencias; los negativos de estas demoras son anticipaciones válidas.
 
-También se refieren 13 estados contradictorios, 353 regulares sin ArrDelay, 640 no cancelados sin DepDelay, 870 demoras de llegada y 870 de salida mayores de 1.440 minutos, y 319 señales de velocidad superior a 700 mph. Los dos conteos de demora no se suman como si fueran conjuntos disjuntos. Se señalan además 237.189 códigos de cancelación D en 2020, 8.761 valores DivAirportLandings=9 y 16 campos Div4/Div5 vacíos.
+La columna física adicional y las 16 columnas Div4/Div5 carecen de valores en todo el histórico. Se excluyen de consumo, manteniendo conservación y registro. Los campos Div3 contienen información y no se retiran por un porcentaje redondeado de ausencia.
 
-Estas cifras constituyen antecedentes técnicos del histórico, distintos de la evidencia propia de 68 meses. Sus resultados globales, huellas y ejemplos detallados requieren incorporación antes de certificar el conjunto completo. Los significados de códigos especiales requieren un catálogo con vigencia histórica verificable.
+Se registran 238.705 códigos D y 8.761 valores DivAirportLandings=9. Sus significados oficiales y el contexto de 2020 se documentan en [códigos y referencias](17_codigos_y_referencias.md). Estos datos no constituyen errores por su frecuencia.
 
-## Dictamen
+## Comparación y verificación externa
 
-La cobertura evaluada permite documentar estructura, dominios, ausencias e incidencias con trazabilidad. No acredita un dataset curado listo para todos los consumidores ni la aceptación de los 132 meses. El cierre requiere los resultados globales Q01–Q15 y C01–C12, la resolución de identidad, las reglas efectivamente aplicadas y la conciliación de sus efectos sobre filas, medidas y poblaciones.
+El [contraste recibido](../metadatos/verificacion_132_meses/05_contraste_68_vs_132_y_validaciones.json) registra 68 archivos comunes con hashes, conteos y controles idénticos. La ampliación añade los 64 meses restantes y nuevos hallazgos; no es evidencia de deterioro de los mismos archivos.
+
+Los logs registran cinco pruebas originales satisfactorias y una primera verificación de integridad, fuentes, documentos y linaje completa. La verificación final posterior falló por un enlace desde la revisión de identidad a un informe comparativo no generado. El [log fallido](../metadatos/verificacion_132_meses/04_verificar_entrega_final.log) se conserva. Los textos generados automáticamente contienen además frases genéricas que aluden a meses ausentes o ausencia de colisiones; prevalecen los resultados tabulares y el resumen global. La redacción de GENERAL corrige esas afirmaciones, sin alterar artefactos históricos.
+
+El índice completo de linaje de 2.798.457.775 bytes no está incluido en el paquete reducido. Su hash declarado y su exclusión se conservan en el manifiesto externo. La integridad externa registrada no constituye una nueva verificación local de ese índice omitido.
+
+## Dictamen por etapa
+
+La cobertura y el diagnóstico Q01–Q15 del extracto completo quedan documentados. Las reglas de depuración, elegibilidad, causas y columnas quedan definidas. Permanecen pendientes la evidencia global C01–C12, los conteos de B/R materializados, las conciliaciones de curado/carga y la aceptación de consumidores. La existencia de advertencias o medidas inhabilitadas no invalida todos los usos de RAW; la publicación exige que cada error conocido esté contenido en el uso afectado.

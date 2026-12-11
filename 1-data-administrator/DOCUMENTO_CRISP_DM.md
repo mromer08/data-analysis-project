@@ -1,57 +1,55 @@
 # Administración de datos del proyecto de vuelos BTS
 
-**Grupo 3 · Data Administrator: Manuel · Versión documental 1.0 · 10 de diciembre de 2026.**
+**Grupo 3 · Manuel, Data Administrator · Versión 1.1 · 10 de diciembre de 2026.**
 
 ## Alcance y responsabilidad
 
-El proyecto estudia las operaciones aéreas reportadas a BTS entre enero de 2011 y diciembre de 2021. La administración de datos establece el significado, la procedencia, la calidad y las condiciones de uso de la información. La documentación integra las seis fases de CRISP-DM y diferencia los resultados disponibles de los componentes cuya conclusión requiere productos de ingeniería, análisis o BI.
+La administración de datos establece significado, procedencia, calidad, gobierno y condiciones de consumo para enero de 2011–diciembre de 2021. La documentación integra las seis fases CRISP-DM y distingue evidencia de diagnóstico, definición documental y aplicación efectiva del ETL.
 
-La evidencia propia comprende 68 archivos mensuales, 34.128.132 registros y 109 campos documentados. El inventario técnico del histórico completo refiere 132 archivos y 66.794.677 registros; no constituye una evaluación global ejecutada por el Data Administrator. Los originales permanecieron sin modificaciones y el diagnóstico no aplicó limpieza sobre ellos.
+Los programas del rol cuentan con una ejecución externa sobre **132 meses y 66.794.677 registros**, con 109 campos documentados, estructura válida y cobertura mensual completa del extracto recibido. Se conservan los antecedentes de once y 68 meses. Los originales no se modificaron y el diagnóstico no aplicó limpieza.
 
 ## 1. Business Understanding
 
-La decisión que se apoya es la identificación de diferencias históricas de puntualidad, retrasos e interrupciones operacionales entre aerolíneas, aeropuertos, rutas y períodos. Los usuarios funcionales son equipos de planificación y seguimiento del desempeño operacional. El producto constituye un apoyo analítico académico; no acredita resultados económicos ni mejoras operacionales reales.
+El producto apoya la identificación de diferencias históricas de puntualidad, retrasos e interrupciones entre aerolíneas, aeropuertos, rutas y períodos. Los objetivos O1–O4 cubren puntualidad por aerolínea, concentración de retrasos por aeropuerto/ruta, variaciones temporales y cancelaciones/desvíos.
 
-Los objetivos son comparar puntualidad por aerolínea, localizar concentración de retrasos por aeropuerto y ruta dirigida, caracterizar variaciones temporales y describir cancelaciones y desvíos. La evaluación exige medidas con poblaciones y denominadores explícitos, cobertura visible y resultados reproducibles. El [Business Understanding](docs/01_business_understanding.md) desarrolla problema, requerimientos, criterios de éxito y organización; el [Canvas](docs/02_canvas_data_product.md) relaciona usuarios, valor, entradas, productos y riesgos.
+El [Business Understanding](docs/01_business_understanding.md) y el [Canvas](docs/02_canvas_data_product.md) relacionan problema, usuarios funcionales, preguntas de negocio, requerimientos, medidas y criterios de éxito. Las metas se centran en cobertura, coherencia y trazabilidad del producto; no se atribuye una reducción operacional real a una intervención inexistente.
 
 ## 2. Data Understanding
 
-La fuente principal corresponde a los archivos mensuales de vuelos de BTS y su [README original](data/readme.html). El [inventario de procedencia](docs/03_inventario_procedencia.md) registra alcance y limitaciones; el [diccionario](docs/04_diccionario_datos.md) describe nombres, unidades, contexto y disponibilidad temporal.
+La fuente principal es BTS y su [README original](data/readme.html). El [inventario](docs/03_inventario_procedencia.md) documenta los 132 archivos y los límites de la adquisición; el [diccionario](docs/04_diccionario_datos.md) presenta los 109 campos, unidades, representación y políticas.
 
-Se conservan dos evaluaciones: once diciembres con 5.529.259 registros y una ampliación a 68 meses con 34.128.132. La ampliación confirma una estructura uniforme y conserva sin cambios los once archivos iniciales según la verificación histórica. No representa un muestreo aleatorio ni permite estimar por sí sola indicadores de todo el período.
+Q01–Q15 se ejecutaron sobre todo el histórico recibido. Se observaron una clave incompleta, 353 regulares sin ArrDelay y 17 medidas negativas. No se encontraron duplicados exactos; cuatro claves coincidentes contienen ocho filas diferentes. Existen 13 registros con ambos estados de cancelación y desvío.
 
-El diagnóstico implementa Q01–Q15, perfiles por columna y archivo, cobertura mensual, ausencias por contexto, frecuencias, duplicados exactos e identificación por clave candidata. La evaluación ampliada localizó una identidad incompleta y dos medidas negativas. No detectó duplicados exactos ni colisiones de claves completas en esa cobertura. El [informe de calidad](docs/10_informe_calidad.md) presenta resultados, referencias e impacto.
+El [informe de calidad](docs/10_informe_calidad.md) integra esas cifras y las verificaciones externas. Los 68 archivos comunes conservan hashes, conteos y controles según el contraste recibido. La primera verificación externa fue satisfactoria; la final falló por un enlace documental ausente. Los registros originales se preservan, sin convertir ese fallo en un éxito.
 
 ## 3. Data Preparation
 
-La preparación se rige por la preservación de RAW, el linaje técnico, el tratamiento contextual de ausencias y la separación entre anomalía, rechazo técnico y exclusión de un uso analítico. Las anticipaciones conservan su signo; cancelados y desviados permanecen en los análisis pertinentes; los extremos no se eliminan automáticamente.
+Las [reglas definitivas RD01–RD14](docs/07_calidad_depuracion.md) conservan RAW, interpretan nulos por contexto, admiten anticipaciones, separan copia exacta y coincidencia de clave y restringen solo los usos afectados por medidas no válidas. Las 17 medidas negativas se inhabilitan en su representación analítica sin eliminar toda la fila.
 
-La [selección de columnas](docs/05_seleccion_columnas.md) conserva el esquema completo para validación y establece un mapeo descriptivo de 51 campos. La lista predictiva exacta de 48 campos y el esquema físico de BI requieren sus especificaciones antes de cerrar la unión curada. Las [reglas de depuración](docs/07_calidad_depuracion.md) distinguen decisiones documentales de transformaciones ejecutadas.
+La [selección](docs/05_seleccion_columnas.md) conserva 109 campos en staging y excluye de consumo la columna física sin nombre y 16 columnas Div4/Div5 vacías en todo el histórico. Los campos Div3 con información se conservan.
 
-Se define B como población con identidad conciliada, fecha válida y estados consistentes; R añade operación regular y medidas de llegada completas y coherentes. Las tasas, variables derivadas y exclusiones se especifican en el [contrato común](docs/08_poblaciones_kpis_variables.md). Los resultados históricos adjuntos todavía no materializan B/R.
+El [contrato común](docs/08_poblaciones_kpis_variables.md) define B/R y K01–K11. Las ocho filas de claves coincidentes, la clave incompleta y los estados compuestos quedan fuera de B/R hasta resolver los motivos pertinentes. La población R exige además operación regular y terna de llegada presente y coherente. Los conteos finales requieren materializar las condiciones y sus solapamientos.
 
-La normalización UTC, festivos y meteorología requieren fuentes, vigencias y reglas de integración. Su ausencia no se sustituye por valores supuestos. El dataset curado completo, las conciliaciones y la publicación efectiva permanecen pendientes de los resultados de ingeniería.
+retraso_total utiliza ArrDelayMinutes sobre R. retraso_total_causas solo se calcula en R retrasada con cinco causas válidas y diferencia máxima de 0,5 minutos respecto a la demora de llegada. El calendario conserva fechas nominales/observadas y utiliza observadas para el indicador común. Los códigos D y 9 tienen [significados oficiales documentados](docs/17_codigos_y_referencias.md), incluido el contexto de 2020.
+
+Las definiciones quedan cerradas; las transformaciones efectivamente ejecutadas, los controles complementarios globales y las tablas de calendario/zonas/clima requieren sus propios artefactos.
 
 ## 4. Modeling
 
-El componente dimensional requiere una tabla de hechos con granularidad explícita y dimensiones de calendario, aerolínea y aeropuertos diferenciados por origen y destino. La administración de datos aporta identidad, diccionario, reglas y criterios de cardinalidad; el diseño físico, los catálogos oficiales y su implementación SQL corresponden a BI e ingeniería.
+La administración aporta identidad, diccionario, reglas de cardinalidad y contratos. El modelo dimensional requiere diseño físico de BI, catálogos y ejecución SQL de ingeniería; su existencia no se deduce de una especificación.
 
-Para la clasificación de retrasos, la etiqueta positiva representa una llegada evaluable con demora de al menos 15 minutos. Las variables posteriores a la salida no son predictores admisibles para un horizonte anterior a ella. El [contrato analítico](docs/09_contratos_analiticos.md) separa etiqueta, predictores, validación y procedencia, y exige ajuste del preprocesamiento exclusivamente con entrenamiento.
-
-La reproducción y comparación de los modelos requieren código, selección exacta, particiones, configuración y resultados del analista predictivo. Esta entrega no presenta entrenamientos ni métricas de modelos como resultados propios verificados.
+El [contrato analítico](docs/09_contratos_analiticos.md) separa predictores disponibles antes de salida, etiqueta ArrDel15, validación y procedencia. Las transformaciones aprendidas utilizan solo entrenamiento. La lista exacta de 48 campos, la antelación de predicción y los artefactos de tres modelos requieren al analista predictivo; no se inventan variables ni métricas verificadas.
 
 ## 5. Evaluation
 
-La evaluación del rol se apoya en la estructura documentada, la localización de incidencias, la preservación de fuentes y la integridad registrada en las validaciones históricas. Los quince controles tienen resultados disponibles para 68 meses; la ausencia de fallos en un control se interpreta dentro de su población aplicable.
+La cobertura y el diagnóstico completo están documentados. La aceptación de una salida exige conteos reconciliados, ausencia de multiplicaciones no explicadas y de errores conocidos sin tratamiento en el uso publicado, además de coherencia entre reglas y ejecución.
 
-La aceptación del producto completo requiere Q01–Q15 y controles complementarios sobre 132 meses, conciliación de las capas, verificación de KPIs con SQL y evaluación reproducible de modelos. El [informe de evaluación](docs/12_informe_evaluacion.md) distingue cumplimiento documental, evidencia disponible y límites de aceptación.
+El [informe de evaluación](docs/12_informe_evaluacion.md) distingue el cierre documental y diagnóstico de la aceptación del curado, SQL, dashboard y modelos. Las tasas se comparan con las mismas poblaciones, filtros y denominadores; los perfiles históricos no se reinterpretan como KPIs de B/R materializadas.
 
 ## 6. Deployment
 
-El paquete incluye documentación, programas originales, pruebas y resultados existentes. El [manual técnico](docs/13_manual_tecnico.md) permite preparar ejecuciones posteriores sin sobrescribir la evidencia. El [gobierno de datos](docs/06_gobierno_datos.md) establece responsabilidades, versionado, conservación, control de cambios y criterios de acceso.
+El paquete conserva programas, pruebas, README y resultados existentes de tres evaluaciones. El [manual técnico](docs/13_manual_tecnico.md) documenta reproducción posterior; el [gobierno](docs/06_gobierno_datos.md) fija responsabilidades, versiones, acceso y mantenimiento.
 
-El despliegue integrado requiere la carga real de base de datos, permisos efectivos, dashboard y documentación de operación de sus responsables. La incorporación de sus artefactos permitirá cerrar la aceptación global y producir el documento conjunto en PDF y la presentación. La [matriz de entregables](docs/14_matriz_entregables.md) y el [registro de dependencias](docs/15_pendientes_dependencias.md) conservan el estado verificable de cada componente.
+Los resultados y logs externos se incorporaron sin nuevos diagnósticos, pruebas, cargas ni entrenamientos. Los índices completos de linaje y los originales no se duplican; los manifiestos mantienen su alcance histórico. La publicación efectiva requiere resultados de ingeniería, BI y análisis.
 
-## Evidencia de la versión
-
-Los [resultados ampliados](resultados/diagnostico_68_meses/resumen.json), sus [manifiestos](resultados/diagnostico_68_meses/manifiesto_ejecucion.json) y la [validación histórica](metadatos/validacion_historica_68_meses.json) respaldan el alcance medido. La consolidación documental no añade diagnósticos, pruebas, cargas ni entrenamientos. Las fechas UTC de los artefactos se conservan; su fecha local corresponde al 10 de diciembre de 2026 en America/Guatemala.
+La [matriz de entregables](docs/14_matriz_entregables.md), el [registro de definiciones comunes](docs/18_registro_definiciones_comunes.md) y las [dependencias](docs/15_pendientes_dependencias.md) permiten incorporar los productos restantes al informe conjunto y a la presentación sin mantener como pendientes decisiones ya cerradas.

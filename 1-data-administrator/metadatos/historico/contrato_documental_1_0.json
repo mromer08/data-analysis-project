@@ -1,0 +1,26 @@
+{
+  "version_documental": "1.0",
+  "fecha_local": "2026-12-10",
+  "zona_horaria_documental": "America/Guatemala",
+  "grupo": 3,
+  "rol": "Data Administrator",
+  "responsable": "Manuel",
+  "periodo": {"inicio": "2011-01", "fin": "2021-12", "meses_esperados": 132, "incluye_2020": true},
+  "evidencia_propia": {"meses": 68, "registros": 34128132, "campos_documentados": 109, "diagnostico_version": "1.0.0", "limpieza_aplicada": false},
+  "historico_completo_referido": {"meses": 132, "registros": 66794677, "certificado_por_diagnostico_propio": false},
+  "unidad": "registro reportado con procedencia; la identidad analitica requiere conciliacion",
+  "identidad_tecnica": ["sha256_archivo", "periodo", "ordinal_csv"],
+  "huella_adicional": "sha256_fila",
+  "clave_candidata": ["FlightDate", "Reporting_Airline", "Flight_Number_Reporting_Airline", "OriginAirportID", "DestAirportID", "CRSDepTime"],
+  "poblaciones": {
+    "B": "representacion sin duplicacion exacta contabilizada; identidad conciliada; fecha valida; estados presentes 0/1 no contradictorios",
+    "R": "subconjunto B regular; ArrDelay, ArrDelayMinutes y ArrDel15 presentes y coherentes",
+    "materializadas_en_resultados_adjuntos": false
+  },
+  "etiqueta_predictiva": {"campo": "ArrDel15", "evento": "ArrDelay >= 15", "poblacion": "R", "antelacion_exacta": null},
+  "seleccion": {"staging_campos_con_nombre": 109, "mapeo_descriptivo_campos": 51, "lista_predictiva_exacta": null, "modelo_fisico_BI": null},
+  "reglas": {"controles_implementados": "Q01-Q15", "tratamientos_documentados": "RD01-RD14", "sin_imputacion_general": true, "sin_eliminacion_automatica_por_clave_candidata": true},
+  "unidades": {"demoras_y_duraciones": "minutos", "distancia": "millas", "horas_originales": "HHMM local"},
+  "aceptacion_global": "pendiente de resultados globales, conciliaciones, identidad y productos consumidores",
+  "referencias": {"poblaciones_y_kpis": "../docs/08_poblaciones_kpis_variables.md", "reglas": "../docs/07_calidad_depuracion.md", "dependencias": "../docs/15_pendientes_dependencias.md"}
+}

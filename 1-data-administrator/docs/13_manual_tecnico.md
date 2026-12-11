@@ -2,9 +2,11 @@
 
 ## Contenido y entorno
 
-El paquete conserva los programas originales de diagnóstico y documentación, una prueba unitaria con cinco casos históricos y los resultados de dos evaluaciones previas. El diagnóstico ampliado registró Python 3.13.5. Los programas utilizan la biblioteca estándar, incluidos CSV, gzip, hashlib, SQLite y multiprocessing; no requieren una instalación de pandas para ese diagnóstico.
+El paquete conserva los programas originales de diagnóstico y documentación, una prueba unitaria con cinco casos históricos y los resultados de tres evaluaciones: once, 68 y 132 meses. El diagnóstico de 68 meses registró Python 3.13.5; el completo externo utilizó Python 3.13.2. Los programas utilizan la biblioteca estándar, incluidos CSV, gzip, hashlib, SQLite y multiprocessing; no requieren una instalación de pandas para ese diagnóstico.
 
-La consolidación documental no ejecutó diagnósticos, pruebas ni cargas. Los comandos de esta sección documentan una reproducción posterior por parte del operador y no representan ejecuciones realizadas en esta versión.
+La actualización documental incorporó la ejecución externa ya existente y no ejecutó diagnósticos, pruebas ni cargas. Los comandos de esta sección documentan una reproducción posterior por parte del operador y no representan ejecuciones realizadas en esta versión.
+
+El entorno debe disponer de la zona IANA America/Guatemala. En Windows, la ejecución externa utilizó tzdata 2026.6, PYTHONUTF8=1 y un directorio temporal con espacio suficiente. Se trata de adaptaciones del entorno, no de reglas de depuración. La configuración efectiva de cada reproducción debe acompañar sus metadatos; no se presume una medición completa del pico de memoria, porque el monitor continuo externo no obtuvo muestras.
 
 ## Programas incluidos
 
@@ -69,14 +71,16 @@ La localización de incidencias y de claves vuelve a leer los archivos afectados
 
 ## Pruebas y registros históricos
 
-La prueba incluida puede reproducirse posteriormente con `python3 -B -m unittest discover -s pruebas -v`. Sus cinco casos controlados verifican comportamiento del diagnóstico con datos construidos para ese propósito. La [validación de 68 meses](../metadatos/validacion_historica_68_meses.json) registra cinco pruebas sin fallos e integridad en el entorno original. No se ejecutaron de nuevo al consolidar esta entrega.
+La prueba incluida puede reproducirse posteriormente con `python3 -B -m unittest discover -s pruebas -v`. Sus cinco casos controlados verifican comportamiento del diagnóstico con datos construidos para ese propósito. La [validación de 68 meses](../metadatos/validacion_historica_68_meses.json) registra cinco pruebas sin fallos e integridad en el entorno original. La ejecución externa también registra cinco pruebas satisfactorias y una primera verificación completa; su verificación final falló por un enlace documental ausente, según los logs de metadatos/verificacion_132_meses. No se ejecutaron de nuevo al actualizar esta entrega.
 
 Los manifiestos históricos contienen rutas absolutas y referencias a artefactos omitidos en el paquete reducido. El verificador exige originales, índice de linaje y documentos con sus hashes originales; no debe esperarse una verificación integral satisfactoria apuntándolo directamente a esta carpeta reducida. Las nuevas ejecuciones conservan sus propios originales accesibles y generan sus manifiestos documentales.
 
 ## Operación y mantenimiento
 
-Una nueva evaluación utiliza un directorio nuevo; no sobrescribe las dos evaluaciones archivadas. Su aceptación comprueba estado completado, cobertura, reconciliación, huellas y resultados de controles. Un fallo de ejecución se conserva con su estado y se reinicia en otra salida vacía; la reanudación parcial no se presume implementada.
+Una nueva evaluación utiliza un directorio nuevo; no sobrescribe las tres evaluaciones archivadas. Su aceptación comprueba estado completado, cobertura, reconciliación, huellas y resultados de controles. Un fallo de ejecución se conserva con su estado y se reinicia en otra salida vacía; la reanudación parcial no se presume implementada.
 
 La actualización de contratos o catálogos genera una versión documental y un registro de impacto. Los cambios de fuente, esquema, código o reglas requieren evaluar qué resultados deben recalcularse. Los scripts incluidos realizan diagnóstico y documentación; el pipeline SQL, los contenedores y la carga del modelo dimensional pertenecen a los entregables de ingeniería y no se presentan como implementados por estos programas.
+
+Los generadores históricos se conservan sin cambios. Sus textos genéricos no certifican cobertura ni ausencia de colisiones: la interpretación debe contrastarse con resumen, cobertura y CSV. GENERAL utiliza la redacción revisada de la versión 1.1 y los diccionarios contractuales; no sobrescribe los manifiestos históricos ni presenta el fallo de enlace externo como una verificación final satisfactoria.
 
 La política de monitoreo exige revisar cobertura, estructura, estados, ausencias, identidad y reconciliaciones en cada publicación. Esta política no equivale a una automatización programada, alertas desplegadas o permisos de base de datos ya configurados.

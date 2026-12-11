@@ -1,22 +1,36 @@
 {
   "nombre": "Entrega del Data Administrator - Grupo 3",
-  "version_documental": "1.0",
+  "version_documental": "1.1",
   "fecha_local": "2026-12-10",
   "zona_horaria": "America/Guatemala",
-  "naturaleza": "consolidacion documental con copias de evidencia existente",
+  "naturaleza": "actualización documental e incorporación de diagnóstico externo existente de 132 meses",
   "nuevas_ejecuciones_de_datos": false,
   "nuevas_ejecuciones_de_pruebas": false,
   "nuevos_entrenamientos": false,
   "contenido": {
-    "documentacion_final": ["../README.md", "../DOCUMENTO_CRISP_DM.md", "../docs/"],
+    "documentacion_final": [
+      "../README.md",
+      "../DOCUMENTO_CRISP_DM.md",
+      "../docs/"
+    ],
     "fuente_documental_original": "../data/readme.html",
     "programas_originales": "../scripts/",
     "pruebas_originales": "../pruebas/",
     "evidencia_inicial": "../resultados/diagnostico_11_meses/",
-    "evidencia_ampliada": "../resultados/diagnostico_68_meses/"
+    "evidencia_ampliada": "../resultados/diagnostico_68_meses/",
+    "evidencia_completa": "../resultados/diagnostico_132_meses/",
+    "verificacion_externa": "verificacion_132_meses/"
   },
-  "validaciones_historicas": ["validacion_historica_11_meses.json", "validacion_historica_68_meses.json"],
-  "exclusiones_del_paquete": ["CSV originales de vuelos", "indices completos linaje_registros.csv.gz", "datasets curados no disponibles", "artefactos de modelos y dashboard no disponibles"],
+  "validaciones_historicas": [
+    "validacion_historica_11_meses.json",
+    "validacion_historica_68_meses.json"
+  ],
+  "exclusiones_del_paquete": [
+    "CSV originales de vuelos",
+    "indices completos linaje_registros.csv.gz",
+    "datasets curados no disponibles",
+    "artefactos de modelos y dashboard no disponibles"
+  ],
   "manifiestos_historicos": {
     "conservados_sin_reescritura": true,
     "pueden_referenciar_artefactos_no_incluidos": true,
@@ -24,5 +38,17 @@
     "alcance": "evaluaciones historicas; no certifican la nueva redaccion ni la integridad completa de esta carpeta reducida"
   },
   "estado_cierre": "documentacion del rol entregada; dependencias tecnicas registradas",
-  "pendientes": "../docs/15_pendientes_dependencias.md"
+  "pendientes": "../docs/15_pendientes_dependencias.md",
+  "verificacion_externa": {
+    "primera": "satisfactoria según log",
+    "final": "fallida: enlace documental ausente",
+    "revalidada_localmente": false,
+    "manifiesto_paquete_fuente": "manifiesto_paquete_externo_132_meses.json",
+    "rutas_del_manifiesto_fuente": "relativas al paquete externo; no corresponden a la distribución de GENERAL"
+  },
+  "codigo_modificado": false,
+  "diccionarios_contractuales": [
+    "diccionario_datos_definitivo.csv",
+    "diccionario_variables_derivadas.csv"
+  ]
 }

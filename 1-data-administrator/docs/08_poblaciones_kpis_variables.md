@@ -1,61 +1,105 @@
-# Contrato de poblaciones, indicadores y variables comunes
+# Poblaciones, indicadores y variables comunes
 
-**Versión:** 1.0. **Unidad:** registro de operación reportada con identidad y procedencia documentadas.
+**Versión:** 1.1. **Período:** enero de 2011–diciembre de 2021, sin exclusión de 2020.
 
-## Poblaciones y elegibilidad
+## Definición definitiva de B y R
 
-**B** reúne registros sin duplicación exacta contabilizada, con identidad conciliada, fecha válida y estados 0/1 no contradictorios. Un registro cancelado o desviado puede pertenecer a B. La falta de una medida real de llegada no lo transforma en puntual.
+La unidad analítica es una operación reportada con identidad conciliada y procedencia. La población **B** incluye una representación por contenido exacto verificado, dentro del período, con estructura y FlightDate/calendario válidos, componentes de clave candidata presentes y válidos en sus dominios, y Cancelled/Diverted presentes, numéricos, 0/1 y distintos de 1/1. La clave se compone de FlightDate, Reporting_Airline, Flight_Number_Reporting_Airline, OriginAirportID, DestAirportID y CRSDepTime.
 
-**R** es el subconjunto de B con `Cancelled = 0` y `Diverted = 0`, y con `ArrDelay`, `ArrDelayMinutes` y `ArrDel15` presentes y coherentes. Debe verificarse `ArrDelayMinutes = max(ArrDelay, 0)` y `ArrDel15 = 1` si y solo si `ArrDelay >= 15`.
+Las cuatro claves repetidas y sus ocho filas distintas quedan **fuera de B/R hasta conciliar su identidad**, conservadas con motivo identidad_no_conciliada. La fila con CRSDepTime ausente queda fuera con motivo clave_incompleta. Los 13 registros 1/1 quedan fuera con motivo estado_compuesto. No se impone unicidad global a la clave de negocio ni se confunde identificador técnico con prueba de identidad del vuelo.
 
-La pertenencia de las ocho filas de las cuatro claves repetidas del histórico y de las identidades incompletas debe resolverse con su evidencia. Mientras la identidad permanezca no conciliada, el registro conserva ese estado de revisión y no se certifica su pertenencia definitiva a B/R. El identificador técnico conserva su trazabilidad en todo momento.
+Para futuras copias exactas verificadas se elige un representante determinista por período, nombre de archivo y ordinal, en orden ascendente, dentro de la misma versión; todos los vínculos al origen se preservan. El histórico evaluado contiene cero duplicados exactos.
 
-Las banderas de exclusión no se suman como causas disjuntas: una fila puede incumplir varias condiciones. El conteo de casos afectados utiliza referencias únicas y mantiene el detalle de todos los motivos. Las poblaciones B/R todavía no fueron materializadas en los resultados adjuntos; `regular` en `estados_vuelo.csv` no equivale automáticamente a R.
+La población **R** es el subconjunto de B que satisface todas las condiciones siguientes:
 
-## Diccionario de indicadores
+- Cancelled=0 y Diverted=0.
+- ArrDelay, ArrDelayMinutes y ArrDel15 presentes y numéricos finitos; ArrDel15 pertenece a 0/1.
+- ArrDelayMinutes=max(ArrDelay,0).
+- ArrDel15=1 si y solo si ArrDelay>=15.
 
-Se define `N_B = COUNT(B)`, `N_R = COUNT(R)`, `N_P = COUNT(R con ArrDelay < 15)` y `N_T = COUNT(R con ArrDelay >= 15)`.
+La coherencia de la terna se compara en minutos mediante valores decimales, sin redondear para forzar igualdad. No se exige una duración programada positiva para calcular puntualidad si la llegada es coherente. Los filtros predictivos específicos se aplican después de R y se documentan por separado.
 
-| ID | Indicador | Fórmula | Unidad y población |
+Las banderas elegible_B/elegible_R son booleanas; motivos_exclusion conserva todos los motivos y su versión. La ausencia o incoherencia de una medida de salida afecta ese uso, no automáticamente R. La inclusión en B no implica que todas las medidas de esa fila puedan utilizarse.
+
+Los conteos finales B/R requieren materializar estas reglas y conciliar solapamientos. No se obtienen restando indiscriminadamente los conteos de incidencias: una fila puede acumular motivos. Los 65.347.379 regulares del diagnóstico no son el conteo de R.
+
+## Fórmulas de indicadores
+
+Se define N_B=COUNT(B), N_R=COUNT(R), N_P=COUNT(R con ArrDelay<15) y N_T=COUNT(R con ArrDelay>=15).
+
+| ID | Indicador | Fórmula | Unidad |
 | --- | --- | --- | --- |
-| K01 | Volumen programado evaluable | N_B | Registros de B. |
-| K02 | Llegadas evaluables | N_R | Registros de R. |
-| K03 | Puntualidad de llegada | 100 × N_P / N_R | Porcentaje de R. |
-| K04 | Llegadas retrasadas | 100 × N_T / N_R | Porcentaje de R. |
-| K05 | Cancelaciones | 100 × COUNT(B con Cancelled=1) / N_B | Porcentaje de B. |
-| K06 | Desvíos programados | 100 × COUNT(B con Diverted=1) / N_B | Porcentaje de B. |
-| K07 | Cumplimiento puntual programado | 100 × N_P / N_B | Complemento sobre B; distinto de K03. |
-| K08 | Demora media no negativa | SUM(ArrDelayMinutes en R) / N_R | Minutos por llegada evaluable. |
-| K09 | Diferencia media con signo | SUM(ArrDelay en R) / N_R | Minutos con signo por llegada evaluable. |
-| K10 | Severidad media de retrasados | SUM(ArrDelay en R con ArrDelay>=15) / N_T | Minutos por llegada retrasada. |
-| K11 | Severidad mediana de retrasados | Mediana de ArrDelay en R con ArrDelay>=15 | Minutos; cálculo sobre la población pertinente. |
+| K01 | Volumen programado evaluable | N_B | Operaciones de B. |
+| K02 | Llegadas evaluables | N_R | Operaciones de R. |
+| K03 | Puntualidad de llegada | 100 × N_P / N_R | Porcentaje. |
+| K04 | Llegadas retrasadas | 100 × N_T / N_R | Porcentaje. |
+| K05 | Cancelaciones | 100 × COUNT(B con Cancelled=1) / N_B | Porcentaje. |
+| K06 | Desvíos | 100 × COUNT(B con Diverted=1) / N_B | Porcentaje. |
+| K07 | Cumplimiento puntual programado | 100 × N_P / N_B | Porcentaje complementario. |
+| K08 | Demora media no negativa | SUM(ArrDelayMinutes en R) / N_R | Minutos. |
+| K09 | Diferencia media con signo | SUM(ArrDelay en R) / N_R | Minutos con signo. |
+| K10 | Severidad media de retrasados | SUM(ArrDelay en R con ArrDelay>=15) / N_T | Minutos. |
+| K11 | Severidad mediana de retrasados | MEDIANA(ArrDelay en R con ArrDelay>=15) | Minutos. |
 
-Un denominador cero devuelve NULL. K03 y K04 suman 100 cuando R tiene registros. Las tasas se consolidan mediante suma de numeradores y denominadores, sin promediar porcentajes mensuales. Las medianas se recalculan; no se promedian medianas de grupos.
+Un denominador cero devuelve NULL. Las tasas se agregan sumando numeradores y denominadores; las medianas se recalculan sobre el detalle pertinente. El conteo de operaciones no multiplica origen y destino. Los rankings presentan denominador y mínimo visible; la configuración final por segmento sigue a cargo de BI.
 
-Las salidas muestran fecha, filtros, versión de reglas, denominador, volumen y registros no evaluables. Los roles origen y destino se mantienen diferenciados para no duplicar vuelos. Los rankings utilizan un mínimo visible y adecuado al segmento; el parámetro definitivo permanece pendiente del diseño de BI y no se extrapola un mínimo del histórico a rutas o meses.
+## Definiciones de variables
 
-## Variables derivadas
+| Variable | Tipo | Definición y nulabilidad |
+| --- | --- | --- |
+| estado_vuelo | Texto categórico | regular=0/0; cancelado=1/0; desviado=0/1; contradictorio=1/1; no_determinado si falta estado o su dominio es inválido. La etiqueta contradictorio identifica el estado compuesto del contrato. |
+| elegible_B / elegible_R | Booleano | Condiciones anteriores; no se imputan a partir del contexto regular. |
+| motivos_exclusion | Lista de códigos | Todos los motivos aplicables, sin tratarlos como conjuntos disjuntos. |
+| categoria_retraso | Texto categórico | En R: anticipado si ArrDelay<0; puntual_sin_anticipacion si 0<=ArrDelay<15; retrasado si ArrDelay>=15. Fuera de R: no_evaluable. |
+| severidad_retraso | Texto categórico nullable | En R: leve_15_59 si 15<=ArrDelay<60; moderado_60_179 si 60<=ArrDelay<180; severo_180_mas si ArrDelay>=180. En los demás casos: NULL. |
+| retraso_total | Decimal nullable, minutos | ArrDelayMinutes únicamente en R; NULL fuera. No suma salida y llegada ni suma causas. |
+| indicador_puntualidad | Entero nullable | En R: 1 si ArrDelay<15 y 0 en otro caso; NULL fuera. |
+| retraso_total_causas | Decimal nullable, minutos | Suma de las cinco causas solo cuando se cumplen todas las condiciones de la sección siguiente. |
+| causas_evaluables | Booleano | Resultado de esas condiciones; no se deduce solo de ArrDel15=1. |
+| diferencia_causas_llegada | Decimal nullable, minutos | Suma de las cinco causas menos ArrDelayMinutes, si la fila pertenece a R retrasada y las cinco causas son válidas, antes de aplicar tolerancia. |
+| causa_principal | Texto nullable | Máximo de las cinco causas entre causas_evaluables; un empate se representa como multiple. Fuera de esa población: NULL. |
+| semana_iso / anio_iso | Entero | Semana ISO 1–53 y año ISO de FlightDate, conservados juntos. |
+| trimestre | Entero | 1+FLOOR((mes(FlightDate)-1)/3), contrastado con Quarter. |
+| es_fin_de_semana | Booleano | Día ISO de FlightDate igual a 6 o 7. |
+| ruta_dirigida | Texto o par de IDs | Par ordenado OriginAirportID–DestAirportID; el sentido inverso es otra ruta. |
+| clave_duplicada | Booleano | Clave candidata completa repetida con contenido distinto; los cuatro grupos actuales permanecen excluidos de B/R. |
+| sin_dato_llegada | Booleano | Estado regular y al menos una medida de la terna de llegada ausente. La incoherencia con datos presentes tiene bandera separada. |
+| velocidad_implicita | Decimal nullable, mph | 60 × Distance / AirTime solo con ambas medidas finitas y estrictamente positivas; en otro caso NULL. Más de 700 mph genera advertencia. |
+| indicador_retorno_aereo_cancelado | Booleano nullable | TRUE si DivAirportLandings=9; FALSE para un código ordinario válido; NULL si falta o no pertenece al dominio documentado. |
+| conteo_aterrizajes_desvio | Entero nullable | DivAirportLandings si es un entero entre 0 y 5; NULL para 9, ausencias o valores inválidos. |
+| es_festivo_nominal / es_festivo_observado | Booleano nullable | Coincidencia de FlightDate con cada modalidad del calendario federal definido abajo. |
+| es_dia_festivo / es_feriado_us | Booleano nullable | Alias del indicador observado; no es la unión implícita de ambos calendarios. |
 
-| Variable | Definición |
-| --- | --- |
-| estado_vuelo | regular: 0/0; cancelado: 1/0; desviado: 0/1; contradictorio: 1/1; no_determinado: ausencias o dominio inválido en Cancelled/Diverted. |
-| categoria_retraso | En R: anticipado si ArrDelay<0; puntual_sin_anticipacion si 0<=ArrDelay<15; retrasado si ArrDelay>=15. Fuera de R: no_evaluable. |
-| severidad_retraso | Entre retrasados: 15<=ArrDelay<60; 60<=ArrDelay<180; ArrDelay>=180. No se confunde con la etiqueta binaria ni con una regla de exclusión. |
-| retraso_total | ArrDelayMinutes sobre R; demora final no negativa de llegada. Fuera de R: NULL. No suma salida y llegada. |
-| retraso_total_causas | Suma de causas únicamente donde existe información suficiente y comparable. No equivale automáticamente a retraso_total. |
-| indicador_puntualidad | En R: 1 si ArrDelay<15 y 0 si ArrDelay>=15. Fuera de R: NULL. Las anticipaciones tienen valor 1. |
-| semana_iso / anio_iso | Semana y año ISO derivados de FlightDate y conservados conjuntamente. |
-| trimestre | Trimestre calendario derivado de FlightDate, contrastado con Quarter. |
-| es_fin_de_semana | Indicador derivado del calendario de FlightDate; sábado y domingo. |
-| es_dia_festivo | Calendario federal histórico con fecha nominal y observada diferenciadas como diseño documental. Su materialización queda pendiente de catálogo, cobertura y validación de reglas temporales. Sin catálogo válido no se asigna falso por defecto. |
-| elegible_B / elegible_R | Resultado de las condiciones de cada población, acompañado de motivos de exclusión o revisión. |
+Las variables de calidad y los indicadores derivados de resultados del vuelo no se utilizan como predictores anteriores a la salida. Las definiciones anteriores quedan documentadas; no se presentan como columnas ya calculadas en los perfiles históricos.
 
-Los horarios programados y reales se conservan con su valor de origen. La transformación de 2400 requiere desplazamiento de día cuando corresponda. La reconstrucción UTC depende de fecha, aeropuerto, zona IANA, horario estacional y resolución de ambigüedades de llegada.
+## Condiciones exactas de retraso_total_causas
 
-## Causas y comparación temporal
+Se define S=CarrierDelay+WeatherDelay+NASDelay+SecurityDelay+LateAircraftDelay. La suma es evaluable únicamente si:
 
-La cuota de una causa se calcula sobre la suma de minutos atribuidos a causas en una población con información suficiente. No se sustituye ese denominador por la demora total sin una definición diferenciada. Un faltante de causa no se convierte automáticamente en cero.
+1. La fila pertenece a R y ArrDelay>=15, con ArrDel15=1.
+2. Las cinco causas están presentes, son numéricas finitas y no negativas.
+3. ABS(S-ArrDelayMinutes)<=0,5 minutos, tolerancia operativa coherente con el control complementario C09.
 
-La base general conserva 2011–2021. La comparación 2011–2019 frente a 2020–2021 mantiene visibles volumen y cobertura. La cifra de puntualidad comunicada por un análisis particular no se adopta como K03 hasta conciliar su fórmula y población con este contrato.
+Cuando se cumplen todas las condiciones, causas_evaluables=TRUE y retraso_total_causas=S, conservando la diferencia observada; no se fuerza S a igualar ArrDelayMinutes. Cuando alguna falla, causas_evaluables=FALSE y retraso_total_causas=NULL. Un cero explícito es válido; una causa ausente nunca se completa con cero. No se calcula una suma parcial con COALESCE ni se presenta cero fuera de la población aplicable.
 
-La materialización de variables, el recálculo de KPIs y la aceptación del dashboard se incorporarán con sus SQL, conteos y resultados. Los perfiles numéricos históricos adjuntos no se reinterpretan retroactivamente como resultados de B/R.
+La tolerancia no autoriza una corrección de los originales ni sustituye la coherencia exacta de la terna de R. Una discrepancia de causas restringe el análisis de causas, sin excluir por sí sola la llegada de R. Las cuotas de causa se calculan sobre SUM(retraso_total_causas) de la misma población causas_evaluables; un denominador cero devuelve NULL.
+
+La exigencia de atribución de causas para llegadas demoradas y su relación con los minutos de llegada tienen respaldo en la [directiva histórica BTS n.º 26](https://www.bts.gov/topics/airlines-and-airports/number-26-technical-directive-time-reporting-effective-jan-1-2017), sección IX. La tolerancia de 0,5 es una decisión operativa del contrato; no se atribuye a BTS.
+
+## Calendario definitivo de festivos
+
+Se conservan **ambas fechas**, nominal y observada, en una tabla de eventos con nombre, año nominal, fecha_nominal, fecha_observada, fuente y versión. El indicador común es_dia_festivo utiliza la **fecha observada**; es_festivo_nominal permite el contraste. Si ambas fechas coinciden, no se duplica el vuelo al unir el calendario. Los nombres de eventos se agregan antes de una unión uno-a-uno por fecha.
+
+El alcance comprende los festivos federales nacionales de Estados Unidos, con Juneteenth incorporado desde 2021. Quedan fuera festividades estatales/locales, cierres extraordinarios y la toma de posesión de ámbito territorial limitado. La regla federal ordinaria de observancia es viernes anterior cuando la fecha fija cae en sábado y lunes siguiente cuando cae en domingo. La referencia es [OPM](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
+
+La unión utiliza FlightDate, sin reconstruir la fecha de llegada ni aplicar UTC. La cobertura debe considerar años nominales adyacentes: el 31/12/2021 corresponde a la observancia del Año Nuevo de 2022. Juneteenth 2021 conserva 19/06 como nominal y 18/06 como observada. Las [reglas tabulares](../metadatos/reglas_calendario_festivos.csv) fijan los eventos incluidos.
+
+El indicador expresa pertenencia a ese calendario, sin implicar cierre de aeropuertos ni demostrar un efecto causal sobre las demoras. El uso predictivo requiere que el evento fuera conocido en el instante de predicción.
+
+Sin una tabla materializada y validada para la fecha, los indicadores son NULL; con cobertura validada y sin coincidencia son FALSE. La selección del calendario y sus definiciones quedan cerradas; su materialización y unión en el ETL requieren evidencia de implementación.
+
+## Horarios y comparación temporal
+
+Los HHMM originales se preservan. Una fecha/hora con 2400 se desplaza al día siguiente cuando el campo cuenta con fecha contextual suficiente. La normalización UTC exige aeropuerto, zona IANA vigente, fecha y reglas DST, además de resolver la llegada nocturna. Esa infraestructura no se presupone implementada.
+
+Las comparaciones 2011–2019 y 2020–2021 conservan población, volumen y reglas. Las medias de los perfiles son evidencia descriptiva de los valores disponibles, no resultados recalculados de B/R.

@@ -1,0 +1,6 @@
+campo,codigo,etiqueta,tratamiento,referencia_documental
+CancellationCode,A,aerolinea,conservar_codigo,../docs/17_codigos_y_referencias.md
+CancellationCode,B,clima,conservar_codigo,../docs/17_codigos_y_referencias.md
+CancellationCode,C,sistema_nacional_espacio_aereo,conservar_codigo,../docs/17_codigos_y_referencias.md
+CancellationCode,D,seguridad,contextualizar_2020_sin_reclasificacion_general_COVID,../docs/17_codigos_y_referencias.md
+DivAirportLandings,9,retorno_aereo_origen_con_cancelacion_final,no_contabilizar_como_nueve_aterrizajes,../docs/17_codigos_y_referencias.md

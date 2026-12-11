@@ -1,0 +1,11 @@
+{
+  "estado": "verificada",
+  "archivos": 132,
+  "registros": 66794677,
+  "campos": 109,
+  "fuentes_conservadas": true,
+  "integridad_artefactos": true,
+  "integridad_documentos": true,
+  "linaje_completo": true
+}
+codigo_salida=0

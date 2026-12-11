@@ -22,7 +22,7 @@ El diagnóstico de esta entrega abre las fuentes para lectura y conserva sus val
 
 La identidad técnica estable incluye SHA-256 de archivo, período y ordinal CSV; la huella de fila permite contrastar contenido. El ordinal comienza después de la cabecera y puede diferir de una línea física cuando existan campos multilínea. El alias `Fxxx` se utiliza dentro de una ejecución, sin presumir estabilidad entre ejecuciones.
 
-Período y ordinal identifican una fila dentro de una versión de fuente. Si el archivo cambia, la misma posición no demuestra que se trate del mismo registro. La clave candidata de negocio se conserva para coincidencias y revisión; las cuatro coincidencias del histórico de referencia impiden imponerla como restricción universal de unicidad.
+Período y ordinal identifican una fila dentro de una versión de fuente. Si el archivo cambia, la misma posición no demuestra que se trate del mismo registro. La clave candidata de negocio se conserva para coincidencias y revisión; las cuatro coincidencias comprobadas en el histórico completo impiden imponerla como restricción universal de unicidad.
 
 ## Metadatos obligatorios
 
@@ -38,7 +38,7 @@ Un dato desconocido se registra como no documentado. La modificación del archiv
 
 ## Versiones y cambios
 
-La documentación utiliza versión 1.0, separada de la versión 1.0.0 del diagnóstico histórico. Git conserva programas, pruebas y documentos seleccionados; los datos pesados y resultados locales se gestionan fuera del historial de código. Los manifiestos de datos permiten relacionar ambos mecanismos.
+La documentación utiliza versión 1.1, separada de la versión 1.0.0 del diagnóstico histórico. Git conserva programas, pruebas y documentos seleccionados; los datos pesados y resultados locales se gestionan fuera del historial de código. Los manifiestos de datos permiten relacionar ambos mecanismos.
 
 Un cambio de fórmula, población, dominio, unidad, catálogo o tratamiento de anomalía genera una nueva versión del contrato. Un cambio que modifica el significado de una columna no se publica silenciosamente bajo la definición anterior. Las versiones anteriores se preservan para reproducir y explicar diferencias.
 

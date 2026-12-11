@@ -1,7 +1,7 @@
 # Canvas Data Product
 
 **Producto:** desempeño histórico de vuelos de Estados Unidos.  
-**Grupo:** 3. **Período:** 2011–2021. **Versión:** 1.0.
+**Grupo:** 3. **Período:** 2011–2021. **Versión:** 1.1.
 
 | Componente | Definición del producto |
 | --- | --- |
@@ -12,7 +12,7 @@
 | Valor | Información histórica comparable, trazable y reproducible; visibilidad del tamaño de los segmentos y de los casos no evaluables. |
 | Objetivos | O1: puntualidad por aerolínea; O2: retrasos por aeropuerto/ruta; O3: variación temporal; O4: cancelaciones y desvíos. |
 | Fuente principal | Reporting Carrier On-Time Performance, BTS TranStats; 132 períodos esperados entre enero de 2011 y diciembre de 2021. |
-| Evidencia del rol | Diagnóstico ejecutado de 68 meses y 34.128.132 registros; comparación con la evaluación inicial de once diciembres. |
+| Evidencia del rol | Diagnóstico de los programas del rol ejecutado externamente sobre 132 meses y 66.794.677 registros; antecedentes de once y 68 meses preservados. |
 | Unidad de fuente | Una fila reportada por BTS, identificada técnicamente mediante versión de archivo y ordinal. La clave candidata de negocio no es una restricción de unicidad del histórico. |
 | Preparación | Conservación RAW, inventario, tipificación, controles, incidencias, curado versionado y salidas según consumidor. La ejecución del curado general corresponde a ingeniería. |
 | Reglas compartidas | Poblaciones B/R, estados, tratamiento contextual de ausencias, demoras con signo, elegibilidad y motivos de exclusión. |
@@ -25,7 +25,7 @@
 | Fuentes complementarias | Catálogos BTS, coordenadas, zonas IANA, festivos y eventual meteorología externa. Su integración queda pendiente de fuente, cobertura y resultados verificados. |
 | Gobierno | Data Administrator mantiene definiciones, calidad, versiones y linaje; cada productor responde por la evidencia técnica de su componente. |
 | Entrega y actualización | Publicación por versión del histórico; acceso de consumidores con permisos de lectura. La herramienta final del dashboard y su aceptación corresponden a BI. |
-| Dependencias de cierre | Base curada de 132 meses, diseño físico y catálogos, conciliación de indicadores, EDA homologado y resultados predictivos reproducibles. |
+| Dependencias de cierre | Base curada y B/R materializadas, controles complementarios globales, diseño físico y catálogos, conciliación de indicadores, EDA homologado y resultados predictivos reproducibles. |
 
 El producto conserva 2020 y 2021 en su base general. La comparación 2011–2019 frente a 2020–2021 constituye una segmentación descriptiva; no establece fechas epidemiológicas exactas ni una explicación causal automática.
 

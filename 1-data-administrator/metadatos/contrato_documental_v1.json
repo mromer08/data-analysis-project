@@ -1,26 +1,120 @@
 {
-  "version_documental": "1.0",
+  "version_documental": "1.1",
   "fecha_local": "2026-12-10",
   "zona_horaria_documental": "America/Guatemala",
   "grupo": 3,
   "rol": "Data Administrator",
   "responsable": "Manuel",
-  "periodo": {"inicio": "2011-01", "fin": "2021-12", "meses_esperados": 132, "incluye_2020": true},
-  "evidencia_propia": {"meses": 68, "registros": 34128132, "campos_documentados": 109, "diagnostico_version": "1.0.0", "limpieza_aplicada": false},
-  "historico_completo_referido": {"meses": 132, "registros": 66794677, "certificado_por_diagnostico_propio": false},
-  "unidad": "registro reportado con procedencia; la identidad analitica requiere conciliacion",
-  "identidad_tecnica": ["sha256_archivo", "periodo", "ordinal_csv"],
-  "huella_adicional": "sha256_fila",
-  "clave_candidata": ["FlightDate", "Reporting_Airline", "Flight_Number_Reporting_Airline", "OriginAirportID", "DestAirportID", "CRSDepTime"],
-  "poblaciones": {
-    "B": "representacion sin duplicacion exacta contabilizada; identidad conciliada; fecha valida; estados presentes 0/1 no contradictorios",
-    "R": "subconjunto B regular; ArrDelay, ArrDelayMinutes y ArrDel15 presentes y coherentes",
-    "materializadas_en_resultados_adjuntos": false
+  "periodo": {
+    "inicio": "2011-01",
+    "fin": "2021-12",
+    "meses_esperados": 132,
+    "incluye_2020": true
   },
-  "etiqueta_predictiva": {"campo": "ArrDel15", "evento": "ArrDelay >= 15", "poblacion": "R", "antelacion_exacta": null},
-  "seleccion": {"staging_campos_con_nombre": 109, "mapeo_descriptivo_campos": 51, "lista_predictiva_exacta": null, "modelo_fisico_BI": null},
-  "reglas": {"controles_implementados": "Q01-Q15", "tratamientos_documentados": "RD01-RD14", "sin_imputacion_general": true, "sin_eliminacion_automatica_por_clave_candidata": true},
-  "unidades": {"demoras_y_duraciones": "minutos", "distancia": "millas", "horas_originales": "HHMM local"},
-  "aceptacion_global": "pendiente de resultados globales, conciliaciones, identidad y productos consumidores",
-  "referencias": {"poblaciones_y_kpis": "../docs/08_poblaciones_kpis_variables.md", "reglas": "../docs/07_calidad_depuracion.md", "dependencias": "../docs/15_pendientes_dependencias.md"}
+  "antecedente_local_68_meses": {
+    "meses": 68,
+    "registros": 34128132,
+    "campos_documentados": 109,
+    "diagnostico_version": "1.0.0",
+    "limpieza_aplicada": false
+  },
+  "historico_completo_evaluado": {
+    "meses": 132,
+    "registros": 66794677,
+    "estado": "diagnostico_global_incorporado_no_curado"
+  },
+  "unidad": "registro reportado con procedencia; la identidad analitica requiere conciliacion",
+  "identidad_tecnica": [
+    "sha256_archivo",
+    "periodo",
+    "ordinal_csv"
+  ],
+  "huella_adicional": "sha256_fila",
+  "clave_candidata": [
+    "FlightDate",
+    "Reporting_Airline",
+    "Flight_Number_Reporting_Airline",
+    "OriginAirportID",
+    "DestAirportID",
+    "CRSDepTime"
+  ],
+  "poblaciones": {
+    "B": "Un representante por copia exacta verificada; período/estructura/calendario/clave válidos; identidad conciliada; estados presentes 0/1 no 1/1",
+    "R": "B y regular; terna ArrDelay/ArrDelayMinutes/ArrDel15 presente, finita y coherente",
+    "materializadas_en_resultados_adjuntos": false,
+    "claves_repetidas_distintas": "Ocho filas fuera de B/R hasta conciliar identidad",
+    "clave_incompleta": "Una fila fuera de B/R hasta conciliar",
+    "estado_compuesto": "13 filas fuera de B/R; categoría analítica sin afirmar imposibilidad física"
+  },
+  "etiqueta_predictiva": {
+    "campo": "ArrDel15",
+    "evento": "ArrDelay >= 15",
+    "poblacion": "R",
+    "antelacion_exacta": null
+  },
+  "seleccion": {
+    "staging_campos_con_nombre": 109,
+    "mapeo_descriptivo_campos": 51,
+    "lista_predictiva_exacta": null,
+    "modelo_fisico_BI": null,
+    "exclusiones_consumo": [
+      "columna_fisica_sin_nombre",
+      "16_campos_Div4_Div5"
+    ],
+    "campos_bts_base_analitica": 93
+  },
+  "reglas": {
+    "controles_implementados": "Q01-Q15",
+    "tratamientos_documentados": "RD01-RD14 definitivas; aplicación de curado no acreditada",
+    "sin_imputacion_general": true,
+    "sin_eliminacion_automatica_por_clave_candidata": true
+  },
+  "unidades": {
+    "demoras_y_duraciones": "minutos",
+    "distancia": "millas",
+    "horas_originales": "HHMM local"
+  },
+  "aceptacion_global": "Diagnóstico Q01-Q15 completo incorporado; C01-C12 globales, curado y consumidores pendientes de sus evidencias",
+  "referencias": {
+    "poblaciones_y_kpis": "../docs/08_poblaciones_kpis_variables.md",
+    "reglas": "../docs/07_calidad_depuracion.md",
+    "dependencias": "../docs/15_pendientes_dependencias.md",
+    "registro_comun": "../docs/18_registro_definiciones_comunes.md"
+  },
+  "evidencia_completa": {
+    "meses": 132,
+    "registros": 66794677,
+    "campos_documentados": 109,
+    "diagnostico_version": "1.0.0",
+    "ejecucion": "externa_de_programas_del_rol",
+    "limpieza_aplicada": false
+  },
+  "causas": {
+    "poblacion": "R con ArrDelay>=15",
+    "campos": [
+      "CarrierDelay",
+      "LateAircraftDelay",
+      "NASDelay",
+      "SecurityDelay",
+      "WeatherDelay"
+    ],
+    "exige_cinco_presentes_finitos_no_negativos": true,
+    "tolerancia_minutos": 0.5,
+    "resultado_fuera_condiciones": null,
+    "imputacion_ceros": false
+  },
+  "festivos": {
+    "modalidades_conservadas": [
+      "nominal",
+      "observada"
+    ],
+    "indicador_comun": "observada",
+    "ambito": "federal_nacional_US",
+    "Juneteenth_desde": 2021,
+    "materializado": false
+  },
+  "codigos": {
+    "CancellationCode_D": "seguridad con orientación histórica COVID-19 2020; no equivale a COVID en todos los casos",
+    "DivAirportLandings_9": "retorno aéreo al origen con cancelación final; no es nueve aterrizajes"
+  }
 }
