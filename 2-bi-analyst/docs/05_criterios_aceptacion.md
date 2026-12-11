@@ -26,7 +26,7 @@ El tablero se acepta **contra consultas SQL sobre la misma versión de datos y r
 
 | ID | Caso | Consulta o acción | Resultado esperado |
 | --- | --- | --- | --- |
-| TC01 | Totales 2011–2021 | Sin filtros: K01–K11 | Igual a SQL. Contraste con [indicadores_contrato_K.csv](../../3-data-analyst-descriptivo/resultados/indicadores_contrato_K.csv): K03 ≈ 81,83 %, K07 ≈ 80,05 %. La diferencia solo puede venir de las filas excluidas por P02 |
+| TC01 | Totales 2011–2021 | Sin filtros: K01–K11 | Igual a SQL. N_R = **65.347.021** (contrato v1.1, OBS-01). Contraste con [indicadores_contrato_K.csv](../../3-data-analyst-descriptivo/resultados/indicadores_contrato_K.csv): K03 ≈ 81,83 %, K07 ≈ 80,05 %. La diferencia solo puede venir de las filas excluidas por P02 |
 | TC02 | Serie anual | K03, K05 y K07 por año | Igual a SQL. 2011–2017 concilia con [validacion_vs_resumen_oficial.csv](../../3-data-analyst-descriptivo/resultados/validacion_vs_resumen_oficial.csv) |
 | TC03 | Corte aerolínea-año | AA en 2015 y DL en 2019 | Igual a SQL |
 | TC04 | Origen vs destino | ATL como origen y como destino en 2019 | Valores distintos. Cada uno igual a su SQL. La suma de vuelos de todos los orígenes = suma de todos los destinos = N_B |
@@ -58,9 +58,9 @@ El enunciado pide pruebas de validación con compañeros. Cada sesión revisa lo
 | Manuel | Data Administrator | Poblaciones B/R, fórmulas K01–K11, exclusiones y trazabilidad (CA01–CA06, CA10) | Pendiente |
 | Mariano | Data Engineering | Modelo físico, claves, cargas, agregados y SQL de referencia (TC13–TC17) | Pendiente |
 | Arturo Monterroso | Data Analyst descriptivo | Coherencia con los hallazgos del EDA (TC01–TC04, TC10) | Pendiente |
-| Luis Monterroso | Data Analyst predictivo | Coherencia de R y de las variables de calendario (TC01, TC09) | Pendiente |
+| Luis Monterroso | Data Analyst predictivo | Coherencia de R y de las variables de calendario (TC01, TC09) | Parcial: R y calendario conformes, K02 corregido (OBS-01). Prueba completa pendiente del SQL y el tablero |
 
-Cada observación se registra con su fecha, quién la hizo, el caso afectado y la resolución. La aceptación final requiere todos los TC en verde, o una limitación documentada y aprobada.
+Cada observación se registra en el [registro de validación](06_registro_validacion.md) con su fecha, quién la hizo, el caso afectado y la resolución. La aceptación final requiere todos los TC en verde, o una limitación documentada y aprobada.
 
 ## 4. Estado actual
 

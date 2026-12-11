@@ -25,7 +25,12 @@
 | 17 | Consumo y actualización de los datos | [04 §6](04_requerimientos_dashboard.md#6-requerimientos-de-consumo-y-actualización) |
 | 18 | Criterios de aceptación de los indicadores | [05](05_criterios_aceptacion.md): CA01–CA13 y TC01–TC18 |
 
-Además: los wireframes del dashboard (rol BI del enunciado) están en [../wireframes](../wireframes/README.md).
+Además, para el rol BI del enunciado ("mockups y wireframes del dashboard"):
+
+- los wireframes están en [../wireframes](../wireframes/README.md);
+- el mockup interactivo está en [../mockups](../mockups/README.md).
+
+Las pruebas de validación con stakeholders se registran en [06_registro_validacion.md](06_registro_validacion.md).
 
 ## Lo que se necesita de otros roles
 

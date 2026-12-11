@@ -1,10 +1,10 @@
 id,indicador,origen,poblacion,numerador,denominador,formula,unidad,agregacion,valor_referencia_2011_2021,estado_validacion,observacion_bi
-K01,Volumen programado evaluable,contrato 08,B,N_B,,N_B,Operaciones de B,suma,66794677 (incluye filas excluidas por contrato),validado con observación,El valor del EDA incluye 8 filas de claves repetidas y otras exclusiones del contrato; la aceptación se hace contra SQL con elegible_b
-K02,Llegadas evaluables,contrato 08,R,N_R,,N_R,Operaciones de R,suma,65347026 (incluye claves repetidas),validado con observación,Mismo ajuste que K01; diferencia esperada de pocas filas
+K01,Volumen programado evaluable,contrato 08,B,N_B,,N_B,Operaciones de B,suma,66794677 (incluye filas excluidas por contrato),validado con observación,"El EDA no aplica las exclusiones v1.1 (claves repetidas, clave incompleta, estados 1/1); N_B v1.1 se toma del SQL con elegible_b, no restando motivos"
+K02,Llegadas evaluables,contrato 08,R,N_R,,N_R,Operaciones de R,suma,"65347026 (EDA, sin exclusiones v1.1)",validado con observación,Valor oficial contrato v1.1: 65347021 (verificado por el predictivo); los 5 registros salen de claves repetidas y clave incompleta; ver OBS-01
 K03,Puntualidad de llegada,contrato 08,R,N_P,N_R,100 × N_P / N_R,Porcentaje,cociente de sumas,81.83,validado,KPI principal de puntualidad por aerolínea
 K04,Llegadas retrasadas,contrato 08,R,N_T,N_R,100 × N_T / N_R,Porcentaje,cociente de sumas,18.17,validado,K03 + K04 = 100 % en cualquier corte
 K05,Cancelaciones,contrato 08,B,COUNT(B con Cancelled=1),N_B,100 × COUNT(B con Cancelled=1) / N_B,Porcentaje,cociente de sumas,1.93,validado,
-K06,Desvíos,contrato 08,B,COUNT(B con Diverted=1),N_B,100 × COUNT(B con Diverted=1) / N_B,Porcentaje,cociente de sumas,0.23,validado con observación,El CSV del EDA lo nombra "Desvíos programados"; el dashboard usa el nombre del contrato
+K06,Desvíos,contrato 08,B,COUNT(B con Diverted=1),N_B,100 × COUNT(B con Diverted=1) / N_B,Porcentaje,cociente de sumas,0.23,validado con observación,"El CSV del EDA lo nombra ""Desvíos programados""; el dashboard usa el nombre del contrato"
 K07,Cumplimiento puntual programado,contrato 08,B,N_P,N_B,100 × N_P / N_B,Porcentaje,cociente de sumas,80.05,validado con observación,"Etiqueta ""sobre vuelos programados"" para no confundirlo con K03; equivale a la cifra que publica BTS"
 K08,Demora media no negativa,contrato 08,R,SUM(ArrDelayMinutes en R),N_R,SUM(ArrDelayMinutes en R) / N_R,Minutos,cociente de sumas,12.19,validado,
 K09,Diferencia media con signo,contrato 08,R,SUM(ArrDelay en R),N_R,SUM(ArrDelay en R) / N_R,Minutos con signo,cociente de sumas,4.07,validado con observación,Puede ser negativa; escala divergente centrada en 0

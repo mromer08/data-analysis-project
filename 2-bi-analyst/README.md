@@ -24,6 +24,7 @@ Cierra la parte documental de **P05** (modelo físico y catálogos) y **P15** (a
 | [docs/03_kpis_y_variables.md](docs/03_kpis_y_variables.md) | Validación de K01–K11, KPIs adicionales K12–K22 y variables derivadas. |
 | [docs/04_requerimientos_dashboard.md](docs/04_requerimientos_dashboard.md) | Filtros y niveles, umbrales de ranking, mapas, agregados, herramienta, consumo y actualización. |
 | [docs/05_criterios_aceptacion.md](docs/05_criterios_aceptacion.md) | Criterios CA01–CA13, casos de prueba TC01–TC18 y validación con stakeholders. |
+| [docs/06_registro_validacion.md](docs/06_registro_validacion.md) | Registro de sesiones y observaciones de los stakeholders, con su resolución. |
 | [modelo/modelo_estrella.mmd](modelo/modelo_estrella.mmd) | Diagrama Mermaid del modelo completo. |
 | [modelo/diccionario_modelo.csv](modelo/diccionario_modelo.csv) | Cada campo de cada tabla: tipo SQL, rol, nulabilidad, origen y descripción. |
 | [metadatos/mapeo_bts_dimensional.csv](metadatos/mapeo_bts_dimensional.csv) | Los 109 campos BTS con destino, transformación, catálogo y decisión. |
@@ -33,6 +34,7 @@ Cierra la parte documental de **P05** (modelo físico y catálogos) y **P15** (a
 | [catalogos/grupo3/](catalogos/grupo3) | Catálogos filtrados a 2011–2021 (23 aerolíneas, 397 aeropuertos, 1.243 versiones) e [informe](catalogos/grupo3/informe_filtrado.json). |
 | [scripts/](scripts) | Descarga, filtrado y validación de la entrega. |
 | [wireframes/](wireframes/README.md) | Siete páginas del dashboard en esquema de texto. |
+| [mockups/](mockups/README.md) | Mockup interactivo de las siete páginas con datos reales del repositorio y cortes ilustrativos marcados. |
 
 ## Decisiones principales
 
@@ -50,6 +52,7 @@ Requiere Python 3 y solo la biblioteca estándar.
 python scripts/descargar_catalogos.py        # catálogos BTS -> catalogos/raw (+ manifiesto SHA-256)
 python scripts/filtrar_catalogos_grupo3.py   # filtra a 2011–2021 -> catalogos/grupo3
 python scripts/validar_entrega.py            # cobertura de 109 campos, KPIs, catálogos y enlaces
+python scripts/preparar_datos_mockup.py      # datos del mockup -> mockups/datos_mockup.json
 ```
 
 ## Limitaciones
