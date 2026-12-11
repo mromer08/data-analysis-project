@@ -1,0 +1,7 @@
+modelo,nombre,params,valid_pr_auc,valid_roc_auc,fit_s,pred_s_valid,nota
+M1,Regresión logística,alpha=1 (C=1),0.28865735628455824,0.6461132709029574,23.2,0.6,
+M1,Regresión logística,alpha=10 (C=0.1),0.28865578729304386,0.6461130797355462,23.7,0.7,
+M2,Random Forest,max_depth=14,0.30500346559884084,0.6584533916664603,145.4,2.8,
+M2,Random Forest,max_depth=20,0.30568460669308206,0.659718788928809,161.7,3.8,
+M3,Gradient Boosting (HistGB),max_leaf_nodes=31,0.31015777412808865,0.6634531765829081,137.4,5.0,iter=600
+M3,Gradient Boosting (HistGB),max_leaf_nodes=127,0.3083375978434617,0.6615627001769548,169.4,6.4,iter=600
