@@ -1,0 +1,70 @@
+# ==========================================================================
+# PROPUESTAS — PENDIENTES DE VALIDACIÓN. NINGÚN MÓDULO DE LA FASE 2A LAS EJECUTA.
+# Fuente de cada propuesta indicada en `origen`. Estado: "pendiente" hasta que
+# el rol responsable registre aprobación (responsable, fecha, versión, evidencia).
+# ==========================================================================
+estado_global = "pendiente"
+
+[poblaciones]
+origen = "Data Administrator, respuestas-data-engineer.md §2"
+estado = "pendiente"
+responsable_aprobacion = "BI Analyst + Data Analysts (implementa DE)"
+B = "Base de vuelos programados: una representación por operación identificada; Cancelled/Diverted válidos; contradictorios e identificaciones no resueltas aparte."
+R = "Llegadas evaluables: B con Cancelled=0, Diverted=0 y ArrDelay/ArrDelayMinutes/ArrDel15 disponibles y coherentes."
+
+[estado_vuelo]
+origen = "DA §4"
+estado = "pendiente"
+valores = ["regular", "cancelado", "desviado", "contradictorio", "no_determinado"]
+observacion_de = "DE fase 1: DivAirportLandings=9 identifica cancelados tras despegar; ¿subestado?"
+
+[categoria_retraso]
+origen = "DA §4"
+estado = "pendiente"
+definicion = "anticipado ArrDelay<0; puntual_sin_anticipacion 0<=ArrDelay<15; retrasado >=15; resto no_evaluable"
+
+[retraso_total]
+origen = "DA §4"
+estado = "pendiente"
+definicion = "ArrDelayMinutes sobre R; nulo fuera de R. No suma salida + llegada."
+
+[indicador_puntualidad]
+origen = "DA §4"
+estado = "pendiente"
+definicion = "Sobre R: 1 si ArrDelay<15; 0 si >=15; nulo fuera de R."
+
+[duplicados_y_claves]
+origen = "DA §3"
+estado = "pendiente"
+duplicado_exacto = "conservar copias en origen; vista analítica con una representación determinista"
+colision_clave = "no eliminar; marcar y revisar"
+clave_incompleta = "conservar; no imputar CRSDepTime"
+
+[columnas]
+origen = "DA §6 (núcleo analítico propuesto)"
+estado = "pendiente"
+columna_110_sin_nombre = "retirada en salida derivada pendiente de aprobación"
+
+[festivos]
+origen = "DA §4"
+estado = "pendiente"
+nota = "Fuente histórica y fecha nominal vs observada sin definir; valor nulo, nunca falso por defecto."
+
+[zonas_horarias]
+origen = "PDF p.5 (requisito) / DA §4"
+estado = "pendiente"
+nota = "Horas HHMM locales; UTC requiere tabla externa de zona por aeropuerto. 2400 no se convierte."
+
+[clima]
+origen = "PDF p.5"
+estado = "pendiente"
+nota = "WeatherDelay no es observación meteorológica; integración externa sin decidir."
+
+[kpis]
+origen = "DA §2; definición final BI Analyst"
+estado = "pendiente"
+
+[variables_predictivas]
+origen = "DA §7; definición final Data Analysts"
+estado = "pendiente"
+etiqueta = "ArrDel15 validada contra ArrDelay; población R"

@@ -1,0 +1,13 @@
+# Configuracion global de WSL2 (proyecto BTS Grupo 3, 11/12/2026). Sin distribucion propia: la usa Docker Desktop.
+# Equipo: 31,8 GB RAM, 8 nucleos. PostgreSQL en Docker: shared_buffers=2GB, maintenance_work_mem=1GB y hasta
+# 4 trabajadores paralelos (pg_restore -j 4 / consultas paralelas). 12 GB cubren la carga con margen y dejan
+# ~20 GB a Windows, al PostgreSQL nativo y a la instancia transitoria mientras coexistan.
+[wsl2]
+memory=12GB
+processors=6
+swap=8GB
+swapFile=E:\\WSLData\\swap.vhdx
+
+[experimental]
+# Devuelve gradualmente a Windows la memoria de cache que WSL ya no usa.
+autoMemoryReclaim=gradual
