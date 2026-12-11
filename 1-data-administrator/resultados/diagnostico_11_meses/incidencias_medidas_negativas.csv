@@ -1,0 +1,3 @@
+id_archivo,registro_csv,referencia_estable,huella_fila_sha256,columna,valor_original,Cancelled,Diverted,FlightDate,Reporting_Airline,Flight_Number_Reporting_Airline,OriginAirportID,DestAirportID,CRSDepTime
+F011,401216,sha256:964993e5902d27e2ff3e29334cf8d0ccf1e0a86d809b01a835b473f67a067c0e:401216,d4c3441acf20d47cdd20e881b2ea39ba36ff388f66a495e429f85cbb724917da,CRSElapsedTime,-56.00,0.00,1.00,2021-12-27,YX,4865,13495,14100,0838
+F011,415569,sha256:964993e5902d27e2ff3e29334cf8d0ccf1e0a86d809b01a835b473f67a067c0e:415569,9e9d1e30803c5b1733c70c300ab0e88b852f03efe8b49ec3bbe90f651070b77d,DivActualElapsedTime,-95.00,0.00,1.00,2021-12-07,YX,5729,12953,13495,1530

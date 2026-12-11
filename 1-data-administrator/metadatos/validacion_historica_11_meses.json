@@ -1,0 +1,15 @@
+{
+  "estado": "verificada",
+  "archivos": 11,
+  "registros": 5529259,
+  "campos": 109,
+  "fuentes_conservadas": true,
+  "integridad_artefactos": true,
+  "integridad_documentos": true,
+  "linaje_completo": true,
+  "fecha_verificacion_utc": "2026-12-11T00:57:13.728131+00:00",
+  "integridad_suplemento": true,
+  "enlaces_documentales": true,
+  "pruebas_controladas": 5,
+  "pruebas_fallidas": 0
+}

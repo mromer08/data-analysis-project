@@ -1,0 +1,8 @@
+{
+  "casos": 1,
+  "codigo_sha256": "2a16ae6535c500569dbfb60c909419d868205d61660cb4306ea29841b0a2018d",
+  "controles_sha256": "a504cc034649c0c15e4a3841513072f9fcf70a754b14fb7342b068438d93bb4a",
+  "manifiesto_ejecucion_sha256": "33cc3c38e500bceab82d2fbfef8661f093332a7bf45fbd0bed8d5fd3bbeea879",
+  "evidencia_sha256": "65595b0e1f833349d566359db22d6e15288e5e0b77447e526d5793ebaa5802f2",
+  "documento_sha256": "47ed3e96752105bcc7da162c17dee44ebcfc785a4f96045cd82f20092ef92af3"
+}

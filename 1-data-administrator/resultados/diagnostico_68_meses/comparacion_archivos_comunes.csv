@@ -1,0 +1,12 @@
+archivo,id_anterior,id_actual,sha256_igual,filas_anterior,filas_actual,cabecera_igual,perfiles_iguales,controles_iguales
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2011_12.csv,F001,F004,True,493888,493888,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2012_12.csv,F002,F016,True,494218,494218,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2013_12.csv,F003,F028,True,516739,516739,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2014_12.csv,F004,F040,True,477183,477183,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2015_12.csv,F005,F052,True,479230,479230,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2016_12.csv,F006,F062,True,460949,460949,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2017_12.csv,F007,F064,True,464205,464205,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2018_12.csv,F008,F065,True,593842,593842,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2019_12.csv,F009,F066,True,625763,625763,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_12.csv,F010,F067,True,371357,371357,True,True,True
+On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_12.csv,F011,F068,True,551885,551885,True,True,True

@@ -1,0 +1,19 @@
+{
+  "estado": "verificada",
+  "archivos": 68,
+  "registros": 34128132,
+  "campos": 109,
+  "fuentes_conservadas": true,
+  "integridad_artefactos": true,
+  "integridad_documentos": true,
+  "linaje_completo": true,
+  "fecha_verificacion_utc": "2026-12-11T02:03:04.765106+00:00",
+  "integridad_comparacion": true,
+  "integridad_suplemento": true,
+  "archivos_comunes": 11,
+  "archivos_comunes_sin_cambios": true,
+  "codigo_verificacion_sha256": "4f2f69f18cc69d3f17a0356d17f94b3dd3ea746fa457d9015a07eae0cf1e525a",
+  "integridad_identificacion": true,
+  "pruebas_controladas": 5,
+  "pruebas_fallidas": 0
+}

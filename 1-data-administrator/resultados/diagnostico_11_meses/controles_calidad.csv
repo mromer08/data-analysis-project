@@ -1,0 +1,1086 @@
+id_archivo,regla,area,columna,descripcion,severidad,evaluados,incumplimientos,porcentaje,ejemplos,estado
+F001,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,893,0,0.0,[],sin_incumplimientos_observados
+F001,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,489957,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,693,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2373,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,490263,0,0.0,[],sin_incumplimientos_observados
+F001,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,489957,0,0.0,[],sin_incumplimientos_observados
+F001,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,893,0,0.0,[],sin_incumplimientos_observados
+F001,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,3713,0,0.0,[],sin_incumplimientos_observados
+F001,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,675,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,675,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,893,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2373,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,489957,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,490263,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2373,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,489282,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,490401,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,493888,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,981,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,675,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,893,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2373,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,489957,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,490263,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2373,0,0.0,[],sin_incumplimientos_observados
+F001,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,72613,0,0.0,[],sin_incumplimientos_observados
+F001,Q15,Estado,,Cancelled y Diverted presentes.,Alta,493888,0,0.0,[],sin_incumplimientos_observados
+F002,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1128,0,0.0,[],sin_incumplimientos_observados
+F002,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,485926,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,836,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,5,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,Div3WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2730,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,486348,0,0.0,[],sin_incumplimientos_observados
+F002,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,485926,0,0.0,[],sin_incumplimientos_observados
+F002,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1128,0,0.0,[],sin_incumplimientos_observados
+F002,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,7970,0,0.0,[],sin_incumplimientos_observados
+F002,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div3AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div3AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div3LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Div3TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,806,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,806,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1128,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2730,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,485926,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,486348,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2730,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,485120,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,486534,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,494218,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1228,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,33,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div3LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,Div3TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,806,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1128,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2730,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,485926,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,486348,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2730,0,0.0,[],sin_incumplimientos_observados
+F002,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,106727,0,0.0,[],sin_incumplimientos_observados
+F002,Q15,Estado,,Cancelled y Diverted presentes.,Alta,494218,0,0.0,[],sin_incumplimientos_observados
+F003,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1156,0,0.0,[],sin_incumplimientos_observados
+F003,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,501698,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,876,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,6,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,Div3WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3567,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,502146,0,0.0,[],sin_incumplimientos_observados
+F003,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,501698,0,0.0,[],sin_incumplimientos_observados
+F003,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1156,0,0.0,[],sin_incumplimientos_observados
+F003,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,14747,0,0.0,[],sin_incumplimientos_observados
+F003,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div3AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div3AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div3LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Div3TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,862,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,862,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1156,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3567,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,501698,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,502146,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3567,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,500836,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,502513,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,516739,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1310,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,19,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div3LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,Div3TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,862,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1156,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3567,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,501698,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,502146,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3567,0,0.0,[],sin_incumplimientos_observados
+F003,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,144958,0,0.0,[],sin_incumplimientos_observados
+F003,Q15,Estado,,Cancelled y Diverted presentes.,Alta,516739,0,0.0,[],sin_incumplimientos_observados
+F004,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1048,0,0.0,[],sin_incumplimientos_observados
+F004,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470175,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,786,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,4,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2575,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470565,0,0.0,[],sin_incumplimientos_observados
+F004,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470175,0,0.0,[],sin_incumplimientos_observados
+F004,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1048,0,0.0,[],sin_incumplimientos_observados
+F004,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,6735,0,0.0,[],sin_incumplimientos_observados
+F004,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,775,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,775,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1048,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2575,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470175,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470565,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2575,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469400,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,470713,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,477183,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1165,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,15,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,775,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1048,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2575,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,470175,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,470565,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2575,0,0.0,[],sin_incumplimientos_observados
+F004,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,110163,0,0.0,[],sin_incumplimientos_observados
+F004,Q15,Estado,,Cancelled y Diverted presentes.,Alta,477183,0,0.0,[],sin_incumplimientos_observados
+F005,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1450,0,0.0,[],sin_incumplimientos_observados
+F005,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470777,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1077,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,14,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,Div3WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3052,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,471269,0,0.0,[],sin_incumplimientos_observados
+F005,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,470777,0,0.0,[],sin_incumplimientos_observados
+F005,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1450,0,0.0,[],sin_incumplimientos_observados
+F005,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,8063,0,0.0,[],sin_incumplimientos_observados
+F005,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div3AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div3AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div3LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Div3TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1060,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1060,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1450,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3052,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,470777,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,471269,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3052,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,469717,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,471551,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,479230,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1552,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,30,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div3LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,Div3TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1060,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1450,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3052,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,470777,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,471269,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3052,0,0.0,[],sin_incumplimientos_observados
+F005,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,96772,0,0.0,[],sin_incumplimientos_observados
+F005,Q15,Estado,,Cancelled y Diverted presentes.,Alta,479230,0,0.0,[],sin_incumplimientos_observados
+F006,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1256,0,0.0,[],sin_incumplimientos_observados
+F006,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,453219,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,994,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,5,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3039,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,453543,0,0.0,[],sin_incumplimientos_observados
+F006,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,453219,0,0.0,[],sin_incumplimientos_observados
+F006,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1256,0,0.0,[],sin_incumplimientos_observados
+F006,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,7464,0,0.0,[],sin_incumplimientos_observados
+F006,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460948,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,6,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,6,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,5,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,5,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,990,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,990,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1255,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3039,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,453219,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,453543,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3039,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,452229,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,460948,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,453722,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,460949,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1314,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,5,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,5,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,990,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1255,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3039,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,453219,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,453543,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3039,0,0.0,[],sin_incumplimientos_observados
+F006,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,103593,0,0.0,[],sin_incumplimientos_observados
+F006,Q15,Estado,,Cancelled y Diverted presentes.,Alta,460949,0,0.0,[],sin_incumplimientos_observados
+F007,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,989,0,0.0,[],sin_incumplimientos_observados
+F007,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,458665,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,459067,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,780,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,6,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2888,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,458925,0,0.0,[],sin_incumplimientos_observados
+F007,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,458665,0,0.0,[],sin_incumplimientos_observados
+F007,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,989,0,0.0,[],sin_incumplimientos_observados
+F007,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,5324,0,0.0,[],sin_incumplimientos_observados
+F007,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,773,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,773,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,989,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2888,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,458665,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,458925,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2888,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,457892,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,459063,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,464205,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1033,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,13,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,773,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,989,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2888,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,458665,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,458925,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2888,0,0.0,[],sin_incumplimientos_observados
+F007,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,85302,0,0.0,[],sin_incumplimientos_observados
+F007,Q15,Estado,,Cancelled y Diverted presentes.,Alta,464205,0,0.0,[],sin_incumplimientos_observados
+F008,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1353,0,0.0,[],sin_incumplimientos_observados
+F008,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,586812,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1081,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,5,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3550,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,587169,0,0.0,[],sin_incumplimientos_observados
+F008,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,586812,0,0.0,[],sin_incumplimientos_observados
+F008,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1353,0,0.0,[],sin_incumplimientos_observados
+F008,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,6752,0,0.0,[],sin_incumplimientos_observados
+F008,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1075,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1075,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1353,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3550,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,586812,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,587169,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3550,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,585737,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,587316,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,593842,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1432,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,11,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1075,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1353,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3550,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,586812,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,587169,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3550,0,0.0,[],sin_incumplimientos_observados
+F008,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,108682,0,0.0,[],sin_incumplimientos_observados
+F008,Q15,Estado,,Cancelled y Diverted presentes.,Alta,593842,0,0.0,[],sin_incumplimientos_observados
+F009,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1358,0,0.0,[],sin_incumplimientos_observados
+F009,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,619718,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1121,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,8,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div3WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,Div3WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3980,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,620059,0,0.0,[],sin_incumplimientos_observados
+F009,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,619718,0,0.0,[],sin_incumplimientos_observados
+F009,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1358,0,0.0,[],sin_incumplimientos_observados
+F009,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,5793,0,0.0,[],sin_incumplimientos_observados
+F009,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div3AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div3AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div3LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Div3TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1106,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1106,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1357,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3980,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,619718,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,620059,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,3980,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,618612,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,620253,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,625763,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1447,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,23,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div3LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,Div3TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1106,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1357,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3980,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,619718,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,620059,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,3980,0,0.0,[],sin_incumplimientos_observados
+F009,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,126945,0,0.0,[],sin_incumplimientos_observados
+F009,Q15,Estado,,Cancelled y Diverted presentes.,Alta,625763,0,0.0,[],sin_incumplimientos_observados
+F010,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,567,0,0.0,[],sin_incumplimientos_observados
+F010,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,367418,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,367620,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,483,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,3,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2024,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,367557,0,0.0,[],sin_incumplimientos_observados
+F010,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,367418,0,0.0,[],sin_incumplimientos_observados
+F010,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,567,0,0.0,[],sin_incumplimientos_observados
+F010,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,3850,0,0.0,[],sin_incumplimientos_observados
+F010,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,478,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,478,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,567,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2024,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,367418,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,367557,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2024,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,366940,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,367619,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,371357,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,617,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,8,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,478,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,567,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2024,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,367418,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,367557,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2024,0,0.0,[],sin_incumplimientos_observados
+F010,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,43532,0,0.0,[],sin_incumplimientos_observados
+F010,Q15,Estado,,Cancelled y Diverted presentes.,Alta,371357,0,0.0,[],sin_incumplimientos_observados
+F011,Q01,Estructura,,Número de campos igual a la cabecera.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q02,Calendario,,"Fecha válida y consistente con año, trimestre, mes, día y día ISO de semana.",Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q03,Cobertura,,Fecha del registro correspondiente al año-mes del nombre del archivo.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q04,Estado,ArrDel15,Indicadores no vacíos representables por 0 o 1.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q04,Estado,Cancelled,Indicadores no vacíos representables por 0 o 1.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q04,Estado,DepDel15,Indicadores no vacíos representables por 0 o 1.,Alta,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q04,Estado,DivReachedDest,Indicadores no vacíos representables por 0 o 1.,Alta,1373,0,0.0,[],sin_incumplimientos_observados
+F011,Q04,Estado,Diverted,Indicadores no vacíos representables por 0 o 1.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,ArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,538264,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,CRSArrTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,CRSDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,DepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,538850,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,Div1WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1101,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,Div1WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,Div2WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,6,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,Div2WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,FirstDepTime,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,2870,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,WheelsOff,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,538700,0,0.0,[],sin_incumplimientos_observados
+F011,Q05,Horario,WheelsOn,Hora local de cuatro dígitos HHMM; 2400 se identifica sin convertir.,Media,538264,0,0.0,[],sin_incumplimientos_observados
+F011,Q06,Salida,,"DepDelayMinutes=max(DepDelay,0) y DepDel15=(DepDelay>=15), si los tres están disponibles.",Media,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q07,Llegada,,"ArrDelayMinutes=max(ArrDelay,0) y ArrDel15=(ArrDelay>=15), si los tres están disponibles.",Media,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q08,Desvío,,"ArrDelay y ActualElapsedTime ausentes en vuelos desviados, según README.",Media,1373,0,0.0,[],sin_incumplimientos_observados
+F011,Q09,Cancelación,,Motivo informado en vuelos cancelados; observación para revisión.,Media,13329,0,0.0,[],sin_incumplimientos_observados
+F011,Q10,Identificación,,Componentes de la clave candidata presentes.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q11,Columna sin nombre,__sin_nombre_110,"Celda adicional sin nombre vacía, sin eliminarla.",Baja,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q12,Llegada regular,,ArrDelay informado en vuelos no cancelados ni desviados; observación para revisión.,Media,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,ActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,AirTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,ArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,ArrDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,ArrivalDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,CRSElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,CarrierDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DOT_ID_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DayOfWeek,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DayofMonth,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DepDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DepDelayMinutes,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DepartureDelayGroups,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DestAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DestAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DestCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DestWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Distance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DistanceGroup,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div1AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div1AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div1LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div1TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div2AirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div2AirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div2LongestGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Div2TotalGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DivActualElapsedTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1081,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DivAirportLandings,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DivArrDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1081,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,DivDistance,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,1373,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Flight_Number_Reporting_Airline,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Flights,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,LateAircraftDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,LongestAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2867,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Month,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,NASDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,OriginAirportID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,OriginAirportSeqID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,OriginCityMarketID,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,OriginWac,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Quarter,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,SecurityDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,TaxiIn,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,538264,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,TaxiOut,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,538700,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,TotalAddGTime,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,2867,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,WeatherDelay,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q13,Dominio numérico,Year,Medidas e identificadores numéricos finitos; enteros donde corresponde.,Alta,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,ActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,AirTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,ArrDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,537183,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,CRSElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,551885,1,0.000181,"[""valor='-56.00'""]",observacion
+F011,Q14,Medidas,CarrierDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,DepDelayMinutes,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,538846,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,Distance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,551885,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,Div1LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,Div1TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1517,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,Div2LongestGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,Div2TotalGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,26,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,DivActualElapsedTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1081,1,0.092507,"[""valor='-95.00'""]",observacion
+F011,Q14,Medidas,DivDistance,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,1373,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,LateAircraftDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,LongestAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2867,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,NASDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,SecurityDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,TaxiIn,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,538264,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,TaxiOut,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,538700,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,TotalAddGTime,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,2867,0,0.0,[],sin_incumplimientos_observados
+F011,Q14,Medidas,WeatherDelay,Duraciones y distancias no negativas; demoras con signo excluidas de esta restricción.,Media,119150,0,0.0,[],sin_incumplimientos_observados
+F011,Q15,Estado,,Cancelled y Diverted presentes.,Alta,551885,0,0.0,[],sin_incumplimientos_observados

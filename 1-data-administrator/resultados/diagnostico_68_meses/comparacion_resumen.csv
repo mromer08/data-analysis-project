@@ -1,0 +1,16 @@
+medida,anterior,actual,diferencia,unidad
+archivos,11,68,57,conteo
+filas,5529259,34128132,28598873,conteo
+filas_estructura_valida,5529259,34128132,28598873,conteo
+filas_estructura_invalida,0,0,0,conteo
+bytes_fuente,2500270230,15381006985,12880736755,conteo
+campos_documentados,109,109,0,conteo
+periodos_observados,11,68,57,conteo
+periodos_sin_registros,121,64,-57,conteo
+grupos_duplicados_exactos,0,0,0,conteo
+duplicados_exactos_excedentes,0,0,0,conteo
+grupos_clave_repetida,0,0,0,conteo
+registros_en_clave_repetida,0,0,0,conteo
+proporcion_contexto_cancelado,1.514488650287498,1.6664258096516973,0.15193715936419938,puntos_porcentuales
+proporcion_contexto_desviado,0.22735415360358413,0.23277863552567132,0.005424481922087193,puntos_porcentuales
+proporcion_contexto_regular,98.25815719610891,98.10079555482262,-0.15736164128628616,puntos_porcentuales

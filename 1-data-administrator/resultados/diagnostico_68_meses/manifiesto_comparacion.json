@@ -1,0 +1,41 @@
+{
+  "archivos_comunes": 11,
+  "archivos_comunes_sin_cambios": true,
+  "archivos_anterior_no_presentes": [],
+  "archivos_agregados": 57,
+  "registros_agregados": 28598873,
+  "controles_con_cambio_incumplimientos": [
+    {
+      "regla": "Q10",
+      "columna": "",
+      "evaluados_anterior": 5529259,
+      "evaluados_actual": 34128132,
+      "incumplimientos_anterior": 0,
+      "incumplimientos_actual": 1,
+      "diferencia": 1,
+      "porcentaje_anterior": 0.0,
+      "porcentaje_actual": 2.930134002060236e-06
+    }
+  ],
+  "anios_completos": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "resumen_anterior_sha256": "c110b87499d75eeaf2084d0a75fb814fabe3d1cd666a4cdbbc98ae7f8a469e5b",
+  "resumen_actual_sha256": "f5c56c287296777b1f7a305a55d9f128323c298d6c212d162408e429396c20c4",
+  "manifiesto_anterior_sha256": "232f97ce37b54abf87a1cd8764da462d43b683c9e84943b132e86d7710194315",
+  "manifiesto_actual_sha256": "33cc3c38e500bceab82d2fbfef8661f093332a7bf45fbd0bed8d5fd3bbeea879",
+  "codigo_sha256": "7b8b3ff406773af493a46c656fb0a0196dc0a2ef51d3b5f0ce1e3d55caff387d",
+  "documento_sha256": "6d65b9617bb2cc39f74eed26f0c48ab9a0efa9915bd9c068eed548f907f04870",
+  "archivos": {
+    "comparacion_archivos_comunes.csv": "1abe5ae4b2d7de48a8896e124127323f5dcd299d95fa521b557af32c297e20dc",
+    "comparacion_ausencias_contexto.csv": "2307ee70c2054e22001afd86ea516bbe05025dc13eaf97ae8e9b1c5810243f2d",
+    "comparacion_cobertura_anual.csv": "db70ed9d58056d8ae90cd7b963a65ce5b8cbb5ae74ffe8df4f45d25dca3e5359",
+    "comparacion_controles.csv": "396af34db34aee41ae70413c6216adf1bc040afed593b9b62e6b270d362923ba",
+    "comparacion_perfil_columnas.csv": "a49b95ffc9c8ece49769b9f6a209abc00e2ff3d02748767dcc0369d9b940ee0b",
+    "comparacion_resumen.csv": "4298d8d2ba43b6d6f120050d9132f3479d76f771f94388f67ea9285eed675335"
+  }
+}

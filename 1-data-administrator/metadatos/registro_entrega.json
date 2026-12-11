@@ -1,0 +1,28 @@
+{
+  "nombre": "Entrega del Data Administrator - Grupo 3",
+  "version_documental": "1.0",
+  "fecha_local": "2026-12-10",
+  "zona_horaria": "America/Guatemala",
+  "naturaleza": "consolidacion documental con copias de evidencia existente",
+  "nuevas_ejecuciones_de_datos": false,
+  "nuevas_ejecuciones_de_pruebas": false,
+  "nuevos_entrenamientos": false,
+  "contenido": {
+    "documentacion_final": ["../README.md", "../DOCUMENTO_CRISP_DM.md", "../docs/"],
+    "fuente_documental_original": "../data/readme.html",
+    "programas_originales": "../scripts/",
+    "pruebas_originales": "../pruebas/",
+    "evidencia_inicial": "../resultados/diagnostico_11_meses/",
+    "evidencia_ampliada": "../resultados/diagnostico_68_meses/"
+  },
+  "validaciones_historicas": ["validacion_historica_11_meses.json", "validacion_historica_68_meses.json"],
+  "exclusiones_del_paquete": ["CSV originales de vuelos", "indices completos linaje_registros.csv.gz", "datasets curados no disponibles", "artefactos de modelos y dashboard no disponibles"],
+  "manifiestos_historicos": {
+    "conservados_sin_reescritura": true,
+    "pueden_referenciar_artefactos_no_incluidos": true,
+    "rutas": "entorno original de ejecucion",
+    "alcance": "evaluaciones historicas; no certifican la nueva redaccion ni la integridad completa de esta carpeta reducida"
+  },
+  "estado_cierre": "documentacion del rol entregada; dependencias tecnicas registradas",
+  "pendientes": "../docs/15_pendientes_dependencias.md"
+}

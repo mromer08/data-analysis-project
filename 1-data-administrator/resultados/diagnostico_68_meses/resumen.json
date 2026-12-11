@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "inicio_utc": "2026-12-11T01:44:46.070602+00:00",
+  "fin_utc": "2026-12-11T01:57:29.172391+00:00",
+  "python": "3.13.5",
+  "archivos": 68,
+  "filas": 34128132,
+  "filas_estructura_valida": 34128132,
+  "filas_estructura_invalida": 0,
+  "bytes_fuente": 15381006985,
+  "campos_documentados": 109,
+  "periodos_esperados": 132,
+  "periodos_observados": 68,
+  "periodos_sin_registros": 64,
+  "periodos_fuera_alcance": [],
+  "estados": {
+    "regular": 33479969,
+    "cancelado": 568720,
+    "desviado": 79443
+  },
+  "clave_candidata": [
+    "FlightDate",
+    "Reporting_Airline",
+    "Flight_Number_Reporting_Airline",
+    "OriginAirportID",
+    "DestAirportID",
+    "CRSDepTime"
+  ],
+  "duplicados": {
+    "grupos_duplicados_exactos": 0,
+    "duplicados_exactos_excedentes": 0,
+    "registros_en_huellas_repetidas": 0,
+    "colisiones_sha256": 0,
+    "grupos_clave_repetida": 0,
+    "registros_en_clave_repetida": 0,
+    "excedentes_clave_repetida": 0,
+    "registros_clave_completa": 34128131,
+    "claves_distintas_completas": 34128131
+  },
+  "controles": {
+    "Q01": {
+      "evaluados": 34128132,
+      "incumplimientos": 0
+    },
+    "Q02": {
+      "evaluados": 34128132,
+      "incumplimientos": 0
+    },
+    "Q03": {
+      "evaluados": 34128132,
+      "incumplimientos": 0
+    },
+    "Q04": {
+      "evaluados": 135396529,
+      "incumplimientos": 0
+    },
+    "Q05": {
+      "evaluados": 202844905,
+      "incumplimientos": 0
+    },
+    "Q06": {
+      "evaluados": 33580853,
+      "incumplimientos": 0
+    },
+    "Q07": {
+      "evaluados": 33479969,
+      "incumplimientos": 0
+    },
+    "Q08": {
+      "evaluados": 79443,
+      "incumplimientos": 0
+    },
+    "Q09": {
+      "evaluados": 568720,
+      "incumplimientos": 0
+    },
+    "Q10": {
+      "evaluados": 34128132,
+      "incumplimientos": 1
+    },
+    "Q11": {
+      "evaluados": 34128132,
+      "incumplimientos": 0
+    },
+    "Q12": {
+      "evaluados": 33479969,
+      "incumplimientos": 0
+    },
+    "Q13": {
+      "evaluados": 1050858770,
+      "incumplimientos": 0
+    },
+    "Q14": {
+      "evaluados": 302193409,
+      "incumplimientos": 2
+    },
+    "Q15": {
+      "evaluados": 34128132,
+      "incumplimientos": 0
+    }
+  },
+  "originales_modificados": false,
+  "limpieza_aplicada": false
+}

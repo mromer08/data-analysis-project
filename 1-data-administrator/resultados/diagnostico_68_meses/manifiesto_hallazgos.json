@@ -1,0 +1,8 @@
+{
+  "manifiesto_diagnostico_sha256": "33cc3c38e500bceab82d2fbfef8661f093332a7bf45fbd0bed8d5fd3bbeea879",
+  "codigo_sha256": "89cce49d8e4cba2ac91629d3ef79a102e35c166413f78c2bd7bbea2a0827a1f9",
+  "casos": 2,
+  "evidencia_sha256": "fc718204a014a0f7477a929a493c485108d8983122137d52a3d6e4baeef653e2",
+  "documento_sha256": "c3be8ab2b4ba2d1850f66c141ab38f83bef1b648fd1d9692aa8755f1d46021ea",
+  "ajuste_documental_sha256": "42869bcd2778f6a43a1fe421acdd52dcbf9cd510b0ceb70d2f240c709c9eab72"
+}

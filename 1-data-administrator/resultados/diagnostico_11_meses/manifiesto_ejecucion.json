@@ -1,0 +1,134 @@
+{
+  "version": "1.0.0",
+  "fecha_local": "2026-12-10T18:42:09.367984-06:00",
+  "inicio_utc": "2026-12-11T00:42:09.367984+00:00",
+  "fin_utc": "2026-12-11T00:47:45.225820+00:00",
+  "argumentos": {
+    "data_dir": "data",
+    "output_dir": "data_administrator/resultados",
+    "start_year": "2011",
+    "end_year": "2021"
+  },
+  "readme_sha256": "0ba795b87d903d1b556ea93c19924cab0d240deb478e53a2f551b37ea6686867",
+  "codigo_sha256": {
+    "catalogo.py": "a64b4e562517e0a08b89ac3fe7ce2f7177af0dce93cadff8637e1c6cb1e62cc6",
+    "diagnostico.py": "7bafdc0ab4576bc780c2b1f479f5060e90c5c1dc6c186338370f13445c45e0be",
+    "generar_documentacion.py": "3a13c2c99e913334d1778e9b72781e0eb73f4942bb4f2e23bee98168c7b5d91a",
+    "verificar_entrega.py": "ba98a5b10508cc16458920db2c5eec4620b6a512a769002489357adaebe36955"
+  },
+  "fuentes": [
+    {
+      "id_archivo": "F001",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2011_12.csv",
+      "sha256": "a603a61fe297bbb704a874369bffdd4ea2de8a16e51cf98ecdbbad1b0472411f"
+    },
+    {
+      "id_archivo": "F002",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2012_12.csv",
+      "sha256": "bc52f7f35cb67559d69dc64284296687f774827c2438166400a097f1d3594220"
+    },
+    {
+      "id_archivo": "F003",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2013_12.csv",
+      "sha256": "55371a485be06153fec4a754f1165e8f873b7f3d3b5ffcfda44ebbc2e0741dc3"
+    },
+    {
+      "id_archivo": "F004",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2014_12.csv",
+      "sha256": "da682179ee5b98ece3e069f20080e9d3e885fe022b770b81d2fe726016bac35f"
+    },
+    {
+      "id_archivo": "F005",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2015_12.csv",
+      "sha256": "36a2025737254cccbb4083cd37bd141d553e043462287dfbd0c579d040d0125e"
+    },
+    {
+      "id_archivo": "F006",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2016_12.csv",
+      "sha256": "c47038168c21014e63f9e3a039a626ce00599d9aaad4e3d96d307c5b8d61c585"
+    },
+    {
+      "id_archivo": "F007",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2017_12.csv",
+      "sha256": "327a83dca043f53c33e28f11664df6e4f01f02b06cd160a392a4a6c4e5b6d0b7"
+    },
+    {
+      "id_archivo": "F008",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2018_12.csv",
+      "sha256": "59f3e13da6899583012c57e5ce0f8d9eb9c0f8b6bf36471d79f3de6a59ecae7b"
+    },
+    {
+      "id_archivo": "F009",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2019_12.csv",
+      "sha256": "3d75e8796070678fd39875b3538362f51717baae3d7d607b20fc2f91f56bc0bf"
+    },
+    {
+      "id_archivo": "F010",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_12.csv",
+      "sha256": "429c47cdd49b7d75eec9b9244c8b1288edd132506203e37d2d1e70e1ac1eccc7"
+    },
+    {
+      "id_archivo": "F011",
+      "archivo": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_12.csv",
+      "sha256": "964993e5902d27e2ff3e29334cf8d0ccf1e0a86d809b01a835b473f67a067c0e"
+    }
+  ],
+  "artefactos": {
+    "ausencias_por_contexto.csv": {
+      "bytes": 173586,
+      "sha256": "e02e8075a0156bff26ee76dc7a33c71f85995daa9a9dcb9211a1abfca160cae4"
+    },
+    "cobertura_mensual.csv": {
+      "bytes": 4977,
+      "sha256": "67fa4fb3b1a4452f96c2a50213dd51c9668d179b06e8221f8da41d10340416b3"
+    },
+    "colisiones_clave.csv": {
+      "bytes": 50,
+      "sha256": "84a2688ac6820be91f8338fc5f1d0de213f5b24144ddfbb4fe02003c2391286f"
+    },
+    "controles_calidad.csv": {
+      "bytes": 174975,
+      "sha256": "38ac1064d886600f6608db3349f61fd98ab241838e966e2e3519eb065654dd2b"
+    },
+    "diccionario_datos.csv": {
+      "bytes": 52350,
+      "sha256": "6bd47bc6babd63feabbeef88c2c19e46918a04163db5752506dc5a938f887e25"
+    },
+    "duplicados_exactos.csv": {
+      "bytes": 72,
+      "sha256": "7449dbb5602814172b77b5a09112048c94a784d27a9befa5025189aea934a184"
+    },
+    "esquemas.json": {
+      "bytes": 27965,
+      "sha256": "00a3f1df2dbf3e99149b3c151ffa8263b58b2fae235297a26a821661cf6ce72d"
+    },
+    "estados_vuelo.csv": {
+      "bytes": 165,
+      "sha256": "07a24112e3a4bc95972e52c2c34af3a67d9afef2acc860e0bb5276633240e49d"
+    },
+    "frecuencias_columnas.csv.gz": {
+      "bytes": 305530,
+      "sha256": "a6cbb809b73198af5f78bf7964fd6db52fc0434deec8aea47a05754604a38a94"
+    },
+    "inventario_archivos.csv": {
+      "bytes": 5914,
+      "sha256": "e67c8ba1d414042a87b516ac5feb455dea70cd7fff1a8866bf0b17d3331fc0a0"
+    },
+    "linaje_registros.csv.gz": {
+      "bytes": 231656744,
+      "sha256": "55a8fd3522535da9b5a5804c5b9b470eb37089b732f3640228e3822e49de890a"
+    },
+    "perfil_columnas.csv": {
+      "bytes": 16048,
+      "sha256": "b4c29e3d3d619b2892a4c7ccb77ce7430d195c4c142d7cecb1775aa839942750"
+    },
+    "perfil_por_archivo.csv": {
+      "bytes": 170668,
+      "sha256": "5b60d1109e389491a37715f0a37444c208332b73b54cc1a786a8978a893daf6d"
+    },
+    "resumen.json": {
+      "bytes": 2271,
+      "sha256": "c110b87499d75eeaf2084d0a75fb814fabe3d1cd666a4cdbbc98ae7f8a469e5b"
+    }
+  }
+}
