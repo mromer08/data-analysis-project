@@ -1,5 +1,5 @@
 id,indicador,origen,poblacion,numerador,denominador,formula,unidad,agregacion,valor_referencia_2011_2021,estado_validacion,observacion_bi
-K01,Volumen programado evaluable,contrato 08,B,N_B,,N_B,Operaciones de B,suma,66794677 (incluye filas excluidas por contrato),validado con observación,"El EDA no aplica las exclusiones v1.1 (claves repetidas, clave incompleta, estados 1/1); N_B v1.1 se toma del SQL con elegible_b, no restando motivos"
+K01,Volumen programado evaluable,contrato 08,B,N_B,,N_B,Operaciones de B,suma,66794655 (contrato v1.1; EDA 66794677),validado con observación,"El EDA no aplica las exclusiones v1.1 (22 filas: claves repetidas, clave incompleta, estados 1/1); N_B v1.1 sale del SQL con elegible_b, no restando motivos (OBS-03)"
 K02,Llegadas evaluables,contrato 08,R,N_R,,N_R,Operaciones de R,suma,"65347026 (EDA, sin exclusiones v1.1)",validado con observación,Valor oficial contrato v1.1: 65347021 (verificado por el predictivo); los 5 registros salen de claves repetidas y clave incompleta; ver OBS-01
 K03,Puntualidad de llegada,contrato 08,R,N_P,N_R,100 × N_P / N_R,Porcentaje,cociente de sumas,81.83,validado,KPI principal de puntualidad por aerolínea
 K04,Llegadas retrasadas,contrato 08,R,N_T,N_R,100 × N_T / N_R,Porcentaje,cociente de sumas,18.17,validado,K03 + K04 = 100 % en cualquier corte

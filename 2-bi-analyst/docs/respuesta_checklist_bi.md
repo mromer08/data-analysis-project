@@ -28,7 +28,8 @@
 Además, para el rol BI del enunciado ("mockups y wireframes del dashboard"):
 
 - los wireframes están en [../wireframes](../wireframes/README.md);
-- el mockup interactivo está en [../mockups](../mockups/README.md).
+- el mockup interactivo está en [../mockups](../mockups/README.md);
+- la carga y la guía de construcción del tablero en Looker Studio están en [../looker](../looker/README.md).
 
 Las pruebas de validación con stakeholders se registran en [06_registro_validacion.md](06_registro_validacion.md).
 

@@ -35,6 +35,7 @@ Cierra la parte documental de **P05** (modelo físico y catálogos) y **P15** (a
 | [scripts/](scripts) | Descarga, filtrado y validación de la entrega. |
 | [wireframes/](wireframes/README.md) | Siete páginas del dashboard en esquema de texto. |
 | [mockups/](mockups/README.md) | Mockup interactivo de las siete páginas con datos reales del repositorio y cortes ilustrativos marcados. |
+| [looker/](looker/README.md) | Tablero en Looker Studio: carga en BigQuery, vistas `lk_*`, conciliación, campos calculados y guía página por página. |
 
 ## Decisiones principales
 
@@ -57,7 +58,7 @@ python scripts/preparar_datos_mockup.py      # datos del mockup -> mockups/datos
 
 ## Limitaciones
 
-- **El modelo físico (DDL), la carga, los agregados y el tablero publicado no se han construido.** Le corresponden a Data Engineering y a la siguiente iteración de BI. Los criterios de aceptación están definidos, pero no se han ejecutado.
+- **Tablero publicado, aceptación pendiente.** El tablero está en Looker Studio (https://datastudio.google.com/reporting/cbbd36d6-857a-4ca6-b3c1-1fbeaeed915d) sobre BigQuery sandbox, cuyas tablas vencen a los 60 días ([looker/](looker/README.md)). Falta ejecutar formalmente TC01–TC12 sobre él y documentar la operación.
 - **K12–K22 están propuestos.** Se validan cuando haya valores SQL.
 - **El umbral de rutas es provisional.**
 - **Origen de los códigos del filtrado.** Los códigos Grupo 3 salen del agregado por aeropuerto de llegada, por lo que el ETL debe resolver contra los catálogos raw.

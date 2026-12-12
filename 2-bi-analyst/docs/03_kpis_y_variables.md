@@ -21,7 +21,7 @@ Se revisó cada indicador de [08_poblaciones_kpis_variables.md](../../1-data-adm
 
 | ID | Indicador | Fórmula | Valor 2011–2021 | Resultado | Observación BI |
 | --- | --- | --- | --- | --- | --- |
-| K01 | Volumen programado evaluable | N_B | 66.794.677 | Validado con observación | El valor del EDA no aplica todas las exclusiones del contrato v1.1: 8 filas de claves repetidas, 1 clave incompleta y 13 estados 1/1. El N_B v1.1 se toma del SQL con `elegible_b`. No se obtiene restando los motivos, porque una fila puede acumular varios. |
+| K01 | Volumen programado evaluable | N_B | **66.794.655** (contrato v1.1). Referencia del EDA: 66.794.677 | Validado con observación | El valor del EDA no aplica las exclusiones del contrato v1.1: 8 filas de claves repetidas, 1 clave incompleta y 13 estados 1/1 (22 filas). El N_B v1.1 sale del SQL con `elegible_b`, no restando motivos, porque una fila puede acumular varios. Confirmado con los agregados de Data Engineering ([OBS-03](06_registro_validacion.md#2-observaciones)). |
 | K02 | Llegadas evaluables | N_R | **65.347.021** (v1.1) | Validado con observación | El EDA reporta 65.347.026 porque no aplica v1.1. Los 5 registros de diferencia salen de las claves repetidas y la clave incompleta. Los 13 estados 1/1 no afectan R, porque R exige Cancelled=0. El predictivo verificó el valor v1.1 sobre los 132 meses; su 65.347.019 es R v1.1 con horario programado completo. Observación OBS-01 del [registro de validación](06_registro_validacion.md). |
 | K03 | Puntualidad de llegada | 100 × N_P / N_R | 81,83 % | Validado | KPI principal por aerolínea. |
 | K04 | Llegadas retrasadas | 100 × N_T / N_R | 18,17 % | Validado | K03 + K04 = 100 % en cualquier corte (prueba TC07). |

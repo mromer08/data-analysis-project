@@ -26,7 +26,7 @@ El tablero se acepta **contra consultas SQL sobre la misma versión de datos y r
 
 | ID | Caso | Consulta o acción | Resultado esperado |
 | --- | --- | --- | --- |
-| TC01 | Totales 2011–2021 | Sin filtros: K01–K11 | Igual a SQL. N_R = **65.347.021** (contrato v1.1, OBS-01). Contraste con [indicadores_contrato_K.csv](../../3-data-analyst-descriptivo/resultados/indicadores_contrato_K.csv): K03 ≈ 81,83 %, K07 ≈ 80,05 %. La diferencia solo puede venir de las filas excluidas por P02 |
+| TC01 | Totales 2011–2021 | Sin filtros: K01–K11 | Igual a SQL. N_B = **66.794.655** y N_R = **65.347.021** (contrato v1.1, OBS-01 y OBS-03). Contraste con [indicadores_contrato_K.csv](../../3-data-analyst-descriptivo/resultados/indicadores_contrato_K.csv): K03 ≈ 81,83 %, K07 ≈ 80,05 %. La diferencia solo puede venir de las 22 filas fuera de B (claves repetidas y clave incompleta de P02, estado compuesto de P03) |
 | TC02 | Serie anual | K03, K05 y K07 por año | Igual a SQL. 2011–2017 concilia con [validacion_vs_resumen_oficial.csv](../../3-data-analyst-descriptivo/resultados/validacion_vs_resumen_oficial.csv) |
 | TC03 | Corte aerolínea-año | AA en 2015 y DL en 2019 | Igual a SQL |
 | TC04 | Origen vs destino | ATL como origen y como destino en 2019 | Valores distintos. Cada uno igual a su SQL. La suma de vuelos de todos los orígenes = suma de todos los destinos = N_B |

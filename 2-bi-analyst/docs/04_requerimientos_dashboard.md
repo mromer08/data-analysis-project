@@ -122,13 +122,15 @@ Reglas:
 
 No hacen falta Looker Studio Pro ni conectores de pago.
 
+La carga, las vistas de consumo y la guía de construcción están en [looker/](../looker/README.md).
+
 ## 6. Requerimientos de consumo y actualización
 
 | Aspecto | Requerimiento |
 | --- | --- |
 | Fuente de verdad | PostgreSQL 17 en Docker (Data Engineering): `fact_vuelos`, dimensiones y agregados, con las mismas vistas usadas en la aceptación |
-| Publicación para Looker Studio | Looker Studio corre en la nube y no alcanza un PostgreSQL local en Docker. Los agregados y las dimensiones se exportan a **BigQuery (sandbox gratuito)** como fuente principal. La alternativa es cargarlos como CSV en Looker Studio. Google Sheets no sirve para `agg_ruta_mensual` por su límite de celdas |
-| Precaución del sandbox | Las tablas del sandbox de BigQuery expiran por defecto a los 60 días. Hay que reexportar antes de la presentación o quitar la expiración. Los límites se verifican al implementar |
+| Publicación para Looker Studio | Looker Studio corre en la nube y no alcanza un PostgreSQL local en Docker. **Decidido: BigQuery sandbox.** Se suben los Parquet de `data/datos/bi` del paquete de Data Engineering y se crean las vistas `lk_*` ([looker/01](../looker/01_carga_bigquery.md)). Google Sheets y la subida CSV de Looker no alcanzan para `v_bi_ruta_mensual` (972.177 filas × 58 columnas) |
+| Precaución del sandbox | Las tablas del sandbox de BigQuery expiran a los 60 días de creadas. Hay que recargarlas antes de la presentación. Los archivos pesan menos de 100 MB cada uno (límite de subida de la consola) y el total, unos 185 MB, queda dentro de los 10 GB del sandbox |
 | Formato de intercambio | CSV UTF-8 o Parquet desde las vistas de publicación, con nombres en snake_case y el mismo esquema del [diccionario del modelo](../modelo/diccionario_modelo.csv) |
 | Frecuencia de actualización | Por versión: los datos 2011–2021 son históricos y no cambian. Se republica solo si cambia la versión de datos, de reglas (contrato 1.x) o de catálogos |
 | Frescura en Looker Studio | Caché de 12 horas (valor por defecto). Se fuerza la actualización tras cada republicación |
