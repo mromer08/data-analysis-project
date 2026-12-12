@@ -31,6 +31,9 @@ Decisiones:
 | [01_carga_bigquery.md](01_carga_bigquery.md) | Proyecto, dataset y tablas a subir, vistas y conciliación |
 | [02_fuentes_y_campos.md](02_fuentes_y_campos.md) | Fuentes de Looker, tipos de campo, fórmulas K01–K22 y umbrales de ranking |
 | [03_paginas.md](03_paginas.md) | Las siete páginas: gráficos, controles y textos fijos |
+| [04_operacion.md](04_operacion.md) | Monitoreo y operación: calendario, recarga, controles, alertas y vuelta atrás |
+| [manual_construccion_tablero.docx](manual_construccion_tablero.docx) | Versión Word de 01–03 (carga, fuentes y campos, páginas) |
+| [manual_operacion_tablero.docx](manual_operacion_tablero.docx) | Versión Word de 04 (operación) |
 | [sql/vistas_looker.sql](sql/vistas_looker.sql) | Vistas `lk_*` en BigQuery |
 | [sql/conciliacion.sql](sql/conciliacion.sql) | 38 controles contra las vistas de indicadores de Data Engineering |
 | [sql/excluidos_b_duckdb.sql](sql/excluidos_b_duckdb.sql) | Extrae las 22 filas fuera de B del dataset descriptivo |
@@ -53,8 +56,8 @@ Decisiones:
 
 ## Pendiente
 
-1. Contrastar las tarjetas con `v_kpi_anual` y `v_kpi_anual_aerolinea` (TC01–TC18, siguiente ítem).
-2. Manual de operación: recarga antes de los 60 días, alertas y vuelta atrás.
+1. TC01–TC18 ejecutados ([07](../docs/07_ejecucion_tc.md)): 17 de 18 aprobados; falta confirmar TC18 con la vista `lk_excluidos` corregida.
+2. Recargar el sandbox antes del 2 de febrero de 2027 ([04](04_operacion.md)).
 
 ## Diferencias con los wireframes
 

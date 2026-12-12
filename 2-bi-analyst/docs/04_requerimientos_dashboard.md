@@ -135,5 +135,5 @@ La carga, las vistas de consumo y la guía de construcción están en [looker/](
 | Frecuencia de actualización | Por versión: los datos 2011–2021 son históricos y no cambian. Se republica solo si cambia la versión de datos, de reglas (contrato 1.x) o de catálogos |
 | Frescura en Looker Studio | Caché de 12 horas (valor por defecto). Se fuerza la actualización tras cada republicación |
 | Trazabilidad visible | El pie de cada página muestra version_datos, version_reglas, fecha de publicación y "Fuente: BTS TranStats, Reporting Carrier On-Time Performance" |
-| Monitoreo mínimo por publicación | 132 meses presentes. `SUM(n_b)` igual a SQL. Claves -1 desconocidas = 0 o reportadas. K03 total igual al valor aceptado |
+| Monitoreo mínimo por publicación | 132 meses presentes. `SUM(n_b)` igual a SQL. Claves -1 desconocidas = 0 o reportadas. K03 total igual al valor aceptado. Procedimiento en [looker/04](../looker/04_operacion.md) |
 | Acceso | Lectura pública del tablero. La edición queda en el equipo. Las credenciales de BigQuery no se embeben en el repositorio |

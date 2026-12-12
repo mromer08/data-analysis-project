@@ -55,10 +55,10 @@ El enunciado pide pruebas de validación con compañeros. Cada sesión revisa lo
 
 | Stakeholder | Rol | Qué valida | Estado |
 | --- | --- | --- | --- |
-| Manuel | Data Administrator | Poblaciones B/R, fórmulas K01–K11, exclusiones y trazabilidad (CA01–CA06, CA10) | Pendiente |
-| Mariano | Data Engineering | Modelo físico, claves, cargas, agregados y SQL de referencia (TC13–TC17) | Pendiente |
-| Arturo Monterroso | Data Analyst descriptivo | Coherencia con los hallazgos del EDA (TC01–TC04, TC10) | Pendiente |
-| Luis Monterroso | Data Analyst predictivo | Coherencia de R y de las variables de calendario (TC01, TC09) | Parcial: R y calendario conformes, K02 corregido (OBS-01). Prueba completa pendiente del SQL y el tablero |
+| Manuel | Data Administrator | Poblaciones B/R, fórmulas K01–K11, exclusiones y trazabilidad (CA01–CA06, CA10) | Aprobado (2026-12-12, [06](06_registro_validacion.md#3-aceptación-final)) |
+| Mariano | Data Engineering | Modelo físico, claves, cargas, agregados y SQL de referencia (TC13–TC17) | Aprobado (2026-12-12, [06](06_registro_validacion.md#3-aceptación-final)) |
+| Arturo Monterroso | Data Analyst descriptivo | Coherencia con los hallazgos del EDA (TC01–TC04, TC10) | Aprobado (2026-12-12, [06](06_registro_validacion.md#3-aceptación-final)) |
+| Luis Monterroso | Data Analyst predictivo | Coherencia de R y de las variables de calendario (TC01, TC09) | Aprobado (2026-12-12, [06](06_registro_validacion.md#3-aceptación-final)) |
 
 Cada observación se registra en el [registro de validación](06_registro_validacion.md) con su fecha, quién la hizo, el caso afectado y la resolución. La aceptación final requiere todos los TC en verde, o una limitación documentada y aprobada.
 

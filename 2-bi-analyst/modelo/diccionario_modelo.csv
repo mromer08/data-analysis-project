@@ -23,7 +23,7 @@ fact_vuelos,hora_aterrizaje,SMALLINT,degenerada,si,WheelsOn,HHMM local original
 fact_vuelos,hora_primera_salida,SMALLINT,degenerada,si,FirstDepTime,HHMM de la primera salida de puerta si hubo retorno
 fact_vuelos,elegible_b,BOOLEAN,bandera,no,derivada contrato 08,Pertenece a la población B
 fact_vuelos,elegible_r,BOOLEAN,bandera,no,derivada contrato 08,Pertenece a la población R
-fact_vuelos,elegible_s,BOOLEAN,bandera,no,derivada BI (K12–K13),Salida evaluable: B y Cancelled=0 y DepDelay/DepDel15 coherentes
+fact_vuelos,elegible_s,BOOLEAN,bandera,no,derivada BI (K12–K13),"Salida evaluable: B y Cancelled=0 y DepDelay, DepDelayMinutes y DepDel15 presentes y coherentes (DepDel15=1 si y solo si DepDelay>=15); incluye desviados"
 fact_vuelos,motivos_exclusion,TEXT[],bandera,no,derivada contrato 08,Todos los motivos de exclusión; vacío si ninguno
 fact_vuelos,clave_duplicada,BOOLEAN,bandera,no,derivada contrato 08,Clave candidata repetida con contenido distinto
 fact_vuelos,sin_dato_llegada,BOOLEAN,bandera,no,derivada contrato 08,Regular sin terna de llegada completa

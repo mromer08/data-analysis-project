@@ -121,10 +121,15 @@ LEFT JOIN (
  AND SAFE_CAST(m.clave_nivel AS INT64) = ap.airport_id;
 
 -- 22 filas fuera de B (tabla excluidos_b cargada desde looker/datos/excluidos_b.csv).
+-- Lleva aerolinea y periodo_comparacion para responder a los controles globales.
 CREATE OR REPLACE VIEW bts_grupo3.lk_excluidos AS
-SELECT fecha,
-       DATE_TRUNC(fecha, MONTH) AS fecha_mes,
-       EXTRACT(YEAR FROM fecha) AS anio,
-       codigo_aerolinea, numero_vuelo, origen_codigo, destino_codigo,
-       motivos_exclusion, motivo_principal
-FROM bts_grupo3.excluidos_b;
+SELECT e.fecha,
+       DATE_TRUNC(e.fecha, MONTH) AS fecha_mes,
+       EXTRACT(YEAR FROM e.fecha) AS anio,
+       IF(EXTRACT(YEAR FROM e.fecha) <= 2019, '2011-2019', '2020-2021') AS periodo_comparacion,
+       e.codigo_aerolinea, a.aerolinea, e.numero_vuelo, e.origen_codigo, e.destino_codigo,
+       e.motivos_exclusion, e.motivo_principal
+FROM bts_grupo3.excluidos_b AS e
+LEFT JOIN (
+  SELECT DISTINCT codigo_aerolinea, aerolinea FROM bts_grupo3.lk_contexto
+) AS a USING (codigo_aerolinea);

@@ -423,8 +423,8 @@ function dDistribucion() {
 function pProgReal() {
   const T = D.totales_periodo, s = T.salida, l = T.llegada;
   const tiles = [
-    tile("K12 Puntualidad de salida", "S", fmtP(s.puntual / s.n), `de ${fmtN(s.n)} salidas · 2011–2021`),
-    tile("K13 Demora media de salida", "S", fmtM(s.suma_min / s.n), `2011–2021`),
+    tile("K12 Puntualidad de salida (aprox.)", "S", fmtP(s.puntual / s.n), `aprox.: ${fmtN(s.n)} salidas con DepDelay · 2011–2021`),
+    tile("K13 Demora media de salida (aprox.)", "S", fmtM(s.suma_min / s.n), `aprox.: salidas con DepDelay · 2011–2021`),
     tile("K09 Diferencia con signo", "R", fmtM(l.suma_signo / l.n), `llegada · 2011–2021`),
     tile("K18 Duración real − prog.", "R", "−4,6 min", "negativo = vuela más rápido", null, false),
     tile("K19 Recuperación en vuelo", "R", "+5,0 min", "DepDelay − ArrDelay", null, false),

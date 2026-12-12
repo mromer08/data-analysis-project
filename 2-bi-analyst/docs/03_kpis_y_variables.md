@@ -65,7 +65,19 @@ Reglas comunes, iguales a las del contrato:
 - Las tasas se agregan como cociente de sumas, nunca como promedio de porcentajes.
 - K16 usa las condiciones exactas de `causas_evaluables`: tolerancia de 0,5 min y ninguna causa ausente completada con cero.
 - K20 contextualiza el código D en 2020 según el [documento 17](../../1-data-administrator/docs/17_codigos_y_referencias.md), sin reclasificarlo.
-- Los KPIs K12–K22 quedan en estado **propuesto** hasta que Data Engineering entregue los valores SQL. Ese contraste está previsto en [05](05_criterios_aceptacion.md).
+- **K12–K22 están validados contra SQL** ([catalogo_kpis.csv](../metadatos/catalogo_kpis.csv)). Los valores de Data Engineering (CG16) coinciden con el recálculo independiente de Luis Monterroso y con `v_kpi_global` (OBS-05). Para 2011–2021:
+  - K12 82,34 %
+  - K13 12,04 min
+  - K14 62,49 %
+  - K15 0,89 %
+  - K16: avión tardío 39,52 %, aerolínea 32,15 %, NAS 23,22 %, clima 4,96 % y seguridad 0,16 %
+  - K17 16,12 min
+  - K18 −4,89 min
+  - K19 4,89 min
+  - K20: A 25,97 %, B 40,95 %, C 14,61 % y D 18,48 %
+  - K21 0,60 %
+  - K22 796.882.557 min
+- **K18 y K19 son el mismo indicador con signo opuesto.** ArrDelay − DepDelay = ActualElapsedTime − CRSElapsedTime, así que K19 = −K18 por construcción. Se conservan los dos porque responden preguntas distintas (duración frente a recuperación del retraso), y el tablero lo explica en la página 5.
 
 ## 3. Variables derivadas necesarias para el dashboard
 

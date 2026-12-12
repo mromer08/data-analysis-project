@@ -54,7 +54,7 @@ Estas notas no se repiten en pantalla. El tablero final las incluye como texto d
 
 - **Poblaciones.** Cada tarjeta indica su población entre paréntesis (B, R o S).
 - **Exclusiones.** Los registros excluidos (8, 1 y 13) son los citados en la validación de K01. El tablero los toma de `elegible_b`.
-- **K12 y K13.** Usan todas las salidas con DepDelay informado. La población S exacta la materializa Data Engineering.
+- **K12 y K13 son aproximaciones históricas (OBS-04).** El mockup usa todas las salidas con DepDelay informado (82,33 % y 12,07 min). Los valores sobre la población S materializada están en el tablero y el catálogo: 82,34 % y 12,04 min.
 - **Aerolíneas regionales.** Desde 2018 hay aerolíneas regionales que no reportan en esta fuente.
 - **Códigos reutilizados.** Para EV, 9E, MQ, OH y YX se muestra el operador vigente en el último año del filtro.
 - **WeatherDelay.** Es demora atribuida al clima, no una observación meteorológica. Las causas son autorreportadas y prorrateadas por BTS.

@@ -18,12 +18,15 @@ Cierra la parte documental de **P05** (modelo físico y catálogos) y **P15** (a
 
 | Ruta | Contenido |
 | --- | --- |
+| [DOCUMENTO_CRISP_DM.md](DOCUMENTO_CRISP_DM.md) | Aporte de BI en las seis fases CRISP-DM, para el documento del grupo. |
+| [docs/08_sintesis_presentacion.md](docs/08_sintesis_presentacion.md) | Cinco láminas y guion de demostración para la presentación final. |
 | [docs/respuesta_checklist_bi.md](docs/respuesta_checklist_bi.md) | Índice de los 18 puntos del checklist del rol y dónde se responde cada uno. |
 | [docs/01_modelo_dimensional.md](docs/01_modelo_dimensional.md) | Diagrama, granularidad, tablas, campos y medidas, claves y cardinalidades. |
 | [docs/02_mapeo_y_catalogos.md](docs/02_mapeo_y_catalogos.md) | Mapeo BTS → modelo, catálogos Get Lookup Table y conservación histórica (SCD2). |
 | [docs/03_kpis_y_variables.md](docs/03_kpis_y_variables.md) | Validación de K01–K11, KPIs adicionales K12–K22 y variables derivadas. |
 | [docs/04_requerimientos_dashboard.md](docs/04_requerimientos_dashboard.md) | Filtros y niveles, umbrales de ranking, mapas, agregados, herramienta, consumo y actualización. |
 | [docs/05_criterios_aceptacion.md](docs/05_criterios_aceptacion.md) | Criterios CA01–CA13, casos de prueba TC01–TC18 y validación con stakeholders. |
+| [docs/07_ejecucion_tc.md](docs/07_ejecucion_tc.md) | Ejecución de TC01–TC18 sobre el tablero publicado: esperado (SQL), leído y resultado. |
 | [docs/06_registro_validacion.md](docs/06_registro_validacion.md) | Registro de sesiones y observaciones de los stakeholders, con su resolución. |
 | [modelo/modelo_estrella.mmd](modelo/modelo_estrella.mmd) | Diagrama Mermaid del modelo completo. |
 | [modelo/diccionario_modelo.csv](modelo/diccionario_modelo.csv) | Cada campo de cada tabla: tipo SQL, rol, nulabilidad, origen y descripción. |

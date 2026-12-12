@@ -84,3 +84,7 @@ La actualización de contratos o catálogos genera una versión documental y un 
 Los generadores históricos se conservan sin cambios. Sus textos genéricos no certifican cobertura ni ausencia de colisiones: la interpretación debe contrastarse con resumen, cobertura y CSV. GENERAL utiliza la redacción revisada de la versión 1.1 y los diccionarios contractuales; no sobrescribe los manifiestos históricos ni presenta el fallo de enlace externo como una verificación final satisfactoria.
 
 La política de monitoreo exige revisar cobertura, estructura, estados, ausencias, identidad y reconciliaciones en cada publicación. Esta política no equivale a una automatización programada, alertas desplegadas o permisos de base de datos ya configurados.
+
+## Tablero BI
+
+El tablero de Looker Studio (BI) lee los agregados de Data Engineering cargados en BigQuery sandbox. Las tablas vencen a los 60 días: la próxima recarga es antes del 2 de febrero de 2027. La recarga, los controles por publicación, las señales de problema y la vuelta atrás están en el [manual de operación del tablero](../../2-bi-analyst/looker/04_operacion.md).
