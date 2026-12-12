@@ -51,9 +51,9 @@ Data Engineering implementó el modelo y pasó TC13–TC17: uniones, claves, SCD
 
 **Conciliación de la carga.** Antes de construir el tablero, la carga en BigQuery se concilió con 38 controles contra las vistas de indicadores de Data Engineering. Todos dieron diferencia 0.
 
-**Prueba del tablero publicado.** Se ejecutaron TC01–TC18 comparando lo que muestra el tablero con el SQL. Resultado: **17 de 18 aprobados** ([ejecución](docs/07_ejecucion_tc.md)). Las tarjetas, las series, los rankings, el mapa y las cuotas coinciden con el SQL a dos decimales, incluso con filtros combinados (por ejemplo, AA + julio de 2019 + rol de origen).
+**Prueba del tablero publicado.** Se ejecutaron TC01–TC18 comparando lo que muestra el tablero con el SQL. Resultado: **18 de 18 aprobados** ([ejecución](docs/07_ejecucion_tc.md)). Las tarjetas, las series, los rankings, el mapa y las cuotas coinciden con el SQL a dos decimales, incluso con filtros combinados (por ejemplo, AA + julio de 2019 + rol de origen).
 
-**Defecto encontrado y corregido.** La tabla de excluidos no respondía al filtro de aerolínea (OBS-06). Se corrigió la vista; falta confirmarlo en el tablero.
+**Defecto encontrado y corregido.** La tabla de excluidos no respondía al filtro de aerolínea (OBS-06). Se corrigió la vista y se repitió TC18 en el tablero: aprobado.
 
 **Aprobación de los stakeholders.** Manuel, Mariano, Arturo y Luis aprobaron el tablero el 12 de diciembre de 2026 ([registro](docs/06_registro_validacion.md)). Aceptaron dos limitaciones:
 - K11 se muestra precalculado y no responde a filtros.

@@ -6,13 +6,13 @@
 
 ## Resumen
 
-**17 de 18 casos aprobados.** Cuatro llevan una nota:
+**18 de 18 casos aprobados.** Cuatro llevan una nota:
 - **TC05:** prueba adaptada.
 - **TC09:** K11 fijo, sin K10 automático.
 - **TC11:** lectura visual.
 - **TC12:** el mapa aplica el umbral.
 
-TC18 tiene los datos conformes. Falta confirmar en el tablero que la tabla de excluidos responda al filtro de aerolínea con la vista corregida (OBS-06).
+TC18 quedó aprobado el 12 de diciembre de 2026: con la vista corregida, la tabla de excluidos responde al filtro de aerolínea (OBS-06, confirmado por Fernando Rodriguez).
 
 Las desviaciones de TC09 y TC12 requieren la aprobación de los stakeholders ([05](05_criterios_aceptacion.md), regla de cierre).
 
@@ -47,11 +47,11 @@ Las desviaciones de TC09 y TC12 requieren la aprobación de los stakeholders ([0
 | TC15 | — | Modelo | EV: Atlantic Southeast Airlines en 2011, ExpressJet Airlines Inc. en 2015 | [Evidencia DE](../../data/conciliacion/validacion_TC13_TC17.txt) | ✅ Aprobado |
 | TC16 | — | Modelo y mapa | ATL: SeqID 1039703 (2011-06) y 1039704 (2011-07). Una coordenada por `airport_id` ([conciliacion.sql](../looker/sql/conciliacion.sql)) | [Evidencia DE](../../data/conciliacion/validacion_TC13_TC17.txt) | ✅ Aprobado |
 | TC17 | — | Modelo | 132 de 132 meses iguales, N_B = 66.794.655 | [Evidencia DE](../../data/conciliacion/validacion_TC13_TC17.txt) | ✅ Aprobado |
-| TC18 | 2016–2017 + WN + origen DEN | Resumen y demás páginas | K01 134.131 · K03 79,43 % · K04 20,57 % · K08 10,99. Todos los gráficos responden | K01 134.131 · K03 79,43 % · K04 20,57 % · K05 1,01 % · K06 0,20 % · K07 78,46 % · K08 10,99 · K10 46,75 (todo igual a SQL). La tabla de excluidos no respondía al filtro de aerolínea (OBS-06) | 🟡 Datos conformes; defecto corregido en la vista, falta repetir |
+| TC18 | 2016–2017 + WN + origen DEN | Resumen y demás páginas | K01 134.131 · K03 79,43 % · K04 20,57 % · K08 10,99. Todos los gráficos responden | K01 134.131 · K03 79,43 % · K04 20,57 % · K05 1,01 % · K06 0,20 % · K07 78,46 % · K08 10,99 · K10 46,75 (todo igual a SQL). La tabla de excluidos no respondía al filtro de aerolínea (OBS-06) | ✅ Aprobado (2026-12-12) tras corregir la vista y repetir la prueba |
 
 ## Observaciones de la ejecución
 
-- **OBS-06 (TC18).** Con WN + DEN + 2016–2017, la tabla de excluidos mostraba 3 filas de F9 desde DEN en 2017. `lk_excluidos` no tenía el campo `aerolinea`, así que el control global de aerolínea no la filtraba. **Corrección:** la vista ahora une `aerolinea` (código → nombre actual, relación 1 a 1 verificada en los 23 códigos) y `periodo_comparacion`. Probada en DuckDB: 22 filas, todas con aerolínea. Falta volver a ejecutar la vista en BigQuery y repetir TC18.
+- **OBS-06 (TC18).** Con WN + DEN + 2016–2017, la tabla de excluidos mostraba 3 filas de F9 desde DEN en 2017. `lk_excluidos` no tenía el campo `aerolinea`, así que el control global de aerolínea no la filtraba. **Corrección:** la vista ahora une `aerolinea` (código → nombre actual, relación 1 a 1 verificada en los 23 códigos) y `periodo_comparacion`. Probada en DuckDB: 22 filas, todas con aerolínea. **Cierre (2026-12-12):** TC18 repetido en el tablero con la vista corregida; la tabla de excluidos responde al filtro de aerolínea. Confirmado por Fernando Rodriguez.
 - **TC12.** El caso definía "burbujas = aeropuertos con N_B > 0" (360 en 2019). El mapa aplica el umbral de ranking (≥ 1.000 R/mes) para que la escala de color no la dominen aeropuertos con 1 o 2 vuelos, y muestra 92. Queda como desviación documentada, sujeta a la aprobación de los stakeholders según la regla de cierre de [05](05_criterios_aceptacion.md).
 - **K11 en Resumen.** La tarjeta muestra 38 con cualquier filtro, porque es el nivel total precalculado. Para TC09 tiene que rotularse "K11 total 2011–2021 (no responde a filtros)" o mostrar K10 con una nota cuando hay filtros.
 

@@ -53,7 +53,7 @@ Cinco láminas, unos 3 minutos dentro de la presentación del grupo (10–15 min
 
 **Contenido:**
 - 38 controles de carga con diferencia 0.
-- TC01–TC18: 17 de 18 aprobados; un defecto encontrado y corregido.
+- TC01–TC18: 18 de 18 aprobados; un defecto encontrado, corregido y verificado.
 - Aprobación de Manuel, Mariano, Arturo y Luis, con las dos limitaciones aceptadas (K11 fijo, mapa con umbral).
 - Operación: recarga antes del 9 de febrero de 2027, controles manuales y vuelta atrás documentada.
 

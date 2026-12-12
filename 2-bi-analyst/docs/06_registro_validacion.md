@@ -36,6 +36,6 @@ Registra lo que realmente ocurrió en cada revisión. El guion, los casos y los 
 | Arturo Monterroso | Aprobado | 2026-12-12 | Limitaciones TC09 (K11 precalculado, no responde a filtros) y TC12 (mapa con umbral ≥ 1.000 R/mes) |
 | Luis Monterroso | Aprobado | 2026-12-12 | Limitaciones TC09 (K11 precalculado, no responde a filtros) y TC12 (mapa con umbral ≥ 1.000 R/mes) |
 
-Las aprobaciones del 2026-12-12 las informó Fernando Rodriguez (BI) tras revisar el tablero con cada stakeholder. Cubren los resultados de [07](07_ejecucion_tc.md) y aceptan las limitaciones indicadas. OBS-04 y OBS-05 quedaron cerradas el mismo día. Sigue pendiente la confirmación de TC18 (OBS-06).
+Las aprobaciones del 2026-12-12 las informó Fernando Rodriguez (BI) tras revisar el tablero con cada stakeholder. Cubren los resultados de [07](07_ejecucion_tc.md) y aceptan las limitaciones indicadas. OBS-04 y OBS-05 quedaron cerradas el mismo día. TC18 (OBS-06) quedó confirmado en el tablero el mismo día, según informó Fernando Rodriguez (BI).
 
 **Regla de cierre ([05](05_criterios_aceptacion.md)):** la aceptación requiere todos los TC en verde, o una limitación documentada y aprobada.

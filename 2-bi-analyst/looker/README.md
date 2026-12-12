@@ -56,7 +56,7 @@ Decisiones:
 
 ## Pendiente
 
-1. TC01–TC18 ejecutados ([07](../docs/07_ejecucion_tc.md)): 17 de 18 aprobados; falta confirmar TC18 con la vista `lk_excluidos` corregida.
+1. TC01–TC18 ejecutados ([07](../docs/07_ejecucion_tc.md)): 18 de 18 aprobados; TC18 se repitió con la vista `lk_excluidos` corregida.
 2. Recargar el sandbox antes del 2 de febrero de 2027 ([04](04_operacion.md)).
 
 ## Diferencias con los wireframes
